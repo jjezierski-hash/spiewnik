@@ -2,7 +2,8 @@
  * PIEŚNI ŚPIEWNIKA – zob. README.md, jak dopisać nową pieśń.
  * Akordy na końcu linii po " | " lub tabulatorze, albo w linii nad tekstem.
  * Polski zapis: wielka litera = dur, mała = moll (a, d, e, H, B = b, Fis, Es).
- * zrodlo: 'roxroth' (pieśni uwielbienia z akordami) lub 'pielgrzym' (Śpiewnik Pielgrzyma, bez akordów).
+ * zrodlo: 'roxroth' (001–203), 'pielgrzym' (SP1–SP860), 'goldy' (G1–…).
+ * rel: numery tej samej pieśni w innych częściach śpiewnika.
  */
 window.PIESNI = [
 { numer: "001", tytul: "Zgromadzamy się dla Ciebie Panie nasz !", zrodlo: 'roxroth', werset: "Hbr 13,15", tekst: `
@@ -77,7 +78,7 @@ Uwielbiaj mnie.
 
 La la la la laj …
 `},
-{ numer: "005", tytul: "Jak pięknie lśni jutrzenki blask", zrodlo: 'roxroth', werset: "Iz 11,1", tekst: `
+{ numer: "005", tytul: "Jak pięknie lśni jutrzenki blask", zrodlo: 'roxroth', rel: ["SP29"], werset: "Iz 11,1", tekst: `
 Jak pięknie lśni jutrzenki blask, od Pana pełnej prawd i łask!     ad
 To zacny szczep Jessego,					                                      G C E7
 Tyś to Dawida Syn, nasz Król, najdroższy Oblubieniec mój,          ad
@@ -132,7 +133,7 @@ By uwielbić Twoje Imię tak
 
 Tylko dotrzeć tam … x 4
 `},
-{ numer: "007", tytul: "Pohańbiony mój Kapłanie", zrodlo: 'roxroth', werset: "Iz 53,5", tekst: `
+{ numer: "007", tytul: "Pohańbiony mój Kapłanie", zrodlo: 'roxroth', rel: ["SP355"], werset: "Iz 53,5", tekst: `
 Pohańbiony mój Kapłanie, coś na krzyżu zawisł, zbladł,   d a7 d a7 d (a7 d)
 Twe mię dźwiga zmiłowanie, chociem tak głęboko padł.     d a7 d a7 d (a7 d)
 Zajaśniały szczęściem lica, odkąd Tyś mój Bóg i Pan,     C F a7 d a7 A7
@@ -172,7 +173,7 @@ Wywyższam, chwale Cię, ja kocham Cię. /x2		              a D7 G (C G D)
 
 Lepszy jeden dzień…
 `},
-{ numer: "009", tytul: "Miłość cudowna za mną szła", zrodlo: 'roxroth', werset: "Rz 5,8", tekst: `
+{ numer: "009", tytul: "Miłość cudowna za mną szła", zrodlo: 'roxroth', rel: ["SP95"], werset: "Rz 5,8", tekst: `
 Miłość cudowna za mną szła, gdym tonął w grzech,          GD
 Kiedym już szedł do nędzy dna, zdradzon od wszech,        DG
 Gdy wszelki blask nadziei zbladł, O, rozkosz ta!		        GCa
@@ -209,7 +210,7 @@ czujnie w dzień i w noc.                            /x2
 Jahwe Bóg ukochał ponad wszystko nas.               /x2
 Jego serce, Jego serce, bije tu , nie bój się       /x2
 `},
-{ numer: "012", tytul: "Pan Bóg jest obecny!", zrodlo: 'roxroth', werset: "Iz 6,3", tekst: `
+{ numer: "012", tytul: "Pan Bóg jest obecny!", zrodlo: 'roxroth', rel: ["SP615"], werset: "Iz 6,3", tekst: `
 Pan Bóg jest obecny! Pokłon Mu oddajmy, 		         G D e H7
 kornie Jego wysławiajmy!				         C G D7 G (D)
 Wpośród nas Wszechświęty, serca zamilknijcie,		         G D e H7
@@ -316,7 +317,7 @@ Wiedz przyjacielu, że On poradzi i twym.
 Skoro niebo i ziemia wciąż trwa w Jego ramionach
 Wiedz, że tam także i Ty miejsce swe masz.
 `},
-{ numer: "017", tytul: "Gdy na ten świat spoglądam, wielki Boże", zrodlo: 'roxroth', werset: "Ps 8,4", tekst: `
+{ numer: "017", tytul: "Gdy na ten świat spoglądam, wielki Boże", zrodlo: 'roxroth', rel: ["SP15"], werset: "Ps 8,4", tekst: `
 1. Gdy na ten świat spoglądam, wielki Boże,		         EAD
 Coś stworzył go wszechmocnym słowem Swym,		           E A (E)
 A kiedy znów na te narody spojrzę,			                 AD
@@ -501,7 +502,7 @@ i z radością zawołać dziś chcę.
 // Święty Bóg, wszechmogący Jezus
   Uwielbiam Cię, godzien chwały Tyś jest //x2
 `},
-{ numer: "026", tytul: "O smutny, bolesny to stan", zrodlo: 'roxroth', werset: "2 Kor 7,10", tekst: `
+{ numer: "026", tytul: "O smutny, bolesny to stan", zrodlo: 'roxroth', rel: ["SP193"], werset: "2 Kor 7,10", tekst: `
 O smutny, bolesny to stan,	a F E a
 Gdy w duszach nie może się Pan	A A7 d
 Zupełnie wysławić, Swych rządów w nich sprawić,	E a
@@ -804,7 +805,7 @@ w mocy Ducha uwielbiam Cię / x2	C D
 gdyż nie dano nam ludziom	G A
 innego imienia, w Nim zbawienie jest / x2	C D / C D G
 `},
-{ numer: "042", tytul: "Już jaśnieje z daleka nam kraj", zrodlo: 'roxroth', werset: "J 14,3", tekst: `
+{ numer: "042", tytul: "Już jaśnieje z daleka nam kraj", zrodlo: 'roxroth', rel: ["SP573"], werset: "J 14,3", tekst: `
 Już jaśnieje z daleka nam kraj;	C F
 Okiem wiary widzimy go tu,	C G
 Jezus wnet nam otworzy ten raj;	C F
@@ -830,7 +831,7 @@ Wznoszę w górę swoje ręce uwielbiając imię Twe / x2  a C D  >hDE
 / Bo wielkimś Ty, wielkie dzieła czynisz dziś	Ge >Afis
 Nie dorówna Tobie nikt,	nie dorówna Tobie nikt / x2  aD >hE
 `},
-{ numer: "044", tytul: "O, cudowny jest mój Zbawiciel", zrodlo: 'roxroth', werset: "Ef 1,7", tekst: `
+{ numer: "044", tytul: "O, cudowny jest mój Zbawiciel", zrodlo: 'roxroth', rel: ["SP728"], werset: "Ef 1,7", tekst: `
 1. O, cudowny jest mój Zbawiciel,	E fis
 Który za mnie na krzyżu zmarł.	H7 E H7
 Za mnie przelał Swa krew, dał życie,	E fis
@@ -897,7 +898,7 @@ Ty Panie
 / …Tylko Ty jeden wiesz, co w mym sercu dzieje się
 Tylko Ty Panie, tylko Ty. / x2
 `},
-{ numer: "047", tytul: "O jakże kocham Twój", zrodlo: 'roxroth', werset: "1 Kor 12,27", tekst: `
+{ numer: "047", tytul: "O jakże kocham Twój", zrodlo: 'roxroth', rel: ["SP815"], werset: "1 Kor 12,27", tekst: `
 1. O, jakże kocham Twój, Najświętszy Boży Dom.	e H7 e H7 e (E7)
 /:Ten żywy Kościół z ludzkich dusz,	a e
 zbawionych Twoją krwią:/ x2	H7 e (E7)
@@ -1135,7 +1136,7 @@ Choć prócz Niego nic nie będę miał,
 W Nim mam jednak zawsze dość wszystkiego
 - Jego pragnę, w Nim mój życia dział!:/
 `},
-{ numer: "059", tytul: "Łaski wspaniałej się strumień zlał", zrodlo: 'roxroth', werset: "Rz 5,20", tekst: `
+{ numer: "059", tytul: "Łaski wspaniałej się strumień zlał", zrodlo: 'roxroth', rel: ["SP109"], werset: "Rz 5,20", tekst: `
 Łaski wspaniałej się strumień zlał,	G D G e
 Większej nad grzech nasz, nad Boży gniew,	D D7 C G
 Z wzgórza Golgoty, gdzie Książę chwał,	D G e
@@ -1204,7 +1205,7 @@ Bóg chce twoim życiem być,	G e
 On chce miłość swoją wielką dać.	C
 Czyż trudno wziąć? Pamiętaj - Bóg miłością jest!	D
 `},
-{ numer: "063", tytul: "O, ugnij mnie jak zboża łan", zrodlo: 'roxroth', werset: "Jr 18,6", tekst: `
+{ numer: "063", tytul: "O, ugnij mnie jak zboża łan", zrodlo: 'roxroth', rel: ["SP351"], werset: "Jr 18,6", tekst: `
 O, ugnij mnie jak zboża łan,	d g d A
 poranku wiewem, Panie, gniesz,	d C F A
 tak tchnieniem Ducha Swego mnie	d g
@@ -1309,7 +1310,7 @@ Słodycz twa codziennie większa wdzięczne hymny wzbudza me
 Uczyniłeś się cenniejszym ponad wszystko mi
 Wzrastaj więc gdy ja maleję tylko tego pragnę dziś
 `},
-{ numer: "068", tytul: "Zwróć swój wzrok na Jezusa!", zrodlo: 'roxroth', werset: "Hbr 12,2", tekst: `
+{ numer: "068", tytul: "Zwróć swój wzrok na Jezusa!", zrodlo: 'roxroth', rel: ["SP469"], werset: "Hbr 12,2", tekst: `
 1. Zwróć swój wzrok na Jezusa!  D A h D7
 Jak wielki jest twarzy tej czar!	G e A
 Urok ziemskich spraw dziwnie zblednie wnet.	D A h G
@@ -1330,7 +1331,7 @@ Gdy dotknie śmiertelna cię dłoń.
 Wtedy zabrzmi chwały, triumfu hymn,
 A ty pójdziesz szczęśliwy już Doń.
 `},
-{ numer: "069", tytul: "Bądź wola Twoja, o Panie mój", zrodlo: 'roxroth', werset: "Iz 64,8", tekst: `
+{ numer: "069", tytul: "Bądź wola Twoja, o Panie mój", zrodlo: 'roxroth', rel: ["SP321"], werset: "Iz 64,8", tekst: `
 1. Bądź wola Twoja, o Panie mój,	C d
 skrusz i przekształtuj w obraz mnie Swój!	G C
 Tyś jest garncarzem, jam gliną Twą,	C7 F F7
@@ -1371,7 +1372,7 @@ Będę śpiewał Ci na chwałę	e a D
 Śpiewał Ci na chwalę,	G C
 Śpiewał Tobie na zawsze już.	a H7 2(e)
 `},
-{ numer: "072", tytul: "O, duszo moja", zrodlo: 'roxroth', werset: "Ps 103,2", tekst: `
+{ numer: "072", tytul: "O, duszo moja", zrodlo: 'roxroth', rel: ["SP405"], werset: "Ps 103,2", tekst: `
 1. O, duszo moja dzięki składaj,               aC
 wciąż dzięki składaj Bogu łask!     	       Ca
 Spojrzawszy w przeszłość opowiadaj,            ad
@@ -1411,7 +1412,7 @@ gdy schronienie znajdę w cieniu skrzydeł Twych.
 
 // Znajdę w cieniu; / x3 skrzydeł Twych / x2
 `},
-{ numer: "074", tytul: "Nie w wymowie słów modlitwy mej", zrodlo: 'roxroth', werset: "Iz 12,3", tekst: `
+{ numer: "074", tytul: "Nie w wymowie słów modlitwy mej", zrodlo: 'roxroth', rel: ["SP761"], werset: "Iz 12,3", tekst: `
 1. Nie w wymowie słów modlitwy mej,	a d a
 ani w pieśniach życia duszy cnej,	a d a
 skryjesz Panie pod opieką Swą	F C d a
@@ -1443,7 +1444,7 @@ I nie odbieraj mi swojego Ducha 			                     CDG GAD
 Lecz proszę przywróć mi radość z mojego zbawienia       CDGeGADh
 Tak przywróć i wesprzyj Duchem swym. 		                 CDG GAD
 `},
-{ numer: "076", tytul: "O, ta miłość Twoja Panie… (96)", zrodlo: 'roxroth', werset: "Rz 5,5", tekst: `
+{ numer: "076", tytul: "O, ta miłość Twoja Panie… (96)", zrodlo: 'roxroth', rel: ["SP96"], werset: "Rz 5,5", tekst: `
 O, ta miłość Twoja, Panie, Niepojęta w cudzie swym.	a E a E a C a E7 a
 Jest jak morskie fale w stanie Rozlać się tu w sercu mym.	E a E a C a E7 a
 Już napełnia serce moje Twej miłości silny prąd,	C G a E a G a G C
@@ -1470,7 +1471,7 @@ Aż na moją modlitwę odpowiedź swa dasz.	 H7 E E7
 Naucz nie szukać tego, co człowiek dał mi,	A E cis
 Tylko czekać na Ciebie, na to, co dasz Ty.	 H7 E A E
 `},
-{ numer: "078", tytul: "Gdy spojrzę tylko na cudowny krzyż… (255)", zrodlo: 'roxroth', werset: "Ga 6,14", tekst: `
+{ numer: "078", tytul: "Gdy spojrzę tylko na cudowny krzyż… (255)", zrodlo: 'roxroth', rel: ["SP255"], werset: "Ga 6,14", tekst: `
 Gdy spojrzę tylko na cudowny krzyż, 		           aCG
 na którym skonał w mękach Książe chwał.          a      (E)
 Znikają całkiem blaski zasług mych,              aCG
@@ -1505,7 +1506,7 @@ I z miłości do nas przyszedł z nieba na ten świat.
 Błogosławiony ten, kto wierzy, choć nie widział,
 Zaufaj dziś Bogu, a na wieki będziesz żyć.
 `},
-{ numer: "080", tytul: "W pamięci miej… (362)", zrodlo: 'roxroth', werset: "Ap 2,5", tekst: `
+{ numer: "080", tytul: "W pamięci miej… (362)", zrodlo: 'roxroth', rel: ["G277", "SP362"], werset: "Ap 2,5", tekst: `
 1. W pamięci miej, Ma duszo chwile te,	a d a
 gdyś wstała z grzechów snu, gdy dobry Pan	d a E a
 odświętnie przybrał cię, gdyś serce dała Mu!	E a E a
@@ -1585,7 +1586,7 @@ W ucisku swym wołam, a Ty słyszysz mnie
 I za Twą dobroć uwielbiam Cię,
 Ty zapewniasz pokój, Jezu, moim granicom
 `},
-{ numer: "083", tytul: "Jak błogo wiedzieć: Jezus jest mój… (299)", zrodlo: 'roxroth', werset: "J 10,28", tekst: `
+{ numer: "083", tytul: "Jak błogo wiedzieć: Jezus jest mój… (299)", zrodlo: 'roxroth', rel: ["SP299"], werset: "J 10,28", tekst: `
  Jak błogo wiedzieć: Jezus jest mój!  		          GCG
 Jakże ten pokój słodzi mi znój!      		           e A7 D
 On życie z nieba Wieczny w Nim dział 		           GCG
@@ -1602,7 +1603,7 @@ mnie prowadzi przez mgłę i cień, Gdy grzech się wzmaga, wnet wyrwie zeń.
 3. Nikt z jego ręki nie wyrwie mnie, Z tego niezmiernie ja cieszę się; Przeto
 też ufność w Nim tylko mam, On do niebieskich wiedzie mnie bram.
 `},
-{ numer: "084", tytul: "Ostatni zew… (713)", zrodlo: 'roxroth', werset: "Ap 3,20", tekst: `
+{ numer: "084", tytul: "Ostatni zew… (713)", zrodlo: 'roxroth', rel: ["SP713"], werset: "Ap 3,20", tekst: `
 1. Ostatni zew jeszcze, rozlega się wciąż: 		           ada
          Grzeszniku nie zwlekaj, do Zbawcy wnet dąż.    a E7
 O, pośpiesz, dopóki ten łaski czas trwa,			             ada
@@ -1635,7 +1636,7 @@ Ref.:   A potem prowadź mnie o Panie		         eA
         Świętą, doskonałą drogą.		             fis H7
         Twoją prostą drogą – prowadź mnie.     eAD
 `},
-{ numer: "086", tytul: "Usuń Boże me zwątpienia… (785)", zrodlo: 'roxroth', werset: "Mk 9,24", tekst: `
+{ numer: "086", tytul: "Usuń Boże me zwątpienia… (785)", zrodlo: 'roxroth', rel: ["SP785"], werset: "Mk 9,24", tekst: `
 Usuń Boże me zwątpienia, bądź Ty ze mną w doli złej	d A
 Takim słabym ja czasami, miej Ty mię w opiece Swej	g A d
 Nie chcę wątpić ni na chwilę, żeś Ty dobry Ojciec Bóg	d A d
@@ -1694,7 +1695,7 @@ jedyny Ojca Syn umiłowany	e A7 D D7
 zgładził grzech Baranek na wieki
 królów Król i panów Pan!
 `},
-{ numer: "090", tytul: "Ku Tobie Boże mój…(448)", zrodlo: 'roxroth', werset: "2 Kor 11,24-25", tekst: `
+{ numer: "090", tytul: "Ku Tobie Boże mój…(448)", zrodlo: 'roxroth', rel: ["SP448"], werset: "2 Kor 11,24-25", tekst: `
 Ku Tobie, Boże mój, ku Tobie wzwyż.	D G D A
 Przez ciężki życia znój, przez trud i krzyż.	D G D A D
 Choć mi wśród życia dróg zagładą grozi wróg,	D G A7
@@ -1728,7 +1729,7 @@ Znów dotknij serc, nasz Panie.        			               GA
 Napełń nas Swym Duchem.               			               Dh
 Dotknij serc, nasz Panie, napełń nas /x2 		             GAD
 `},
-{ numer: "092", tytul: "Jezusowi chcę śpiewać ku chwale … (13)", zrodlo: 'roxroth', werset: "Ps 40,3", tekst: `
+{ numer: "092", tytul: "Jezusowi chcę śpiewać ku chwale … (13)", zrodlo: 'roxroth', rel: ["SP13"], werset: "Ps 40,3", tekst: `
 1. Jezusowi chcę śpiewać ku chwale,	E A E
 Bo On jest siłą mą, życiem mym.	fis H7
 On ratował mnie z nędzy i śmierci.	E E7 A a
@@ -1794,7 +1795,7 @@ Mądrości Swej naucz mnie.                 Dh
 Mów do mnie Panie,                        D
 Mów do mnie Panie, mów.                   AD
 `},
-{ numer: "096", tytul: "Czemuż dusza twoja lgnie … (124)", zrodlo: 'roxroth', werset: "J 4,14", tekst: `
+{ numer: "096", tytul: "Czemuż dusza twoja lgnie … (124)", zrodlo: 'roxroth', rel: ["SP124"], werset: "J 4,14", tekst: `
 Czemuż dusza twoja lgnie do światowych znikomości,               dCdC
 które w proch rozsypią się, w których śmierci robak gości?       g       A7
 Szukaj Zbawcy tylko z Nim znajdziesz pokój w świecie złym        d C d C gad
@@ -1826,7 +1827,7 @@ Pokojem Bóg, pokojem mym.                               eAD             (A7)
 /:Złóż na Niego ciężar swój, On ci pomoc swą da,        (D7) G A D h
  Pokojem Bóg, pokojem mym.:/                            eAD
 `},
-{ numer: "098", tytul: "Niebiańską radość w sercu mym", zrodlo: 'roxroth', werset: "Hbr 13,14", tekst: `
+{ numer: "098", tytul: "Niebiańską radość w sercu mym", zrodlo: 'roxroth', rel: ["SP750"], werset: "Hbr 13,14", tekst: `
 1. Niebiańską radość w sercu mym Przeżywać Daje Pan,	e H7 e D7 G
 Wyrywa z bied, uśmierza ból, do nieba wiedzie Sam!	C G a e H7 e
 
@@ -1928,7 +1929,7 @@ Chwalcie Go na strunach i na flecie.
 /:Chwalcie Boga na cymbałach dźwięcznych,
  Chwalcie Boga na cymbałach głośnych.:/
 `},
-{ numer: "104", tytul: "Jest źródło skąd na grzeszny świat", zrodlo: 'roxroth', werset: "Za 13,1", tekst: `
+{ numer: "104", tytul: "Jest źródło skąd na grzeszny świat", zrodlo: 'roxroth', rel: ["SP225"], werset: "Za 13,1", tekst: `
 Jest źródło skąd na grzeszny świat            a d
 Przeczysta spływa krew 		                     GC
 By zetrzeć grzechu każdy ślad		               ad
@@ -1969,7 +1970,7 @@ Moje serce, Boże, Ty znasz lepiej niż ja,
 Żadna myśl się przed Tobą nie skryje,
 Lecz wciąż kochasz mnie.
 `},
-{ numer: "106", tytul: "Ujmij mą dłoń… (217)", zrodlo: 'roxroth', werset: "Iz 41,13", tekst: `
+{ numer: "106", tytul: "Ujmij mą dłoń… (217)", zrodlo: 'roxroth', rel: ["SP217"], werset: "Iz 41,13", tekst: `
 Ujmij mą dłoń! Jam słaby i bezradny;  		       aEa
 Nie ważę się bez Ciebie ni na krok.            CGC
 Ujmij mą dłoń, a wtedy, miły Zbawco,  		       Ga
@@ -2006,7 +2007,7 @@ w Jego śmierci życia dar
 Jego krew to oczyszczenie,
 Jego życie chwałą nam.
 `},
-{ numer: "108", tytul: "Gdy u boku Zbawca mój…(381)", zrodlo: 'roxroth', werset: "Ps 16,8", tekst: `
+{ numer: "108", tytul: "Gdy u boku Zbawca mój…(381)", zrodlo: 'roxroth', rel: ["G216", "SP381"], werset: "Ps 16,8", tekst: `
 1. Gdy u boku Zbawca mój nie potknę się,	e a
 nie potknę się, nie potknę
 W Nim mam moc i światła zdrój,	H7 e
@@ -2251,7 +2252,7 @@ im większy ból, tym bliżej Bóg.
 4. Słoneczny blask i kwiat chabrowy natchnienie dają duszy mej;
 A dźwięki strun i ptasząt śpiewy też mówią wciąż: „O, nie smuć się!”
 `},
-{ numer: "122", tytul: "Baranku nasz! … (596)", zrodlo: 'roxroth', werset: "Ap 5,9", tekst: `
+{ numer: "122", tytul: "Baranku nasz! … (596)", zrodlo: 'roxroth', rel: ["G274", "SP596"], werset: "Ap 5,9", tekst: `
 Baranku nasz !                					                          a
 Twe rzesze wielbią ciebie wraz, czy w dzień czy w noc        CdEa
 W miłości twej                                               a
@@ -2284,7 +2285,7 @@ U Jego stóp padnie wróg, bo On Bóg niezwyciężony.	d C d C d C d
 Niepojęty w Swej mądrości, Święty, Święty Bóg miłości.	F G A A7
 Śpiewaj Panu ziemio, chwalcie wszystkie świata strony.	d C d C d C d
 `},
-{ numer: "124", tytul: "Daj nam Panie wytrwać w czasie burz…(509)", zrodlo: 'roxroth', werset: "Jk 1,12", tekst: `
+{ numer: "124", tytul: "Daj nam Panie wytrwać w czasie burz…(509)", zrodlo: 'roxroth', rel: ["SP509"], werset: "Jk 1,12", tekst: `
 1.Daj nam Panie wytrwać w czasie burz,          ada
 Byśmy tam przed Twoim tronem,       		          CG
 Przed rycerstwem niezwalczonym       		         FE
@@ -2326,7 +2327,7 @@ Kiedy jestem słaby, Ty mi dajesz moc. Z Tobą mi nie straszna nawet śmierci
 noc, czuję żeś tu blisko żeś mi pomóc chciał ,choć nie jestem godzien tego
 coś mi dał.
 `},
-{ numer: "126", tytul: "Bóg wierny słowom Swym!... (372)", zrodlo: 'roxroth', werset: "Pwt 7,9", tekst: `
+{ numer: "126", tytul: "Bóg wierny słowom Swym!... (372)", zrodlo: 'roxroth', rel: ["SP372"], werset: "Pwt 7,9", tekst: `
 1. Bóg wierny słowom Swym! On nigdy się nie zmienia    GDG C DG
 i kocha dzieci Swe, choć śle im doświadczenia;         GDG C DG
 On nieraz ciężki krzyż dla próby zsyła im,    		       e H7e H7
@@ -2363,7 +2364,7 @@ Ty mnie podnosisz, gdy sam nie mogę wstać	C B C F C
 Twa dobroć Panie pokoju źródłem jest,	F B g
 Oczyszczasz z nieprawości mnie,	C
 `},
-{ numer: "128", tytul: "Wszechmocny, błogi Ojcze nasz …(678)", zrodlo: 'roxroth', werset: "Mt 6,9", tekst: `
+{ numer: "128", tytul: "Wszechmocny, błogi Ojcze nasz …(678)", zrodlo: 'roxroth', rel: ["SP678"], werset: "Mt 6,9", tekst: `
 1. Wszechmocny, błogi Ojcze nasz,	d A 
 Wysłuchaj głos modlitwy mej!  A d 
 /:Ze źródeł Twoich dar mi dasz - wysławiam imię chwały Twej:/ F A d A d
@@ -2386,7 +2387,7 @@ Wysłuchaj głos modlitwy mej!  A d
 7. W Twych sprawach chwała wieczna tkwi. Królestwa Twego piękny blask
 /:Niech chwała Tobie ciągle brzmi. Cześć wieczna za zdrój Twoich łask:/
 `},
-{ numer: "129", tytul: "Pasterzem mym Pan!... (410)", zrodlo: 'roxroth', werset: "Ps 23,1", tekst: `
+{ numer: "129", tytul: "Pasterzem mym Pan!... (410)", zrodlo: 'roxroth', rel: ["SP410"], werset: "Ps 23,1", tekst: `
 1. Pasterzem mym Pan! O, słodki to ton,	a G C
 Bo bardziej mnie nikt nie kocha jak On.	C G C
 Owieczkom, co w Jego oddały się dłoń,	a E a E
@@ -2402,7 +2403,7 @@ nie może już tknąć drapieżny mnie zwierz.
 Swą laską obrończą wypłoszy go w las,
 cierpienia się skończą, On będzie mnie pasł.
 `},
-{ numer: "130", tytul: "Gdy pokój niebieski …(297)", zrodlo: 'roxroth', werset: "J 14,27", tekst: `
+{ numer: "130", tytul: "Gdy pokój niebieski …(297)", zrodlo: 'roxroth', rel: ["SP297"], werset: "J 14,27", tekst: `
 1. Gdy pokój niebieski Bóg w duszę mi tchnie, 		       DAD
 Choć burzy zagraża mi szał,         			                hEA
 To jednak we wierze pieśń chwały Mu ślę: 		            DGEA
@@ -2461,7 +2462,7 @@ Mówiłeś: „ Ja wszystko dobrze uczynię.”
 I aż dotąd Boże nie zawiodłem się,
 nie zawiodę się choć świat ten przeminie.
 `},
-{ numer: "133", tytul: "Królu niebios, któż imienia … (16)", zrodlo: 'roxroth', werset: "Iz 9,6", tekst: `
+{ numer: "133", tytul: "Królu niebios, któż imienia … (16)", zrodlo: 'roxroth', rel: ["SP16"], werset: "Iz 9,6", tekst: `
 1. Królu niebios, któż imienia Twego zgłębi treść? 		             dABg FCF(A)
 Któż wspaniałe światów gmachy, Któż Ci pomógł wznieść?            dABg dAd
 Tylko w łaski Twej osłonie Żywy zostać śmiem. 		                  FCF   CA
@@ -2482,7 +2483,7 @@ Wszyscy serca przynosimy Do Twych świętych stóp.
 Służyć Ci, umierać z Tobą, To nasz ziemski dział,
 Potem w niebie z Tobą władać Pośród wiecznych chwał!
 `},
-{ numer: "134", tytul: "Gdy się zakończą cierpienia i łzy… (568)", zrodlo: 'roxroth', werset: "Ap 21,4", tekst: `
+{ numer: "134", tytul: "Gdy się zakończą cierpienia i łzy… (568)", zrodlo: 'roxroth', rel: ["G215", "SP568"], werset: "Ap 21,4", tekst: `
 1. Gdy się zakończą cierpienia i łzy,	a E
 gdy Pan niebieskie otworzy mi drzwi,	E a
 wtedy Zbawiciel i On tylko Sam
@@ -2501,7 +2502,7 @@ miłych przyjaciół uścisnę ja dłoń
 A jednak Jezus i On tylko Sam
 będzie kochaniem najmilszym mi tam.
 `},
-{ numer: "135", tytul: "Przyjacielem naszym Jezus … (416)", zrodlo: 'roxroth', werset: "J 15,15", tekst: `
+{ numer: "135", tytul: "Przyjacielem naszym Jezus … (416)", zrodlo: 'roxroth', rel: ["SP416"], werset: "J 15,15", tekst: `
 1. Przyjacielem naszym Jezus, jak wspaniałym wiernym On !   C F C G G7
 Z Ojcem swoim nas pojednał I z szatańskich wyrwał szpon     CFCGC
 Któż to może wypowiedzieć, ile łask tracimy tu              G C F C G G7
@@ -2517,7 +2518,7 @@ Gdy ufamy, gdy wołamy, Jezus wyratuje nas
 Gdy nas zdradzą przyjaciele wznośmy głos przed łaski tron
 Pan nas nigdy nie opuści, wiernym był i będzie On.
 `},
-{ numer: "136", tytul: "Na chyżych skrzydłach leci czas… (547)", zrodlo: 'roxroth', werset: "Ap 22,20", tekst: `
+{ numer: "136", tytul: "Na chyżych skrzydłach leci czas… (547)", zrodlo: 'roxroth', rel: ["SP547"], werset: "Ap 22,20", tekst: `
 1. Na chyżych skrzydłach leci czas,	a C G a
 Do celu wszystko śpieszy tu,	F G a E
 Westchnienia tęskne budząc w nas	a C G a
@@ -2559,7 +2560,7 @@ bo życie nowe mam, to wiem, to wiem, że nie zawiedzie mnie, że poda mi swą d
 2. Pan Swój tron przybliżył mi, wybawił mnie od zagłady.
 Przeznaczył więc do chwały Swej, a nowe życie w Nim prawdziwe jest.
 `},
-{ numer: "138", tytul: "Ja pragnę Jezu śpiewać ku twej chwale", zrodlo: 'roxroth', werset: "Kol 1,20", tekst: `
+{ numer: "138", tytul: "Ja pragnę Jezu śpiewać ku twej chwale", zrodlo: 'roxroth', rel: ["SP106"], werset: "Kol 1,20", tekst: `
 1. Ja pragnę Jezu śpiewać ku twej chwale,	C G
 wysławiać łaski niewymownej cud ,	C
 Podziwiać muszę Twoje dzieło stale,	F C G
@@ -2616,7 +2617,7 @@ błogosławieństwo.
 darował życie aż na wieki… Tam darował życie aż na wieki. Tam
 Jahwe nam darował życie aż na wieki!
 `},
-{ numer: "140", tytul: "Tam na wzgórzu stał … (119)", zrodlo: 'roxroth', werset: "1Kor 1,18", tekst: `
+{ numer: "140", tytul: "Tam na wzgórzu stał … (119)", zrodlo: 'roxroth', rel: ["SP119"], werset: "1Kor 1,18", tekst: `
 1. Tam na wzgórzu stał stary, szorstki krzyż,     GC
 Strasznych cierpień i hańby znak.      		         D G (D)
  Obejmuję krzyż gdzie mój skonał Pan,             GC
@@ -2686,7 +2687,7 @@ Pilnuj drzwi warg moich.                			                     CFC
 Nie dopuść, aby serce moje skłaniało się do złego,		            GaF
 Nie dopuść, aby serce moje skłaniało się do złego, Panie mój.   GaFC
 `},
-{ numer: "146", tytul: "Mój jest Zbawiciel… (307)", zrodlo: 'roxroth', werset: "Iz 53,11", tekst: `
+{ numer: "146", tytul: "Mój jest Zbawiciel… (307)", zrodlo: 'roxroth', rel: ["G232", "SP307"], werset: "Iz 53,11", tekst: `
 1. Mój jest Zbawiciel, ustały już żale!  		           ad
 W Nim radość, wytchnienie, On koi me łzy. 		          Ea
 O Jego ja muszę powiedzieć ci chwale,     		          ad
@@ -2720,7 +2721,7 @@ O, nie milcz, lecz, bracie, rozgłaszaj to wciąż;
 Zwycięskiej miłości moc dziwną sław wszędzie,
 Rozpalaj nią serca, z Jezusem je wiąż.
 `},
-{ numer: "147", tytul: "O widzę co na krzyżu tam… (321 G.W)", zrodlo: 'roxroth', werset: "Ap 1,5", tekst: `
+{ numer: "147", tytul: "O widzę co na krzyżu tam… (321 G.W)", zrodlo: 'roxroth', rel: ["G283"], werset: "Ap 1,5", tekst: `
 1. O, widzę co na Krzyżu tam, Dla grzesznych stało się, 		     eGDe
 Najmilszy Boży Syn, mój Pan, Swą za mnie przelał krew.
 Z tysięcznych źródeł płynie wciąż Od Boga życie nam,
@@ -2736,7 +2737,7 @@ Na wieki już zgładzone są, Odjęte serce złe.
 Już w wierze widzę Panie mój: krew ta oczyszcza mię.
 Za ten niebieski życia Zdrój, Mój Zbawco wielbię Cię.
 `},
-{ numer: "148", tytul: "O, imię najzacniejsze… (266)", zrodlo: 'roxroth', werset: "Prz 18,10", tekst: `
+{ numer: "148", tytul: "O, imię najzacniejsze… (266)", zrodlo: 'roxroth', rel: ["SP266"], werset: "Prz 18,10", tekst: `
 1. O, imię najzacniejsze, O światło najjaśniejsze,	C F A d G C
 O życie najcudniejsze, Pan mój, Jezus!	F C G C
 
@@ -2752,7 +2753,7 @@ On prawdą jaśniejącą, Pan mój, Jezus.
 5. On moim jest zbawieniem, Duchowym poświęceniem,
 Nadzieją, odkupieniem, Pan mój, Jezus
 `},
-{ numer: "149", tytul: "Gdzież mi pociechy… (181)", zrodlo: 'roxroth', werset: "Iz 53,3", tekst: `
+{ numer: "149", tytul: "Gdzież mi pociechy… (181)", zrodlo: 'roxroth', rel: ["SP181"], werset: "Iz 53,3", tekst: `
 1. Gdzież mi pociechy szukać lub nadziei;           d g
 kędyż wśród nieszczęść znajdę ją zawiei             Ad
 Serce zbolałe, oczy zaszły łzami,    		           g d
@@ -2793,7 +2794,7 @@ Nie nadyma się, nie zazdrości o nie
 Wszystko znosi tak, tak, tak, nie ustaje, ciągle trwa
 / Miłuj cały świat, właśnie tak /x2
 `},
-{ numer: "151", tytul: "Pan Bóg jest mą siłą… (352)", zrodlo: 'roxroth', werset: "Ps 18,3", tekst: `
+{ numer: "151", tytul: "Pan Bóg jest mą siłą… (352)", zrodlo: 'roxroth', rel: ["SP352"], werset: "Ps 18,3", tekst: `
 1. Pan Bóg jest mą siłą i obrona miłą!               dA dA
 Stać bezpiecznie może, gdy ma Ciebie Boże, ma dusza. dC Ag Ad
 
@@ -2818,7 +2819,7 @@ Na tor bezbożników, moich przeciwników, nie poszły.
 8. Za to chwalić Ciebie, mój Obrońco w niebie,
 Będę ze wszystkimi tobie oddanymi na wieki.
 `},
-{ numer: "152", tytul: "Jam nie swój… (263)", zrodlo: 'roxroth', werset: "1Kor 6,19", tekst: `
+{ numer: "152", tytul: "Jam nie swój… (263)", zrodlo: 'roxroth', rel: ["G116", "SP263"], werset: "1Kor 6,19", tekst: `
 1. Jam nie swój, nie, jam zwolniony! Śmierć Jezusa śmiercią mą.    eDAe
 Przeradosne znam poselstwo: Jezus mię wyzwała krwią!
 
@@ -2834,7 +2835,7 @@ Niechaj w życie me wypisze Życia Swego wzniosły rys.
 4. Jam nie swój! Przyjęty jestem W mnogi wybawionych rząd,
 By obchodzić z niebianami Wieczny dzień weselnych świąt.
 `},
-{ numer: "153", tytul: "Podziwiam… (97)", zrodlo: 'roxroth', werset: "Ga 2,20", tekst: `
+{ numer: "153", tytul: "Podziwiam… (97)", zrodlo: 'roxroth', rel: ["G25", "SP97"], werset: "Ga 2,20", tekst: `
 1. Podziwiam, podziwiam niezmiernej miłości czyn,        aE
 Zdumiewa mnie łaska, co tyle zgładziła win. Ea
 Przejmuje mnie trwoga, gdy pomnę, jak Jezus zmarł,  aE
@@ -2854,7 +2855,7 @@ Na wieki już obraz ten wryty jest w duszę mą.
 On tylko mą chlubą i w życiu mym będzie lśnił,
 Aż ujrzę Go w chwale i wiecznie z Nim będę żył.
 `},
-{ numer: "154", tytul: "Miłości Ty się ku mnie skłoń", zrodlo: 'roxroth', werset: "1J 4,16", tekst: `
+{ numer: "154", tytul: "Miłości Ty się ku mnie skłoń", zrodlo: 'roxroth', rel: ["G20"], werset: "1J 4,16", tekst: `
 Miłości, Ty Się ku mnie skłoń, ja z Tobą wiecznie pragnę być; eCGDeCGD
 Ty wiedziesz mnie na cichą błoń, więc serce nurzam w Twoją toń, eCGDeCG
  By lepiej zdołać żyć! D (eCGD)
@@ -2871,7 +2872,7 @@ Ku Tobie krzyżu wznoszę wzrok! Jak bluszcz przy Tobie chcę się wić,
 Do Ciebie więc, kieruję krok, bo choć mnie skryje śmierci mrok,
 Przez Ciebie będę żyć!
 `},
-{ numer: "155", tytul: "Jam uczniem Zbawiciela … (748)", zrodlo: 'roxroth', werset: "Hi 19,25", tekst: `
+{ numer: "155", tytul: "Jam uczniem Zbawiciela … (748)", zrodlo: 'roxroth', rel: ["SP748"], werset: "Hi 19,25", tekst: `
 1. Jam uczniem Zbawiciela, On życie za mnie dał,  		          e G D
 Choć wielu temu przeczy, to wiem, On zmartwychwstał,		        D H7 e
 Dłoń Jego mnie prowadzi: głos Jego w sercu brzmi,
@@ -2892,7 +2893,7 @@ Swym wiecznym alleluja, oddajcie Panu cześć!
 Któż dobroć, przyjaźń, wierność i miłość większą zna:
 Otuchę On i pomoc dla wszystkich ma.
 `},
-{ numer: "156", tytul: "Ach, potrzebuję Cię … (320)", zrodlo: 'roxroth', werset: "J 15,4", tekst: `
+{ numer: "156", tytul: "Ach, potrzebuję Cię … (320)", zrodlo: 'roxroth', rel: ["SP320"], werset: "J 15,4", tekst: `
 1. Ach, potrzebuję Cię, Łaskawy Panie mój!  D G D
 Twe imię skałą mą, W nim jest pociechy ZDRÓJ! 
 A D E A
@@ -2911,7 +2912,7 @@ Tyś słońcem, tarczą mą Na wszystkich drogach mych.
 5. Ach, potrzebuję Cię! Przez Ciebie w górze mi,
 Kochany Jezu mój, Korona życia lśni!
 `},
-{ numer: "157", tytul: "Gdybym Cię nie miał, Jezu ukochany… (330)", zrodlo: 'roxroth', werset: "J 6,68", tekst: `
+{ numer: "157", tytul: "Gdybym Cię nie miał, Jezu ukochany… (330)", zrodlo: 'roxroth', rel: ["SP330"], werset: "J 6,68", tekst: `
 1. Gdybym Cię nie miał, Jezu ukochany,	a E a
 Gdyby nie krzyż Twój i nie Twoje rany,	a d
 W którą bym wtedy zwrócił nędzny stronę	E a
@@ -2956,7 +2957,7 @@ Do Jezusa zbliżmy się
 Wznieśmy ręce swe i uwielbiajmy Go	E H7 E
 Chwalmy Go, uwielbiajmy Go
 `},
-{ numer: "159", tytul: "Jezus żyje z Nim i ja ... (61)", zrodlo: 'roxroth', werset: "J 14,19", tekst: `
+{ numer: "159", tytul: "Jezus żyje z Nim i ja ... (61)", zrodlo: 'roxroth', rel: ["G229", "SP61"], werset: "J 14,19", tekst: `
 Jezus żyje, z Nim i ja! Śmierci, gdzież twej grozy cienie?      e H7 e
 Jezus żyje, więc mi da Zmartwychwstanie i zbawienie.
 /Do Swej chwały przyjmie mię, Tej ufności trzymam się./×2       a e H7 e
@@ -2973,7 +2974,7 @@ Jegom sługą, On mój Pan, Dział mieć będę w chwale Jego.
 Niech nie mieszka żądza zła W sercu mym, lecz święte chcenie.
 /On słabego wesprze mię, Tej ufności trzymam się./×2
 `},
-{ numer: "160", tytul: "Naucz modlić się … (760)", zrodlo: 'roxroth', werset: "Łk 11,1", tekst: `
+{ numer: "160", tytul: "Naucz modlić się … (760)", zrodlo: 'roxroth', rel: ["SP760"], werset: "Łk 11,1", tekst: `
 1. Naucz modlić się, Boże, do Ciebie.         (Fis7) h Fis7 h Fis7
 Całą duszą i sercem Cię czcić.			             Fis7 h
 W poświęceniu, zaparciu się siebie            A7 D
@@ -3034,7 +3035,7 @@ Jego wielkość na całej ziemi objawiona jest! 		              AGAh
 
 / To jest nasz Bóg, nasz jedyny Pan! /x4 			                 GAh
 `},
-{ numer: "163", tytul: "Polecaj Panu drogi …(412)", zrodlo: 'roxroth', werset: "Ps 37,5", tekst: `
+{ numer: "163", tytul: "Polecaj Panu drogi …(412)", zrodlo: 'roxroth', rel: ["SP412"], werset: "Ps 37,5", tekst: `
 Polecaj Panu drogi I cały życia znój;         		         aEaFE
 On zwolni cię od trwogi, Da przejść przez krzyż i bój.   a F H E7a
 Kto chmurom, wichrom, burzy Wyznaczać umie szlak,        (C) G C H7 E7
@@ -3069,7 +3070,7 @@ I będziesz śpiewał psalmy Na cześć miłości tej.
 Król królów, Pan Panów, chwała, Alleluja! /x2 		         eH7e (A7) dA7d
 Jezus Książe Pokoju, chwała Alleluja! /x2
 `},
-{ numer: "165", tytul: "Jaśnieje wewnętrzne …(606)", zrodlo: 'roxroth', werset: "Kol 3,4", tekst: `
+{ numer: "165", tytul: "Jaśnieje wewnętrzne …(606)", zrodlo: 'roxroth', rel: ["SP606"], werset: "Kol 3,4", tekst: `
 1. Jaśnieje wewnętrzne wszech chrześcijan życie,    DGAD
 Choć słońca na zewnątrz opalił ich żar;       		    ADGDAD
 Czym Władca niebieski obdarzył ich skrycie, 		      DGAD
@@ -3110,7 +3111,7 @@ I będą rządzili, i będą świecili
 Pochodnią na niebie płonącą rzęsiście,
 I radość na ziemię powróci wieczyście.
 `},
-{ numer: "166", tytul: "Barankowi chwałę cześć", zrodlo: 'roxroth', werset: "Ap 5,12", tekst: `
+{ numer: "166", tytul: "Barankowi chwałę cześć", zrodlo: 'roxroth', rel: ["SP2"], werset: "Ap 5,12", tekst: `
 1. Barankowi chwałę, cześć, Wszyscy wiecznie chcemy nieść,    CGCGC
 To potężny z Judy Lew, On zwyciężył przez Swą krew. 		        ad
 Chwała Barankowi! GC
@@ -3183,7 +3184,7 @@ Jezu, dajesz miłość, w niej chcę żyć,	C F a
 Jezu, wznoszę głos by sławić Cię,	d g
 Najpiękniejsze, wspaniałe Imię Twe.	C F
 `},
-{ numer: "170", tytul: "Przewyższa rozum wielka miłość Twa", zrodlo: 'roxroth', werset: "Ef 3,18-19", tekst: `
+{ numer: "170", tytul: "Przewyższa rozum wielka miłość Twa", zrodlo: 'roxroth', rel: ["G93", "SP98"], werset: "Ef 3,18-19", tekst: `
 1. Przewyższa rozum wielka miłość Twa,          		      aGa
 Mój Zbawicielu, jednak pragnę ja           			          CGC
 /Miłości Twej głębiny wielkie znać        			           FGCd
@@ -3214,7 +3215,7 @@ Mój Zbawicielu, który serce znasz,
 /To w pieniach chcę miłości chwałę wznieść
 I głębię jej opiewać wciąż i nieprzebraną treść./x2
 `},
-{ numer: "171", tytul: "Jezusa sprawiedliwość", zrodlo: 'roxroth', werset: "Iz 61,10", tekst: `
+{ numer: "171", tytul: "Jezusa sprawiedliwość", zrodlo: 'roxroth', rel: ["G19"], werset: "Iz 61,10", tekst: `
 Jezusa sprawiedliwość, krew szatą ozdobną moją jest;           CdFC CdFC
 W niej się ostoję ja w dzień on, gdy wezwą mnie przed Boży tron!
 
@@ -3227,7 +3228,7 @@ To będę tu jak grzesznik stał, co w krwi Jezusa ma swój dział.
 Głosić dlatego zawsze chcę: Jezusa krew obmyła mnie,
 W krwi Jezusowej taka moc, że pierzcha szatan, grzechu noc.
 `},
-{ numer: "172", tytul: "Jako pasterz... (601)", zrodlo: 'roxroth', werset: "Ps 23,1-2", tekst: `
+{ numer: "172", tytul: "Jako pasterz... (601)", zrodlo: 'roxroth', rel: ["G36", "SP601"], werset: "Ps 23,1-2", tekst: `
 1. Jako pasterz dobry, Panie, zawitałeś pośród nas.              DGAD
 W radość hojny, w zmiłowanie, będziesz trzodę Swoją pasł.        DGAD
 
@@ -3277,7 +3278,7 @@ Pragnę – pragnę – pragnę.
 
 Ref.:   Razem …
 `},
-{ numer: "174", tytul: "Bliżej, o bliżej... (253)", zrodlo: 'roxroth', werset: "Jk 4,8", tekst: `
+{ numer: "174", tytul: "Bliżej, o bliżej... (253)", zrodlo: 'roxroth', rel: ["SP253"], werset: "Jk 4,8", tekst: `
 1. Bliżej o bliżej wznieś mnie i tul,         DAhD
 Do siebie Chryste przez radość i ból          GDEA
 Trzymaj mnie zawsze na sercu Swym                    DAGA
@@ -3316,7 +3317,7 @@ A krzywdą smutnych przejąć się.
 4. Mocno uścisnąć bratnią dłoń,
 Każdemu w oczy spojrzeć móc.
 `},
-{ numer: "176", tytul: "Nie mogę i nie chcę żyć samemu sobie… (275)", zrodlo: 'roxroth', werset: "Rz 14,7-8", tekst: `
+{ numer: "176", tytul: "Nie mogę i nie chcę żyć samemu sobie… (275)", zrodlo: 'roxroth', rel: ["G217", "SP275"], werset: "Rz 14,7-8", tekst: `
 Nie mogę i nie chcę żyć samemu sobie           aE
 Serce pyszne, pełne złudnych mar.              Ea
 Oddaję się Jezusie cały Tobie!
@@ -3353,7 +3354,7 @@ Wielką łaskę mam, że Cię Panie znam,
 /Chcę być Panie tam, gdzie Twa miłość trwa,
 tam gdzie nie ma płaczu ani zła./x2
 `},
-{ numer: "178", tytul: "Za Jezusem pójdę", zrodlo: 'roxroth', werset: "J 10,27", tekst: `
+{ numer: "178", tytul: "Za Jezusem pójdę", zrodlo: 'roxroth', rel: ["G212", "SP471"], werset: "J 10,27", tekst: `
 1. Za Jezusem pójdę w życia drogę,             eaD
 Tylko w Nim radości dział mi dan,
 Tylko w Nim cel dążeń znaleźć mogę
@@ -3390,7 +3391,7 @@ Zawieść może świat, ale nigdy On.       		           AD
 Chociaż grozi burza i grom, wicher zrywa się 		      DG
 Ja w Bogu ufność swą mam, nie zawiedzie mnie.        AD
 `},
-{ numer: "180", tytul: "Kiedy patrzę w twoje oczy", zrodlo: 'roxroth', werset: "Mt 7,24-25", tekst: `
+{ numer: "180", tytul: "Kiedy patrzę w twoje oczy", zrodlo: 'roxroth', rel: ["G135"], werset: "Mt 7,24-25", tekst: `
 Kiedy patrzę w twoje oczy, udręczone dzisiaj tak.         DGD
 To na pamięć przywołuje dni z przed kilku lat.            DA
 Jak chwytaliśmy się słowa, które mówił do nas Pan,        DGD
@@ -3420,7 +3421,7 @@ Bo chcieliśmy ,tak jak dzieci ,po prostu z Jezusem żyć.
 Ref.
 Mimo wiadra łez wylanych….
 `},
-{ numer: "181", tytul: "Już brzeg Jordanu", zrodlo: 'roxroth', werset: "Iz 25,8", tekst: `
+{ numer: "181", tytul: "Już brzeg Jordanu", zrodlo: 'roxroth', rel: ["SP572"], werset: "Iz 25,8", tekst: `
 Już brzeg Jordanu w blasku zórz jaśnieje z dala mi;      aCGFCG
 Szczęśliwa tam ojczyzna ma swą wspaniałością lśni.       aCGFCG
 
@@ -3437,7 +3438,7 @@ Gdzie wieczna wiosna, wieczny maj; tam myśli swoje ślę.
 Niedługo i ja będę mógł wejść tam gdzie nie ma łez,
 Na zawsze gdzie położył Pan cierpieniom wszelki kres.
 `},
-{ numer: "182", tytul: "Sam nie czyń nic!", zrodlo: 'roxroth', werset: "J 15,5", tekst: `
+{ numer: "182", tytul: "Sam nie czyń nic!", zrodlo: 'roxroth', rel: ["G127", "SP463"], werset: "J 15,5", tekst: `
 Sam nie czyń nic! Jezus ci da Do życia moc! Alleluja! 		        G D H7 e
 Cichym wciąż być, jak dziecię żyć To jest ten tor do żywota bram.
 
@@ -3453,7 +3454,7 @@ Synaj mię tu nie trwoży już; To święty tor do żywota bram.
 Sam nie czyń nic! Odkąd mój wzrok Zwrócon jest Nań, Mym szczęściem Bóg.
 Jegom jest już, Starty jest wąż; To pewny tor do żywota bram
 `},
-{ numer: "183", tytul: "Miłości ton...( 511 G.W )", zrodlo: 'roxroth', werset: "Iz 1,18", tekst: `
+{ numer: "183", tytul: "Miłości ton...( 511 G.W )", zrodlo: 'roxroth', rel: ["G275"], werset: "Iz 1,18", tekst: `
 1. Miłości ton radośnie w sercu moim brzmi       dC
 Bo moim On, a Jegom ja po wszystkie dni          dC
 Dla Niego też me światło w świecie lśni          FC
@@ -3475,7 +3476,7 @@ Skąd wiem że mi przebaczył grzechy Boży Syn
 Skąd wiem ze mnie, uczynił dzieckiem swym
 To Jego głos brzmi w sercu mym
 `},
-{ numer: "184", tytul: "Czekaj duszo moja", zrodlo: 'roxroth', werset: "Ps 42,12", tekst: `
+{ numer: "184", tytul: "Czekaj duszo moja", zrodlo: 'roxroth', rel: ["G200", "SP375"], werset: "Ps 42,12", tekst: `
 Czekaj duszo moja, w pokornej czci!		          eDCe
 Zbytnia żałość twoja, Pan pomoże ci! 		        eDCDe
 Wnet zniknie cień i nastanie dzień,
@@ -3497,7 +3498,7 @@ Wnet ustana skargi, Pan lud przyjmie swój.
 Gdy minął złości, gdy zniknie ból,
 Poczną się radości wieczystych pól....
 `},
-{ numer: "185", tytul: "Drogi kres", zrodlo: 'roxroth', werset: "1Tm 1,15-16", tekst: `
+{ numer: "185", tytul: "Drogi kres", zrodlo: 'roxroth', rel: ["G32"], werset: "1Tm 1,15-16", tekst: `
 Drogi kres coraz wyraźniej bliżej,      		      DGD
 Mijają wieki, lata, pory i dni.      		         D A
 Myśli ma leć do Pana wyżej,          		        DGD
@@ -3523,7 +3524,7 @@ Niech Ciebie chwali mój każdy krok.
 Ty niewolnika czynisz swobodnym,
 głuchym słuch przywracasz, a ślepym wzrok.
 `},
-{ numer: "186", tytul: "Ni znaczyć, ni błyszczeć", zrodlo: 'roxroth', werset: "2Tm 2,21", tekst: `
+{ numer: "186", tytul: "Ni znaczyć, ni błyszczeć", zrodlo: 'roxroth', rel: ["G68", "SP491"], werset: "2Tm 2,21", tekst: `
 Ni znaczyć, ni błyszczeć nie chcę, ja czekam u Pańskich nóg,     aEadE
 Czy mnie, tej skorupy biednej, On w służbie by użyć mógł.        aEadEa
 Więc daję Mu serce swoje, by On swej oliwy w nie wlał ,          CGFE
@@ -3545,7 +3546,7 @@ Gdy mnie do swej chwały przywiedzie, gdy zetrze skażenie z mych lic.
 O błogo ni lśnić ni znaczyć ! Dopełnię tak czynów dwóch:
 Swojego uwielbię Pana, swe ciało uniżę w proch.
 `},
-{ numer: "187", tytul: "Mała łódka… (523)", zrodlo: 'roxroth', werset: "Mk 4,39", tekst: `
+{ numer: "187", tytul: "Mała łódka… (523)", zrodlo: 'roxroth', rel: ["SP523"], werset: "Mk 4,39", tekst: `
 Mała łódka drży na grzbiecie rozszalałych fal.           e C D e
 Wiatr nią pędzi jak szalony, pędzi łódkę w dal.          e C D e
 Drży załoga trwogą zdjęta pozbawiona sił,                e C D e
@@ -3614,7 +3615,7 @@ Ref.:  Musisz wrócić do swego Boga		a
        Jedna tylko prowadzi tam droga		a
        Jest nią Chrystus Zbawiciel i Pan		G
 `},
-{ numer: "190", tytul: "O Panie, pragnie dusza ma… (270)", zrodlo: 'roxroth', werset: "Rz 12,2", tekst: `
+{ numer: "190", tytul: "O Panie, pragnie dusza ma… (270)", zrodlo: 'roxroth', rel: ["G281", "SP270"], werset: "Rz 12,2", tekst: `
 O Panie, pragnie dusza ma		d A7
 Dla Ciebie święcie żyć,		F C d
 Bo wiem, że jest to wola Twa,		d A7
@@ -3633,7 +3634,7 @@ Twej chwały blask mi dan.
 Na obraz Twój przekształcaj mię
 W on doskonały stan.
 `},
-{ numer: "191", tytul: "Czyś słyszał, że Kościół jest żywy… (600)", zrodlo: 'roxroth', werset: "1P 2,5", tekst: `
+{ numer: "191", tytul: "Czyś słyszał, że Kościół jest żywy… (600)", zrodlo: 'roxroth', rel: ["SP600"], werset: "1P 2,5", tekst: `
        G                    D D7              G G7
 Czyś słyszał, że Kościół jest żywy, gdzie Chrystus kapłanem jest sam,
        G             C  G G7              D D7
@@ -3653,7 +3654,7 @@ gdzie dary Swe w sposób cudowny, Bóg Święty wybranym swym da?
 Czyś słyszał, że Kościół jest żywy, że miłość zasadą jest tam,
 gdzie ludzie to bracia prawdziwi, a głową i ojcem - Bóg sam?
 `},
-{ numer: "192", tytul: "Tak, jakim jest… (213)", zrodlo: 'roxroth', werset: "J 1,29", tekst: `
+{ numer: "192", tytul: "Tak, jakim jest… (213)", zrodlo: 'roxroth', rel: ["SP213"], werset: "J 1,29", tekst: `
      C            G          C        G              F
 Tak, jakim jest - nic nie mam, nie, prócz tego, że mnie głos Twój zwie,
    C    C7  F   f                  G G7 C
@@ -3709,7 +3710,7 @@ Już nie będę lękał się i będę żył. /x2
 Będę żył, bo mój Pan świętą szatę dla mnie ma.
 Włożę ją i dla niego będę żył. /x2
 `},
-{ numer: "195", tytul: "Daj Panie, życie duszy mej", zrodlo: 'roxroth', werset: "Ez 36,26", tekst: `
+{ numer: "195", tytul: "Daj Panie, życie duszy mej", zrodlo: 'roxroth', rel: ["G249"], werset: "Ez 36,26", tekst: `
 Daj Panie, życie duszy mej,		a G C
 Stwórz we mnie serce, myśli czyste,		F C G
 Darować wszystko możesz mi,		a G C
@@ -3742,7 +3743,7 @@ Zbawiciel świata Bóg		H7 E
 Dlatego śpiewam Mu.		H7 E
 Ref:/ Emmanuel /x3  Bóg jest z nami		E H7 A H7 E A  E H7 E
 `},
-{ numer: "197", tytul: "Ach, oby Zbawcy wzór cierpienia… (222)", zrodlo: 'roxroth', werset: "1P 2,21", tekst: `
+{ numer: "197", tytul: "Ach, oby Zbawcy wzór cierpienia… (222)", zrodlo: 'roxroth', rel: ["SP222"], werset: "1P 2,21", tekst: `
 Ach, oby Zbawcy wzór cierpienia		e a
 Głęboko utkwił w sercu mym,		C D e
 I cel mojego był dążenia		e a
@@ -3766,7 +3767,7 @@ Jaki tam cudny pokój wionie! Ja tam przebywać zawsze chcę.
 Przez krew w Nim jestem pojednany Tutaj i kiedyś wiecznie tam,
 Z Nim będę razem połączony, Gdy wejdę stąd do niebios bram.
 `},
-{ numer: "198", tytul: "Budzi mnie znów Łaska Twa…", zrodlo: 'roxroth', werset: "Ps 90,14", tekst: `
+{ numer: "198", tytul: "Budzi mnie znów Łaska Twa…", zrodlo: 'roxroth', rel: ["G156"], werset: "Ps 90,14", tekst: `
 Budzi mnie znów Łaska Twa i do pracy wzywa już;		C F C G
 Strzeż mię Boże pośród dnia, Tyś mej duszy wierny stróż.	C F C G (C) 
 Dobroć Twoja i w tę noc strzegła domu mego wrót;		G C F G
@@ -3782,7 +3783,7 @@ Lecz światłości biały kwiat niechaj świeci duszy mej.
 Niechaj kwitnie na Twą cześć na pożytek braciom mym,
 Bym się mógł do Ciebie wznieść po skończonym życiu tym.
 `},
-{ numer: "199", tytul: "Chwalże, ma duszo, Mocarza i Króla", zrodlo: 'roxroth', werset: "Ps 103,1", tekst: `
+{ numer: "199", tytul: "Chwalże, ma duszo, Mocarza i Króla", zrodlo: 'roxroth', rel: ["SP8"], werset: "Ps 103,1", tekst: `
 Chwalże, ma duszo, Mocarza i Króla wszechświata! D h fis G A D
 Niech się twa prośba gorąca z podzięką przeplata D h fis G A D
 W górę się zwróć, Harfo i lutnio, się zbudź! D G D A
@@ -3840,7 +3841,7 @@ gdy Pan powróci zabrać Kościół Swój.
 
 Panie Jezu przyjdź…
 `},
-{ numer: "201", tytul: "Usłyszałem o historii…", zrodlo: 'roxroth', werset: "Ap 12,11", tekst: `
+{ numer: "201", tytul: "Usłyszałem o historii…", zrodlo: 'roxroth', rel: ["G59"], werset: "Ap 12,11", tekst: `
 Usłyszałem o historii	C
 Że Zbawiciel przyszedł z glorii,	F C
 Na Kalwarii oddał życie Swe	C
@@ -3869,7 +3870,7 @@ Gdzie za kryształowym morzem tam Ulice złotem lśnią.
 Gdzie anielskie chóry w pieśniach Sławią dzieło odkupienia
 gdy nadejdzie utęskniony dzień, Do ich dołączę pień.
 `},
-{ numer: "202", tytul: "Gdyś się całkiem oddał Panu", zrodlo: 'roxroth', werset: "Ga 2,20", tekst: `
+{ numer: "202", tytul: "Gdyś się całkiem oddał Panu", zrodlo: 'roxroth', rel: ["G33", "SP260"], werset: "Ga 2,20", tekst: `
 
 Gdyś się całkiem oddał Panu,	d C d
 Wtedy z ziarna wzrasta źdźbło;  C d
@@ -3909,7 +3910,7 @@ Gdy cię Jego kształci wpływ:
 Już nie żyję, jużem w grobie,
 Chrystus tylko we mnie żyw.
 `},
-{ numer: "203", tytul: "Nie mów mi", zrodlo: 'roxroth', werset: "1 Kor 2,2", tekst: `
+{ numer: "203", tytul: "Nie mów mi", zrodlo: 'roxroth', rel: ["G267"], werset: "1 Kor 2,2", tekst: `
 Nie mów mi o strojnych szatach, 	D
 książkach pełnych ludzkiej wiedzy. A
 O doktrynach i dogmatach,  h
@@ -3994,7 +3995,7 @@ Bóg nam posłał Syna Swego,
 By przez krew zgniótł złego moc,
 Za to wiecznie chcemy sławić Jego łaskę w dzień i w noc.
 `},
-{ numer: "SP2", tytul: "Barankowi chwałę, cześć", zrodlo: 'pielgrzym', rox: "166", werset: "Ap 5,12", tekst: `
+{ numer: "SP2", tytul: "Barankowi chwałę, cześć", zrodlo: 'pielgrzym', rel: ["166"], werset: "Ap 5,12", tekst: `
 1. Barankowi chwałę, cześć, Wszyscy wiecznie chcemy nieść,    CGCGC
 To potężny z Judy Lew, On zwyciężył przez Swą krew. 		        ad
 Chwała Barankowi! GC
@@ -4134,7 +4135,7 @@ Pomóż wszystkie nasze siły Tobie tu poświęcić raz,
 By w królestwie Twym służyły,
 Nim do Siebie wezwiesz nas.
 `},
-{ numer: "SP8", tytul: "Chwalże, ma duszo, Mocarza", zrodlo: 'pielgrzym', rox: "199", werset: "Ps 103,1", tekst: `
+{ numer: "SP8", tytul: "Chwalże, ma duszo, Mocarza", zrodlo: 'pielgrzym', rel: ["199"], werset: "Ps 103,1", tekst: `
 Chwalże, ma duszo, Mocarza i Króla wszechświata! D h fis G A D
 Niech się twa prośba gorąca z podzięką przeplata D h fis G A D
 W górę się zwróć, Harfo i lutnio, się zbudź! D G D A
@@ -4263,7 +4264,7 @@ Jedyny w Trójcy Bóg,
 Jak od początku trwa,
 Tak zawsze będzie trwał — Niech cześć na wieki ma!
 `},
-{ numer: "SP13", tytul: "Jezusowi chcę śpiewać ku chwale", zrodlo: 'pielgrzym', rox: "092", werset: "Ps 40,3", tekst: `
+{ numer: "SP13", tytul: "Jezusowi chcę śpiewać ku chwale", zrodlo: 'pielgrzym', rel: ["092"], werset: "Ps 40,3", tekst: `
 1. Jezusowi chcę śpiewać ku chwale,	E A E
 Bo On jest siłą mą, życiem mym.	fis H7
 On ratował mnie z nędzy i śmierci.	E E7 A a
@@ -4323,7 +4324,7 @@ Wzdychaniem będę Ciebie czcił.:]
 W niebiesiech chwalić Cię pospołu Ze zbawionymi będzie lżej.
 [:Po tysiąckroć tam będzie zbór Powtarzał swój dziękczynny chór.:]
 `},
-{ numer: "SP15", tytul: "Gdy na ten świat", zrodlo: 'pielgrzym', rox: "017", werset: "Ps 8,4", tekst: `
+{ numer: "SP15", tytul: "Gdy na ten świat", zrodlo: 'pielgrzym', rel: ["017"], werset: "Ps 8,4", tekst: `
 1. Gdy na ten świat spoglądam, wielki Boże,		         EAD
 Coś stworzył go wszechmocnym słowem Swym,		           E A (E)
 A kiedy znów na te narody spojrzę,			                 AD
@@ -4360,7 +4361,7 @@ Gdy olśni mię Twej chwały wieczny blask,
 Ref.: /:Me serce wtedy hymn zaśpiewa Ci:
 Jak wielkimś Ty, jak wielkimś Ty!:/
 `},
-{ numer: "SP16", tytul: "Królu niebios", zrodlo: 'pielgrzym', rox: "133", werset: "Iz 9,6", tekst: `
+{ numer: "SP16", tytul: "Królu niebios", zrodlo: 'pielgrzym', rel: ["133"], werset: "Iz 9,6", tekst: `
 1. Królu niebios, któż imienia Twego zgłębi treść? 		             dABg FCF(A)
 Któż wspaniałe światów gmachy, Któż Ci pomógł wznieść?            dABg dAd
 Tylko w łaski Twej osłonie Żywy zostać śmiem. 		                  FCF   CA
@@ -4743,7 +4744,7 @@ Zbawiciel już u drzwi;
 On wejdzie niespodzianie,
 Obetrze twoje łzy.
 `},
-{ numer: "SP29", tytul: "Jak pięknie lśni jutrzenki blask", zrodlo: 'pielgrzym', rox: "005", werset: "Iz 11,1", tekst: `
+{ numer: "SP29", tytul: "Jak pięknie lśni jutrzenki blask", zrodlo: 'pielgrzym', rel: ["005"], werset: "Iz 11,1", tekst: `
 Jak pięknie lśni jutrzenki blask, od Pana pełnej prawd i łask!     ad
 To zacny szczep Jessego,					                                      G C E7
 Tyś to Dawida Syn, nasz Król, najdroższy Oblubieniec mój,          ad
@@ -5248,55 +5249,34 @@ Pan sprawiedliwy oto spłaca długi Za Swoje sługi.
 5. O miłość wielka, miłość to bez miary Podjęła chętnie te okropne kary.
 Chciałem rozkoszą tutaj być pojony — Tyś był męczony.
 `},
-{ numer: "SP49", tytul: "Jezu, życia mego życie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jezu, życia mego życie,
-Jezu, śmierci śmierci mej,
-Tyś to dla mnie tak obficie Męki znosił w duszy Swej;
-Dałeś bić się, ukrzyżować,
-By od śmierci mnie zachować.
-Za przelanie Twojej krwi Wieczne,
-Panie, dzięki Ci!
-
-2. Za mnie Ty znosiłeś, Panie,
-Szyderstw i potwarzy rój,
-Uwięzienie, razy, plwanie,
-Sprawiedliwy Zbawco mój;
-Byle tylko mnie ocalić I szatańską moc obalić.
-Za przelanie Twojej krwi Niezliczone dzięki Ci!
-
-3. Ciebie bez litości bito,
-Bym ja wolny był od mąk;
-Bluźnierstwami Cię okryto,
-Abym ja odetchnąć mógł.
-Zawisnąłeś bez ochłody,
-Abym ja mógł wejść na gody.
-Za Twe rany, za Twe łzy Tysiąckrotne dzięki Ci!
-
-4. Ciebie okrył świat niesławą,
-Tyś cierpliwie znosił znój;
-Nawet śmierć poniosłeś krwawą,
-Za mnie dałeś żywot Swój.
-Mnie to chciałeś uratować,
-Chwałą Swą ukoronować.
-Póki życie we mnie tkwi,
-Niezliczone dzięki Ci!
-
-5. Twą pokorą zapłaciłeś Za wyniosłą pychę mą;
-Gorzką śmierć mi osłodziłeś,
-Zbawicielu, śmiercią Twą.
-Im jest większa hańba Twoja,
-Tym zacniejsza chwała moja.
-Póki życie we mnie tkwi,
-Niezliczone dzięki Ci!
-
-6. Dzięki,
-Jezu mój kochany,
-Za zebrany w śmierci plon,
-Za Twe męki, za Twe rany,
-Za męczeński, gorzki zgon;
-Za Twą trwogę, za Twe drżenie,
-Niezliczone udręczenie,
-Za przelanie Twojej krwi Wieczne, wieczne dzięki Ci!
+{ numer: "SP49", tytul: "Jezu, życia mego życie", zrodlo: 'pielgrzym', rel: ["G38"], tekst: `
+C                          a          C                                     a
+Jezu życia mego życie, Jezu, śmierci śmierci   mej,
+C                                a            C                                 a
+Tyś to dla mnie tak obficie  męki znosił w duszy Swej;
+           C                     a                     C                        a
+Dałeś bić się, ukrzyżować, by od śmierci mnie zachować.
+             C                     a                      C                    a
+Za przelanie Twojej krwi, Wieczne Panie dzięki Ci!
+   Za mnie Ty znosiłeś Panie ,szyderstw i potwarzy rój,
+   Uwięzienie , razy ,plwanie, sprawiedliwy Zbawco mój;
+   Byle tylko mnie ocalić i szatańską moc obalić.
+   Za przelanie Twojej krwi niezliczone dzięki Ci!
+Ciebie bez litości bito, bym ja wolny był od mąk;
+Bluźnierstwami Cię okryto, abym ja odetchnąć mógł.
+Zawisnąłeś bez ochłody ,abym ja mógł wejść na gody.
+Za Twe rany, za Twe łzy tysiąckrotne dzięki Ci!
+   Ciebie okrył świat niesławą, Tyś cierpliwie znosił znój     Nawet śmierć poniosłeś krwawą,za mnie dałeś żywot Swój.
+   Mnie to chciałeś uratować, chwałą Swą ukoronować.
+   Póki życie we mnie tkwi, niezliczone dzięki Ci!
+Twą pokorą zapłaciłeś za wyniosłą pychę mą;
+Gorzką śmierć mi osłodziłeś, Zbawicielu , śmiercią Twą.
+Im jest większa hańba Twoja, tym zacniejsza chwała moja.
+Póki życie we mnie tkwi , niezliczone dzięki Ci!
+   Dzięki Jezu mój kochany, za zebrany w śmierci plon,
+   Za Twe męki, za Twe rany, za męczeński, gorzki zgon;
+   Za Twą trwogę, za Twe drżenie, niezliczone udręczenie,
+   Za przelanie Twojej krwi wieczne, wieczne dzięki Ci!
 `},
 { numer: "SP50", tytul: "Najdroższy Jezu, czyjaż wielka wina", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Najdroższy Jezu, czyjaż wielka wina Na krzyż Bożego,
@@ -5434,29 +5414,43 @@ Niech wpatrzon okiem wiary W miłości Twojej znak,
 Do serca Cię przycisnę;
 Jak błogo umrzeć tak!
 `},
-{ numer: "SP54", tytul: "Strumyków pięć I źródeł pięć", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Strumyków pięć I źródeł pięć Z jednego tryska zdroju.
-Mój bracie, przyjdź Z tych źródeł pić,
-A rany twe się zgoją.
+{ numer: "SP54", tytul: "Strumyków pięć I źródeł pięć", zrodlo: 'pielgrzym', rel: ["G254"], tekst: `
+       a         G       d        a
+Strumieni pięć i źródeł pięć
+    a           G          a
+Z jednego tryska zdroju.
+      a           G            d          a
+Mój bracie przyjdź ze zdroju pić,
+    a       G          a
+A rany twe się zgoją!
+        C         G        d        a
+Ten czysty zdrój, o Jezu mój,
+      a             G     a
+Toś Ty z Swoimi rany!
+          C             G           d        a
+W strumieniach tych zostanie grzech
+   a         G        a
+I żywot mój skalany.
 
-2. Ten czysty zdrój, O Jezu mój,
-Toś Ty z Twoimi rany!
-W strumieniach tych Zatonie grzech I żywot mój skalany.
-
-3. Strumyków pięć Mą grzeszną chęć I myśli zmieni płonne.
-Przez świętą krew Jam jednym z drzew,
+Strumieni pięć mą grzeszną chęć
+I myśli zmieni płonne.
+Przez świętą krew jam jednym z drzew,
 Co wiecznie są zielone.
 
-4. Tyś czysty zdrój,
-O Panie mój,
+Tyś czysty zdrój, o Panie mój,
 Baranku Boży, Chryste!
-Me grzechy zmyj,
-W mym sercu żyj;
-Przez Ciebie ono czyste.
+Me grzechy zmyj, w mym sercu żyj,
+Przez Ciebie ono czyste!
 
-5. Strumieni pięć I źródeł pięć Na nowe ziemi płynie.
-U jasnych wód Tam Boży lud;
+Strumieni pięć i źródeł pięć
+Na nowej ziemi płynie.
+U jasnych wód, tam Boży lud,
 Tam zgaśnie me pragnienie.
+
+Ten czysty zdrój, o Jezu mój,
+Toś Ty z Swoimi rany!
+W strumieniach tych zostanie grzech
+I żywot mój skalany.
 `},
 { numer: "SP55", tytul: "Tysiąckrotnie pozdrowiony", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Tysiąckrotnie pozdrowiony Bądź mi,
@@ -5631,7 +5625,7 @@ Ty nas nie zostawisz w ziemi,
 Gdyż członkamiśmy Twoimi,
 Chwałą nas obleczesz.
 `},
-{ numer: "SP61", tytul: "Jezus żyje, z Nim i ja!", zrodlo: 'pielgrzym', rox: "159", werset: "J 14,19", tekst: `
+{ numer: "SP61", tytul: "Jezus żyje, z Nim i ja!", zrodlo: 'pielgrzym', rel: ["159", "G229"], werset: "J 14,19", tekst: `
 Jezus żyje, z Nim i ja! Śmierci, gdzież twej grozy cienie?      e H7 e
 Jezus żyje, więc mi da Zmartwychwstanie i zbawienie.
 /Do Swej chwały przyjmie mię, Tej ufności trzymam się./×2       a e H7 e
@@ -6058,38 +6052,29 @@ Zlej te siły pierwszych dni,
 Coś dla ludu przyrzekł Swego,
 Byśmy chwałę wznieśli Ci.
 `},
-{ numer: "SP79", tytul: "O Boże, Duchu, o Światłości", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O Boże Duchu, o Światłości,
-Co w cieniu śmierci świecisz nam,
-Opiera Ci się moc ciemności,
-Nie cierpi Ciebie złość i kłam,
-Lecz ja się Tobie poddać wolę I Tobie zwierzyć swą niedolę.
+{ numer: "SP79", tytul: "O Boże, Duchu, o Światłości", zrodlo: 'pielgrzym', rel: ["G140"], tekst: `
+   a                      G            a                                          G            a
+O Boże Duchu ,o Światłości, co w cieniu śmierci świecisz nam,
+   G                  a                                 G                    E
+Opiera Ci się moc ciemności, nie cierpi Ciebie złość i kłam,
+       a                    G            a          G                        E
+Lecz ja się Tobie poddać wolę i Tobie zwierzyć swą niedolę.
 
-2. W mym sercu wszystko wykryj, Panie,
-Co nie jest czystym w świetle Twym!
-Niech boli grzechów odkrywanie,
-Gdy tylko jest zbawieniem mym.
-Ty wyswobodzisz mnie z ciemności,
-Abym obcował w Twej światłości.
+     W mym sercu wszystko wykryj Panie, co nie jest czystym w świetle Twym!
+     Niech boli grzechów odkrywanie, gdy tylko jest zbawieniem mym.
+     Ty wyswobodzisz mnie z ciemności, abym obcował w Twej światłości.
 
-3. Grzechowi tu nikt nie podoła,
-Nie wskóram nic wysiłkiem mym. Duch,
-Panie, mnie odrodzić zdoła,
-Bym czystym był dziecięciem Twym. Bądź,
-Duchu, życiem ducha mego,
-Bo we mnie nie ma nic dobrego.
+Grzechowi tu nikt nie podoła, nie wskóram nic wysiłkiem mym.
+Duch, Panie, mnie odrodzić zdoła, bym czystym był dziecięciem Twym.
+Bądź, Duchu życiem ducha mego, bo we mnie nie ma nic dobrego.
 
-4. O życia Zdroju, co nam płyniesz Z niebieskich, kryształowych twierdz,
-W padole przecież nie ominiesz Pragnących i pokornych serc.
-O Duchu, spójrz na biedę moją,
-Ach, pokrzep mnie z żywota zdroju!
+     O życia zdroju, co nam płyniesz z niebieskich, kryształowych twierdz,
+     W padole przecież nie ominiesz pragnących i pokornych serc.
+     O Duchu spójrz na biedę moją, ach pokrzep mnie z żywota zdroju!
 
-5. Przybliżę teraz się do Ciebie,
-Porzucę, co znikome, czcze;
-Zapomnieć chcę samego siebie I czekać, aż objawisz się.
-Wszak Ciebie, Duchu,
-Światło z nieba,
-Na próżno czekać nie potrzeba.
+Przybliżę teraz się do Ciebie, porzucę co znikome czcze;
+Zapomnieć chcę samego siebie i czekać aż objawisz się,
+Wszak Ciebie, Duchu, Światło z nieba, na próżno czekać nie potrzeba.
 `},
 { numer: "SP80", tytul: "Oby, Jezu, znów w tym świecie", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Oby,
@@ -6493,7 +6478,7 @@ Ufność, nadzieję wlewa w mdłych;
 W ciężkich pokusach krzepi ich,
 Bóg kocha nas!
 `},
-{ numer: "SP95", tytul: "Miłość cudowna", zrodlo: 'pielgrzym', rox: "009", werset: "Rz 5,8", tekst: `
+{ numer: "SP95", tytul: "Miłość cudowna", zrodlo: 'pielgrzym', rel: ["009"], werset: "Rz 5,8", tekst: `
 Miłość cudowna za mną szła, gdym tonął w grzech,          GD
 Kiedym już szedł do nędzy dna, zdradzon od wszech,        DG
 Gdy wszelki blask nadziei zbladł, O, rozkosz ta!		        GCa
@@ -6511,7 +6496,7 @@ dla mnie na krzyżu ponieść zgon, wszystkim mi być;
 Wznieść stąd do nieba łaski most, zwolnić od zła,
 Duszy ratunek dać i wzrost ta miłość szła.
 `},
-{ numer: "SP96", tytul: "O, ta miłość Twoja, Panie", zrodlo: 'pielgrzym', rox: "076", werset: "Rz 5,5", tekst: `
+{ numer: "SP96", tytul: "O, ta miłość Twoja, Panie", zrodlo: 'pielgrzym', rel: ["076"], werset: "Rz 5,5", tekst: `
 O, ta miłość Twoja, Panie, Niepojęta w cudzie swym.	a E a E a C a E7 a
 Jest jak morskie fale w stanie Rozlać się tu w sercu mym.	E a E a C a E7 a
 Już napełnia serce moje Twej miłości silny prąd,	C G a E a G a G C
@@ -6527,7 +6512,7 @@ Wielkie jest Twe zmiłowanie, i przystanią mocną Tyś.
 O, ta miłość Twoja, Panie, Ta jest niebem w życiu mi,
 Da mi wieczne królowanie, gdzie Twa chwała cudnie lśni.
 `},
-{ numer: "SP97", tytul: "Podziwiam, podziwiam", zrodlo: 'pielgrzym', rox: "153", werset: "Ga 2,20", tekst: `
+{ numer: "SP97", tytul: "Podziwiam, podziwiam", zrodlo: 'pielgrzym', rel: ["153", "G25"], werset: "Ga 2,20", tekst: `
 1. Podziwiam, podziwiam niezmiernej miłości czyn,        aE
 Zdumiewa mnie łaska, co tyle zgładziła win. Ea
 Przejmuje mnie trwoga, gdy pomnę, jak Jezus zmarł,  aE
@@ -6547,7 +6532,7 @@ Na wieki już obraz ten wryty jest w duszę mą.
 On tylko mą chlubą i w życiu mym będzie lśnił,
 Aż ujrzę Go w chwale i wiecznie z Nim będę żył.
 `},
-{ numer: "SP98", tytul: "Przewyższa rozum wielka miłość Twa", zrodlo: 'pielgrzym', rox: "170", werset: "Ef 3,18-19", tekst: `
+{ numer: "SP98", tytul: "Przewyższa rozum wielka miłość Twa", zrodlo: 'pielgrzym', rel: ["170", "G93"], werset: "Ef 3,18-19", tekst: `
 1. Przewyższa rozum wielka miłość Twa,          		      aGa
 Mój Zbawicielu, jednak pragnę ja           			          CGC
 /Miłości Twej głębiny wielkie znać        			           FGCd
@@ -6706,26 +6691,34 @@ Jezus, co się w niebo wzniósł.
 Zbiera i prowadzi w bój I buduje Kościół Swój:
 Jezus, co obiecał przyjść.
 `},
-{ numer: "SP104", tytul: "Czy znasz to imię", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Czy znasz to imię, w którym jest zbawienie,
-Dane nam przez Bożą moc?
-Tchnie ziemia, morze cudnym tym pragnieniem Wielbić je i w dzień i w noc.
+{ numer: "SP104", tytul: "Czy znasz to imię", zrodlo: 'pielgrzym', rel: ["G224"], tekst: `
+1.  Czy znasz to imię, w którym jest zbawienie,             e H7
+     Dane nam przez Bożą moc?                                       H7 e
+     Tchnie ziemia, morze cudnym tym pragnieniem       e H7
+     Wielbić je i w dzień i w noc.                                      H7 e
 
-Ref.: Imię Jezus, cudne imię Jezus!
-Czyż kto zacniejsze nad nie zna?
-Wszak nad imiona wszystkie imię Jezus Głośnym echem w niebie gra.
+     ref.: Imię Jezus, cudne imię Jezus!                       G D
+          Czyż kto zacniejsze nad nie zna?                 D  e
+         Wszak nad imiona wszystkie imię Jezus       G D
+          Głośnym echem w niebie gra.                     D H7 e
 
-2. To imię Jezus zawsze jasno świeci Wpośród nocy, bólów, bied.
+2. To imię Jezus zawsze jasno świeci
+W pośród nocy, bólów, bied.
 Wciąż tli nadziei promyk Bożych dzieci,
 W nim odwagę wzmocnisz wnet.
+      ref.: Imię Jezus, cudne imię Jezus!
 
 3. Gdy się złamane serce w nim zanurzy,
 Znajdzie tam cudowny lek,
 Choć głębią miota orkan strasznej burzy,
 Pan uciszy wichru jęk.
+        ref.: Imię Jezus, cudne imię Jezus!
 
-4. Gdy przyjdzie czas, imiona sławne zgasną, — Imię Jezus będzie żyć;
-Jak purpurowy odblask zorzy jasnej Będzie we wieczności lśnić.
+4. Gdy przyjdzie czas, imiona sławne zgasną,
+Imię Jezus będzie żyć;
+Jak purpurowy odblask zorzy jasnej
+Będzie we wieczności lśnić.
+            ref.: Imię Jezus, cudne imię Jezus!
 `},
 { numer: "SP105", tytul: "Golgoty to szczyt", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Golgoty to szczyt,
@@ -6756,7 +6749,7 @@ On ciszą wśród burz,
 Pokojem dla dusz;
 Pod krzyżem jest niebios próg.
 `},
-{ numer: "SP106", tytul: "Ja pragnę Jezu śpiewać", zrodlo: 'pielgrzym', rox: "138", werset: "Kol 1,20", tekst: `
+{ numer: "SP106", tytul: "Ja pragnę Jezu śpiewać", zrodlo: 'pielgrzym', rel: ["138"], werset: "Kol 1,20", tekst: `
 1. Ja pragnę Jezu śpiewać ku twej chwale,	C G
 wysławiać łaski niewymownej cud ,	C
 Podziwiać muszę Twoje dzieło stale,	F C G
@@ -6851,7 +6844,7 @@ Ten krzyż nam zdobi skroń I w boju daje broń,
 Do zwycięstw wiedzie on.
 Alleluja, sławcie krzyż!
 `},
-{ numer: "SP109", tytul: "Łaski wspaniałej się strumień zlał", zrodlo: 'pielgrzym', rox: "059", werset: "Rz 5,20", tekst: `
+{ numer: "SP109", tytul: "Łaski wspaniałej się strumień zlał", zrodlo: 'pielgrzym', rel: ["059"], werset: "Rz 5,20", tekst: `
 Łaski wspaniałej się strumień zlał,	G D G e
 Większej nad grzech nasz, nad Boży gniew,	D D7 C G
 Z wzgórza Golgoty, gdzie Książę chwał,	D G e
@@ -7020,83 +7013,65 @@ Ku niemu przeto zawsze W niedoli chwilach dąż!
 Ku swej radości poznasz,
 Że Bóg jest Ojcem twym I znajdziesz źródło szczęścia, niewyczerpane w Nim.
 `},
-{ numer: "SP115", tytul: "Pod krzyżem mego Zbawcy", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Pod krzyżem mego Zbawcy Bezpiecznie spocząć śmiem,
-Bo tam wszechmocna chroni dłoń Przed skwarem puszczy mnie;
-Tam dusza ma bezpieczny schron W upalny znajdzie dzień;
-Spragnionych, słabych Zbawcy krzyż Pod swój przygarnia cień.
+{ numer: "SP115", tytul: "Pod krzyżem mego Zbawcy", zrodlo: 'pielgrzym', rel: ["G125"], tekst: `
+      d
+Pod krzyżem mego Zbawcy Bezpiecznie spocząć śmiem,
+       C                                                          d
+ Bo tam wszechmocna chroni dłoń Przed skwarem puszczy mię;
+        d
+ Tam dusza ma bezpieczny schron W upalny znajdzie dzień;
+  C                                                                 d
+ Spragnionych, słabych Zbawcy krzyż Pod swój przygarnia cień.
 
-2. Warowne to schronienie,
-Wypróbowany grunt,
-Gdzie z grzesznym pojednany Bóg Już z nim nie wchodzi w sąd.
-Co Jakub w błogim widział śnie,
-Tym jest na jawie krzyż:
-Drabiną, która wiedzie nas Do tronu łaski wzwyż.
+      Warowne to schronienie, Wypróbowany grunt,
+      Gdzie z grzesznym pojednany Bóg Już z nim nie wchodzi w sąd.
+     Co Jakub w błogim widział śnie, Tym jest na jawie krzyż:
+     Drabiną, która wiedzie nas Do tronu łaski wzwyż.
 
-3. Tu, pod Chrystusa krzyżem Śmierć traci żądło swe,
-W ochronie błogiej Pańskich ran Ratunek czeka mnie;
-Tu Pan z niezmiernej łaski Swej Łotrowi niebo dał;
-Rozpięte Jego ręce nam Wskazują wieczny dział.
+    Tu, pod Chrystusa krzyżem Śmierć traci żądło swe,
+   W ochronie błogiej Pańskich ran Ratunek czeka mnie;
+   Tu Pan z niezmiernej łaski Swej Łotrowi niebo dał;
+   Rozpięte Jego ręce nam Wskazują wieczny dział.
 
-4. Tu zewsząd mnie ogarnia Miłości wielkiej żar,
-Tu widzę, jak wśród srogich mąk Na krzyżu Jezus zmarł.
-Na hańbę sobie muszę rzec;
-Tu cuda widzę dwa — Miłości Jego wielkiej moc I ogrom mego zła.
+   Tu zewsząd mię ogarnia Miłości wielkiej żar,
+   Tu widzę, jak wśród srogich mąk Na krzyżu Jezus zmarł.
+ Na hańbę sobie muszę rzec; Tu cuda widzę dwa
+ — Miłości Jego wielkiej moc I ogrom mego zła.
 
-5. Pod krzyżem już zostanę Po wszystkie życia dni,
-Nie pragnę więcej świateł czczych, Tyś,
-Panie, słońcem mi.
-Niech cały mi przepadnie świat,
-Już nic nie stoję oń;
-Niech moje „ja” pohańbi śmiech,
-Krzyż będzie chlubą mą.
+Pod krzyżem już zostanę Po wszystkie życia dni,
+Nie pragnę więcej świateł czczych, Tyś, Panie, słońcem mi.
+ Niech cały mi przepadnie świat, Już nic nie stoję on;
+ Niech moje „ja" pohańbi śmiech, Krzyż będzie chlubą mą.
 `},
-{ numer: "SP116", tytul: "O, zaśpiewaj ty z radości", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, zaśpiewaj ty z radości,
-Jezus poniósł twe słabości.
-Patrz, jak cały krwią On broczył,
-Niech łzy wdzięczne ronią oczy!
-On za ciebie oddał życie,
-Byś w Nim żywot miał obficie,
-Więc Mu wyznaj grzechy swoje — On oczyści serce twoje.
-
-2. Zguby grzesznik nie ominie,
-Bez Jezusa każdy zginie.
-Cnoty twe — przed Bogiem winy,
-Grzechem są najlepsze czyny.
-Twe zasługi — złudzeń mara;
-Za nie też cię czeka kara.
+{ numer: "SP116", tytul: "O, zaśpiewaj ty z radości", zrodlo: 'pielgrzym', rel: ["G228"], tekst: `
+           e
+1. O, zaśpiewaj ty z radości, Jezus poniósł twe słabości.
+                 H7                                                  e               H7
+Patrz, jak cały krwią On broczył, Niech łzy wdzięczne leją
+e
+oczy! On za ciebie oddał życie, Byś w Nim żywot miał
+                             H7                                           e           H7
+obficie, Więc Mu wyznaj grzechy swoje — On oczyści serce
+e
+twoje
+           G                                           D
+2. Zguby grzesznik, nie ominie; Bez Jezusa każdy zginie.
+            e                                          H7
+Cnoty twe — przed Bogiem winy, Grzechem są najlepsze
+                   G                                                  D
+czyny. Twe zasługi — złudzeń mara; Za nie też cię czeka kara.
+           e                                    H7                  e
 Ni na ziemi, ani w niebie Inny nikt nie zbawi ciebie.
 
-3. Czujesz, jak ci grzechy ciążą,
-Jak twą biedną duszę wiążą,
-Jak sumienie twe cię męczy,
-Jak cię nędza twoja dręczy?
-Otóż pójdź z kajdany swymi! — Nie poradzisz sobie z nimi.
-Gdy krew Zbawcy na cię spłynie,
-Odziedziczysz ty zbawienie.
+3. Czujesz, jak ci grzechy ciążą, Jak twą biedną duszę wiążą, Jak sumienie twe cię męczy, Jak cię nędza twoja dręczy? Otóż pójdź z kajdany swymi! — Nie poradzisz sobie z nimi. Gdy krew Zbawcy na cię spłynie, Odziedziczysz ty zbawienie.
 
-4. Jezus tylko zbawić może!
-On i tobie dopomoże Do pokuty i do wiary,
-Bo posiada łaski dary.
-Kto zbawienia chce pewności,
-Niech się chwyci tej ufności.
-Łaska z ran płynąca Pana Może być i tobie dana.
+4. Jezus tylko zbawić może! On i tobie dopomoże Do pokuty
+i do wiary, Bo posiada łaski dary. Kto zbawienia chce pewności, Niech się chwyci tej ufności. Łaska z ran płynąca Pana Może być i tobie dana.
 
-5. Uwierz tylko słowu Pana,
-Wnet się zgoi grzechu rana,
-Bo w Jezusa krwi przelanej Dług twych grzechów jest zmazany.
-Gdy grzech będzie z ciebie zdjęty,
-Będziesz mógł wieść żywot święty,
-Przy czym łaski sprawowanie Da ci siłę i wytrwanie.
+5. Uwierz tylko słowu Pana, Wnet się zgoi grzechu rana, Bo   w Jezusa krwi przelanej Dług twych grzechów jest zmazany.  Gdy grzech będzie z ciebie zdjęty, Będziesz mógł wieść  żywot święty, Przy czym łaski sprawowanie Da ci siłę i  wytrwanie.
 
-6. Oddaj serce Jezusowi,
-Jego chwałę to stanowi.
-On na krzyżu zbawił ciebie;
-Nikt nie wyrwie z grzechu siebie.
-Więc wysławiaj Go za rany, że w nich pokój z Bogiem dany,
-I wyznawaj aż do grobu:
-Chrystus mnie odkupił Bogu.
+6. Oddaj serce Jezusowi, Jego chwałę to stanowi. On na krzyżu zbawił ciebie; Nikt nie wyrwie z grzechu siebie. Więc wysławiaj Go za rany, Że w nich pokój z Bogiem dany,
+I wyznawaj aż do grobu: Chrystus mnie odkupił Bogu.     nn
 `},
 { numer: "SP117", tytul: "Przesłodka jest wieść o Jezusie", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Przesłodka jest wieść o Jezusie,
@@ -7144,7 +7119,7 @@ A potem świadcz i śpiewaj,
 Jak błogo było tam!
 Wszak droga przez Golgotę Do niebios wiedzie bram.
 `},
-{ numer: "SP119", tytul: "Tam na wzgórzu stał", zrodlo: 'pielgrzym', rox: "140", werset: "1Kor 1,18", tekst: `
+{ numer: "SP119", tytul: "Tam na wzgórzu stał", zrodlo: 'pielgrzym', rel: ["140"], werset: "1Kor 1,18", tekst: `
 1. Tam na wzgórzu stał stary, szorstki krzyż,     GC
 Strasznych cierpień i hańby znak.      		         D G (D)
  Obejmuję krzyż gdzie mój skonał Pan,             GC
@@ -7245,7 +7220,7 @@ Nie, nie opuści cię twój Pan.
 Bo On dlań Swoją krew i życie dał.
 Niech pieśń miłości wznosi się do Niego — Gotujcie tron Królowi chwał!
 `},
-{ numer: "SP124", tytul: "Czemuż dusza twoja lgnie", zrodlo: 'pielgrzym', rox: "096", werset: "J 4,14", tekst: `
+{ numer: "SP124", tytul: "Czemuż dusza twoja lgnie", zrodlo: 'pielgrzym', rel: ["096"], werset: "J 4,14", tekst: `
 Czemuż dusza twoja lgnie do światowych znikomości,               dCdC
 które w proch rozsypią się, w których śmierci robak gości?       g       A7
 Szukaj Zbawcy tylko z Nim znajdziesz pokój w świecie złym        d C d C gad
@@ -7270,69 +7245,67 @@ Więc majestat Bożych chwał miej przed okiem wciąż, w pamięci,
 byś w modlitwach odpór dał, gdy cię świat do grzechu nęci.
 Szukaj Zbawcy! Tylko z Nim znajdziesz niebo w świecie złym.
 `},
-{ numer: "SP125", tytul: "Co to za niezliczony tłum", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Co to za nie zliczony tłum,
-Co jakby wód wezbranych szum,
-Zalega obszar wzgórz i niw,
-I każdy zbiega się, kto żyw?
-[:Radosny okrzyk płynie z pól:
-Jezus to, z rodu Dawida Król!:]
+{ numer: "SP125", tytul: "Co to za niezliczony tłum", zrodlo: 'pielgrzym', rel: ["G99"], tekst: `
+D                                            G                             D
+Co to za niezliczony tłum, Co jakby wód wezbranych szum,
+D                                                 A
+Zalega obszar wzgórz i niw, I każdy zbiega się, kto żyw?
+  D
+   Radosny okrzyk płynie z pól:
+   G                               D
+   Jezus to z rodu Dawida Król!
+   D
+   Radosny okrzyk płynie z pól:
+    A                              D
+   Jezus to z rodu Dawida Król!
 
-2. Cóż to za Człowiek, któż to zacz,
-Co zgoi ból, ukoi płacz, że starzy Doń i młodzi lgną;
-Czyż nie przedziwnym cudem On?
-[:I wciąż okrzyki słychać z pól:
-Jezus to, z rodu Dawida Król!:]
-
-3. To Jezus, ów przemożny Pan,
-Co światu na zbawienie dan;
-Na Jego słowo chromy zdrów,
-Z grobowych martwy wstaje snów,
-[:A ślepych okrzyk słychać z pól:
-Jezus to, z rodu Dawida Król!:]
-
-4. O, dzisiaj jeszcze zawsze On Do ziemskich z nieba schodzi stron I puka tam, i puka tu,
-Czy kto się nie obudzi z snu.
-[:I nasza pieśń niech płynie z pól:
-Jezus to, z rodu Dawida Król!:]
-
-5. Pośpieszcie się z grzechowych bied,
-Pan Jezus zgoi rany wnet;
-Przez nasze usta Pan was zwie:
-Pośpieszcie się!
-Pośpieszcie się!
-[:Popłynie śpiew i z serc i z pól:
-Jezus to, z rodu Dawida Król!:]
-
-6. Nie zatwardzajcie serc, o, nie,
-Bo łaski pora kończy się!
-Pan stanie u żywota bram,
-A wtedy biada, biada wam!
-[:To będzie gorzki, straszny ból:
-Odszedł już z rodu Dawida Król!:]
+Cóż to za człowiek, któż to zacz, Co goi ból i koi płacz,
+Że starzy doń i młodzi lgną; Czyż nie przedziwnym cudem On?
+   I wciąż okrzyki słychać z pól:
+   Jezus to z rodu Dawida Król!/2
+To Jezus, ów przemożny Pan, Co światu dla zbawienia dan;
+Na Jego słowo chromy zdrów, Z grobowych martwy wstaje snów,
+   A ślepych okrzyk słychać z pól:
+   Jezus to z rodu Dawida Król!/2
+O, dzisiaj jeszcze zawsze On Do ziemskich z nieba schodzi stron
+I puka tam i puka tu, Czy ktoś się nie obudzi z snu.
+   I nasza pieśń niech płynie z pól:
+   Jezus to z rodu Dawida Król!/2
+Pospieszcie się z grzechowych bied, Pan Jezus zgoi rany wnet;
+Przez nasze usta Pan was zwie: Pospieszcie się! Pospieszcie się!
+   Popłynie śpiew i z serc i z pól:
+   Jezus to z rodu Dawida Król!/2
+Nie zatwardzajcie serc, o nie, Bo łaski czas już kończy się!
+Pan stanie u żywota bram, A wtedy biada, biada wam!
+   To będzie gorzki ,straszny ból:
+   Odszedł już z rodu Dawida Król!/2
 `},
-{ numer: "SP126", tytul: "Cóż to w cichych chwilach nocy", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Cóż to w cichych chwilach nocy W tobie puka tak?
-Bez przestanku ciągle puka — Czegóż jest to znak?
-Nie mów, że to pulsu bicie,
-Musisz głębiej iść;
-Zbawca twój kołacze, prosi:
-Pozwól w serce wnijść!
-
-2. Szybkim krokiem śmierć przychodzi Do pałaców, chat;
-Nie pukając, nie pytając,
-Zrywa życia kwiat.
-Ale Jezus czeka, czeka,
-Aż otworzysz drzwi,
-Wreszcie smutny idzie dalej,
-Wtenczas biada ci!
-
+{ numer: "SP126", tytul: "Cóż to w cichych chwilach nocy", zrodlo: 'pielgrzym', rel: ["G237"], tekst: `
+1. Cóż to w cichych chwilach nocy        e
+    / W tobie puka tak? /x3                         e H7 e
+    Bez przestanku ciągle puka.               e
+    / Czegoż jest to znak? /x3                     e H7 e
+    Nie mów, że to pulsu bicie,                e G
+    Musisz głębiej iść;                             G D
+    Zbawca twój kołacze, prosi:              D a
+    Pozwól w serce wejść!                     H7
+2. Szybkim krokiem śmierć przychodzi
+    / Do pałaców, chat; / 3x
+    Nie pukając, nie pytając,
+    / Zrywa życia kwiat. / 3x
+    Ale Jezus czeka, czeka,
+    Aż otworzysz drzwi,
+    Wreszcie smutny idzie dalej,
+    Wtenczas biada ci!
 3. Będziesz ty na dworze wzywał,
-Prosił: „Wpuść mnie, wpuść!” Ręce będziesz załamywał,
-Rozpacz będzie róść.
-Czyś zapomniał, kto na dworze Musiał długo stać?
-Pan, co z tobą chciał się złączyć,
-Już cię nie chce znać!
+   / Prosił: "Wpuść mię, wpuść!" / 3x
+    Ręce będziesz załamywał,
+    / Rozpacz będzie róść. / 3x
+    Czyś zapomniał, kto na dworze
+    Musiał długo stać?
+    Pan, co z tobą chciał się złączyć,
+    Już cię nie chce znać!
+                                                                 A.C. Coxe
 `},
 { numer: "SP127", tytul: "Czym ci Jezusa miłość jest, czym?", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Czym ci Jezusa miłość jest, czym?
@@ -7912,25 +7885,24 @@ Swego tu nic nie masz!
 5. Ukórz się przed Bogiem,
 Módl się pilnie Jemu I żądaj lekarstwa Sobie niemocnemu; ufaj Jezusowi swemu!
 `},
-{ numer: "SP149", tytul: "Mam Przyjaciela", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Mam Przyjaciela, pełen On miłości,
-On spłacił cenę mej wolności krwią.
-Gdym błądził w grzechu, zaprzedany złości,
-On znalazł mnie, przyciągnął na pierś Swą.
-
-Ref.: Chcesz pytać się o drogie imię Jego,
-Gdzie mieszka On, gdzie szukać Jego masz?
-On zwie się Jezus, u stóp krzyża Swego Dziś czeka ciebie, czy Mu serce dasz.
-
-2. Me serce miłość Jego ozłociła,
+{ numer: "SP149", tytul: "Mam Przyjaciela", zrodlo: 'pielgrzym', rel: ["G86"], tekst: `
+Mam przyjaciela, pełen On miłości,                          dAd
+Zapłacił cenę mej wolności krwią.                             dAd
+Gdym błądził w grzechu zaprzedany złości,             dAd
+On znalazł mię i teraz włada mną.                             dAd
+        Chcesz pytać się o drogie imię Jego,                  FEAd
+        Gdzie mieszka On ,gdzie szukać Jego masz?    FEAd
+        On zwie się Jezus , u stóp krzyża swego            FEAd
+        Dziś czeka ciebie czy Mu serce dasz?                 FEA
+Me serce miłość Jego ozłociła,
 A Jego krzyż balsamem stał się mym,
-Pokój i radość mnie opromieniła,
+Cudowna radość mię opromieniła,
 Jasnością dusza wypełniła się.
-
-3. I tobie On otwiera dziś ramiona,
+          Chcesz pytać się o drogie imię Jego…
+I tobie On otwiera dziś ramiona,
 Więc odłóż grzech i miłość świeckich złud,
-I tobie będzie wina odpuszczona,
-A wtedy poznasz ty Golgoty cud.
+I tobie będzie wina odpuszczona ,
+a wtedy poznasz ty Golgoty cud.
 `},
 { numer: "SP150", tytul: "Powstań, powstań z nieprawości", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Powstań, powstań z nieprawości,
@@ -8063,27 +8035,26 @@ Tego przyoblecze Chrystus w lśniącą biel.
 Duszo, pójdź więc dzisiaj za Chrystusem w ślad,
 A ten złudny porzuć świat!
 `},
-{ numer: "SP155", tytul: "Przyjacielu, patrz", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Przyjacielu, patrz, jak marne Twoje życie, pełne zgub.
-Pośpiesz dzisiaj do Jezusa,
-Serce złóż do Jego stóp!
+{ numer: "SP155", tytul: "Przyjacielu, patrz", zrodlo: 'pielgrzym', rel: ["G238"], tekst: `
+1. Przyjacielu, patrz, jak marne              e
+    Twoje życie pełne zgub.                    G H7
+    Pośpiesz dzisiaj do Jezusa,                e
+    Serce złóż do Jego stóp!                    G H7 e
+Ref. On cię zbawi i obmyje,                   e
+       Wszystkie winy twe zakryje / x2     G H7 / e
 
-Ref.: On cię zbawi i obmyje,
-Wszystkie winy twe zakryje,
-[:Wszystkie winy twe zakryje,
-Ten łaskawy Zbawca twój!:]
-
-2. Przyjacielu, patrz, jak pyszne Serce twe, obfite w złość.
-Wyznaj grzechy Jezusowi,
-W serce Go otwarte wpuść!
-
-3. Przyjacielu, słysz, jak głośno Jezus woła ciebie, słysz!
-Śpiesz z ufnością do Jezusa,
-Jego imię w serce wpisz!
-
-4. Przyjacielu, na Golgotę Obróć już spojrzenie swe!
-Tam za ciebie zmarł Syn Boży;
-On i ciebie zbawić chce.
+2. Przyjacielu, patrz, jak pyszne
+    Serce twe, obfite w złość.
+    Wyznaj grzechy Jezusowi,
+    W serce Go otwarte wpuść!
+3. Przyjacielu, słysz, jak głośno
+    Jezus woła ciebie, słysz!
+    Śpiesz z ufnością do Jezusa.
+    Jego imię w serce wpisz!
+4. Przyjacielu, na Golgotę
+    Obróć już spojrzenie swe!
+    Tam za ciebie zmarł Syn Boży;
+    On i ciebie zbawić chce
 `},
 { numer: "SP156", tytul: "O duszo, pośpieszaj do krzyża", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O duszo, pośpieszaj do krzyża!
@@ -8110,7 +8081,7 @@ Z Nim w chwale na wieki żyć tam!
 Nie próżno pod krzyż wiedzie droga,
 Korona już z dala lśni nam.
 `},
-{ numer: "SP157", tytul: "Ojczyzna w górze już otwarta", zrodlo: 'pielgrzym', akordy: false, tekst: `
+{ numer: "SP157", tytul: "Ojczyzna w górze już otwarta", zrodlo: 'pielgrzym', rel: ["G234"], akordy: false, tekst: `
 1. Ojczyzna w górze już otwarta,
 A ty nie zważasz na nią nic;
 Czy myślisz, że niewiele warta, że lepiej będzie indziej biec?
@@ -8203,58 +8174,64 @@ Za Panem swoim w niebios dom!
 O, pójdź, o, pójdź;
 Wierz Jemu, a nie grzechu snom!
 `},
-{ numer: "SP160", tytul: "O wpuść w głębinę duszy, wpuść", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, wpuść w głębinę duszy, wpuść Promienie jasne Bożych słów!
-Dlaczego chcesz światłości ujść?
-Dlaczego dziś nie masz być zdrów?
+{ numer: "SP160", tytul: "O wpuść w głębinę duszy, wpuść", zrodlo: 'pielgrzym', rel: ["G230"], tekst: `
+O wpuść w głębinę duszy, wpuść          a C D a
+Promienie jasne Bożych słów!               C D E
+Dlaczego chcesz światłości ujść?           a C D a
+Dlaczego dziś nie masz być zdrów?       C D Ea  (E)
 
-Ref.: Czemu nie dziś?
-Pan przyjmie cię,
-Na Swoją pierś przytulić chce.
-[:Więc idź już dziś ze skruchy łzą,
-On wyratuje duszę twą!:]
+/ Więc idź już dziś ze skruchy łzą, On wyratuje duszę twą! / ×2
 
 2. Nie marnuj drogich łaski chwil!
 Strwonione raz, nie wrócą znów.
-O, wstań, przed Panem czoło schyl I uwierz Weń, a będziesz zdrów!
+O, wstań, przed Panem czoło schyl
+I uwierz Weń, a będziesz zdrów!
+
+ref.: Więc idź już dziś ze skruchy łzą…
 
 3. Niczego więcej nie ma świat,
 Jak tylko chwilę złudnych snów.
 Na łono Zbawcy pośpiesz rad,
 A będziesz dziś szczęśliwy, zdrów!
 
+ref.: Więc idź już dziś ze skruchy łzą …
+
 4. Nikomu Pan nie broni przyjść,
 Przyjm więc i ty zew Jego słów!
 Kto szczerze chce do Niego iść,
-Ten będzie dziś zbawiony, zdrów!
+Ten będzie dziś zbawiony, zdrów.
+
+ref.: Więc idź już dziś ze skruchy łzą…
 
 5. Ostatni raz Pan woła: Chodź!
 Ten wdzięczny głos w swe serce złów!
 O, zbudź się dzisiaj ze snu, zbudź,
 Pójdź jeszcze dziś — a będziesz zdrów!
 `},
-{ numer: "SP161", tytul: "O, wróć, o, wróć!", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, wróć, o, wróć!
-Wróć do domu z swych dróg!
-Zbiegłeś precz, w obcy kraj,
-Zwiędnął ci szczęścia maj.
+{ numer: "SP161", tytul: "O, wróć, o, wróć!", zrodlo: 'pielgrzym', rel: ["G223", "G280"], tekst: `
+1. O, wróć, o, wróć!                       e
+Wróć do domu z swych dróg!        a  e
+Zbiegłeś precz, w obcy kraj,          a  e
+Zwiędnął ci szczęścia maj.            H7
+O, wróć, o, wróć!
+Jeszcze czeka cię Pan;
+Niech w pokorze już raz
+Serca skruszy się głaz.
 
-Ref.: Do domu Ojca wróć,
+Ref. / Do domu Ojca wróć,
 Zgubione dziecię, wróć!
-Wróć już, do domu wróć!
+Wróć już, do domu wróć!  /2x
 
 2. O, wróć, o, wróć!
-Jeszcze czeka cię Pan;
-Niech w pokorze już raz Serca skruszy się głaz.
-
-3. O, wróć, o, wróć!
 Porzuć straszny ten kraj,
-Gdzie w ciemności wróg zły W serce jad sączy ci!
-
-4. O, wróć, o, wróć!
+Gdzie w ciemności wróg zły
+W serce jad sączy ci!
+O, wróć, o, wróć!
 Ojciec przyjmie cię rad.
 Mile woła On cię,
 Przebaczenie dać chce.
+
+Ref. Do domu Ojca wróć...
 `},
 { numer: "SP162", tytul: "O wstań, rodzinny opuść kraj", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O, wstań, rodzinny opuść kraj,
@@ -8359,78 +8336,77 @@ Jakże prośbie tej odmówić śmiesz?
 Pan za ciebie poniósł krzyż — Pójdź, nim łaski czas przeminie,
 Przyjmij Go i wierz!
 `},
-{ numer: "SP165", tytul: "Patrz, kto stoi u twych drzwi!", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Patrz, kto stoi u twych drzwi!
-Wpuść Go dziś!
-Słodko woła: Otwórz mi!
-Wpuść Go dziś!
-Jezus stoi u twych drzwi,
-Łaskę chce darować ci;
-Wpuść Go, nim przeminą dni!
-Wpuść Go dziś!
+{ numer: "SP165", tytul: "Patrz, kto stoi u twych drzwi!", zrodlo: 'pielgrzym', rel: ["G10", "G235"], tekst: `
+E                                   G      A  E                        G A
+Patrz, kto stoi u twych drzwi!    Wpuść Go dziś!
+E                                 G  A      H7
+Słodko woła: Otwórz mi!     Wpuść Go w serce dziś!
+          E                  A                  E                    A
+Jezus stoi u twych drzwi, Łaskę chce darować ci;
+                   E                    A                 H7
+Wpuść Go, nim przeminą dni! Wpuść Go  w serce dziś!
 
-2. Czy ty słyszysz Jego głos?
-Wpuść Go dziś!
-Szczęsny ci zgotuje los,
-Wpuść Go dziś!
-Radość niesie taki Gość,
-Chce do stołu z tobą siąść;
-Gdy masz Jego, to masz dość.
-Wpuść Go dziś!
+2. Czy ty słyszysz Jego głos? Wpuść Go dziś!
+Szczęsny ci zgotuje los, Wpuść Go dziś!
+Radość niesie taki Gość, Chce do stołu z tobą siąść;
+Gdy masz Jego, to masz dość. Wpuść Go w serce dziś!
 
-3. Dawno stoi smutny tam.
-Wpuść Go dziś!
-To Syn Boży, Jezus Sam.
-Wpuść Go dziś!
-Jakim zacnym gościem Pan!
-On oczyści z grzechu plam,
-Da ci wieczną radość tam.
-Wpuść Go dziś!
+3. Dawno stoi smutny tam. Wpuść Go dziś!
+To Syn Boży, Jezus Sam. Wpuść Go dziś!
+Jakim zacnym gościem Pan! On oczyści z grzechu plam, Da ci wieczną radość tam. Wpuść Go w serce dziś!
 
-4. Patrz,
-On stoi jeszcze wciąż,
-Wpuść Go dziś!
-Póki blisko,
-Z Nim się zwiąż!
-Wpuść Go dziś!
-Chętnie tobie pomóc chce,
-Lecz gdy ty Mu powiesz: nie,
-Słowo to osądzi cię.
-Wpuść Go dziś!
+4. Patrz, On stoi jeszcze wciąż, Wpuść Go dziś!
+Póki blisko, Z Nim się zwiąż! Wpuść Go dziś!
+Chętnie tobie pomóc chce, Lecz gdy ty Mu powiesz: nie,    Słowo to osądzi cię. Wpuść Go w serce dziś!
+
+                                                                          J. B. Atchinson
 `},
-{ numer: "SP166", tytul: "Pójdźcie wszyscy po zbawienie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Pójdźcie wszyscy po zbawienie,
-Pójdźcie wszyscy grzeszni wraz!
-Jezus daje odpuszczenie,
-Dziś przyjemny łaski czas.
-Pójdźcie wszyscy biedni, słabi,
-Obarczeni winą swą,
-Jezus chce i was posilić;
-Pójdźcie, tu radości są!
-
-2. Pójdźcie,
-Żydzi i poganie,
-Do weselnych pójdźcie gód!
-Pójdźcie i wy, chrześcijanie,
-Zaspokoić duszy głód!
-Oto Ojciec was wygląda,
-Wszystkim chce odpuścić dług;
-Szaty, pierścień i obuwie Podaruje wam wasz Bóg.
-
+{ numer: "SP166", tytul: "Pójdźcie wszyscy po zbawienie", zrodlo: 'pielgrzym', rel: ["G236"], tekst: `
+1. Pójdźcie wszyscy po zbawienie,                eH7eH7…...
+    Pójdźcie wszyscy grzeszni wraz!
+    Jezus daje odpuszczenie,
+    Dziś przyjemny łaski czas.
+    Pójdźcie wszyscy biedni, słabi,
+    Obarczeni winą swą,
+    Jezus chce i was posilić; Pójdźcie, tu radości są!
+    Pójdźcie wszyscy po zbawienie,               D
+    Pójdźcie wszyscy grzeszni wraz!              e
+    Jezus daje odpuszczenie,                           D
+    Dziś przyjemny łaski czas.                        H7
+2. Pójdźcie, Żydzi i poganie,
+    Do weselnych pójdźcie gód!
+    Pójdźcie i wy, chrześcijanie,
+    Zaspokoić duszy głód!
+    Oto Ojciec was wygląda,
+    Wszystkim chce odpuścić dług;
+    Szaty, pierścień i obuwie podaruje wam wasz Bóg.
+    Pójdźcie, Żydzi i poganie,
+    Do weselnych pójdźcie gód!
+    Pójdźcie i wy, chrześcijanie,
+    Zaspokoić duszy głód!
 3. Pójdźcie, biedni i bogaci!
-Czemu chcecie z dala stać?
-Dłużej już nie odkładajcie,
-Dziś Mu serce chciejcie dać!
-Idźcie tylko, gdy was wiedzie,
-Idźcie, bo On zbawi was,
-Chromi, ślepi, starzy, młodzi — Dziś dla wszystkich łaski czas!
-
+    Czemu chcecie z dala stać?
+    Dłużej już nie odkładajcie,
+    Dziś Mu serce chciejcie dać!
+    Idźcie tylko, gdy was wezwie,
+    Idźcie, bo On zbawi was,
+    Chromi, ślepi, starzy, młodzi -Dziś dla wszystkich łaski czas!
+     Pójdźcie, biedni i bogaci!
+    Czemu chcecie z dala stać?
+    Dłużej już nie odkładajcie,
+    Dziś Mu serce chciejcie dać!
 4. Pójdźcie i wy, pokalani,
-Niech was nie wstrzymuje wstyd — By usłyszeć wieść zbawienia,
-By niebieski ujrzeć świt.
-Oto świata noc nadchodzi I już się nachylił dzień,
-Ale póki Jezus blisko,
-Póki czas, uwierzcie Weń!
+    Niech was nie wstrzymuje wstyd -
+    By usłyszeć wieść zbawienia,
+    By niebieski ujrzeć świt.
+   Oto świata noc nadchodzi
+   I już się nachylił dzień,
+   Ale póki Jezus blisko,
+   Póki czas, uwierzcie Weń!
+   Pójdźcie i wy, pokalani,
+    Niech was nie wstrzymuje wstyd -
+    By usłyszeć wieść zbawienia,
+    By niebieski ujrzeć świt.
 `},
 { numer: "SP167", tytul: "Pójdź do Zbawcy, droga duszo", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Pójdź do Zbawcy, droga duszo, Pójdź,
@@ -8580,46 +8556,40 @@ Zbawiciel ten nasz;
 Cierpliwie na ciebie On czeka.
 O bracie, pójdź, póki czas masz!
 `},
-{ numer: "SP173", tytul: "Stań, bracie miły, stań!", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Stań, bracie miły, stań!
-Dokądże śpieszysz tak?
-Czy wiesz, gdzie kręty ten Ciebie zawiedzie szlak?
-Czy myślisz dotrzeć nim Przed święty Boży tron,
-Gdzie już w głos Panu wzniósł Lud wdzięcznych pieśni ton?
+{ numer: "SP173", tytul: "Stań, bracie miły, stań!", zrodlo: 'pielgrzym', rel: ["G151"], tekst: `
+a                                           G                          a
+Stój, bracie miły ,stój! Dokądże śpieszysz tak?
+a                                                   G                          a
+Czy nie wiesz że ten skręt bezdroży zgubnych znak?
+C                   G                                                a
+Czy myślisz tędy dojść tam gdzie króluje Bóg?
+C                    G                             E                         a
+Nawróć się, Pan cię chce mieć pośród Swoich sług!
 
-2. Stań, bracie miły, stań!
-Ta droga wiedzie tam,
-Gdzie gorzki płacz i jęk,
-Do strasznych piekieł bram.
-Złota pajęczyn sieć Kryje przepaści brzeg;
-Wpadniesz w grób, pełny zgub,
-O, wstrzymaj prędki bieg!
+     Stój, bracie miły, stój! Niech ten szeroki skręt
+     Nie zwiedzie ciebie w dal do strasznych grzechu pęt!
+     Tam błyszczy złota sieć, kryjąca stromy brzeg;
+     Nie łudź się, nawróć się! zatrzymaj prędki bieg!
 
-3. Świecką rozkoszą grzech Życia podetnie kwiat,
-Serce napełni twe Żalem rozlicznych strat.
-Wdzięków uroczych czar Kryje śmiertelny jad;
-Poznasz sam, że to kłam,
-Czym darzy ciebie świat.
+Rozkoszą świecką grzech podetnie wdzięczny liść;
+Odejdzie zdrowie precz, sumienie będzie gryźć,
+Na wierzchu-słodki miód, na spodzie- śmierci jad;
+Życie mknie, nawróć się, bo cię oszuka świat!
 
-4. Lecz zmarł na krzyża pniu Boży jedyny Syn,
-By z grzechu wyrwać cię,
-Z ciężkich uwolnić win.
-Jasne wskazówki dał,
-Jak możesz Boga czcić,
-Wszędzie tu służąc Mu,
-Z Nim wiecznie potem żyć.
+     Na krzyżu skonał Pan, O, skonał Boży Syn,
+     Bo chce, koniecznie chce ratować ciebie z win
+     Nad tobą śmierci noc, daj się oświecić, daj,!
+     Nawróć się! Nie czyń źle! Swojego Pana znaj!
 
-5. Ach, czemuż uciec precz Od Pańskiej twarzy chcesz?
-Cóż cię porywa w dół,
-Że w bagno śmierci brniesz?
-O, wróćże jeszcze, wróć,
-Do grzechu uczuj wstręt!
-Jezus cię dzisiaj chce ze strasznych wyrwać pęt.
+Ach, czemu uciec chcesz od Pańskiej twarzy precz?
+ Czyż tak miłujesz śmierć? Nie cofajże się wstecz!
+Niepewna jest to rzecz, na wierzchu masztu spać;
+Nawróć się! Pan ci chce prawdziwy pokój dać!
 
-6. Jeśli nie zechcesz wejść Na Jego wąski ślad,
-Duszę zagubisz swą Wśród niezliczonych strat.
-Pewnie cię w grzechu śnie Połknie przepaści głąb,
-A więc dziś, jeszcze dziś Na wąską drogę wstąp!
+     Stój ,bracie miły stój! O duszę idzie twą!
+     Na cóż ci będzie świat, gdy wiecznie zgubisz ją?
+     O, nie błądź jako wół, co wiodą go na rzez!
+     Nawróć się! Bóg tak chce! Upokorz się i wierz!
 `},
 { numer: "SP174", tytul: "Tak blisko, celu", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Tak blisko celu,
@@ -8800,7 +8770,7 @@ O Panie, słysz!
 Cierpliwieś niósł mą wielką złość,
 Więc ścieżki moje błędne sprość [:I z łaską Swoją w sercu gość!:]
 `},
-{ numer: "SP181", tytul: "Gdzież mi pociechy szukać lub nadziei", zrodlo: 'pielgrzym', rox: "149", werset: "Iz 53,3", tekst: `
+{ numer: "SP181", tytul: "Gdzież mi pociechy szukać lub nadziei", zrodlo: 'pielgrzym', rel: ["149"], werset: "Iz 53,3", tekst: `
 1. Gdzież mi pociechy szukać lub nadziei;           d g
 kędyż wśród nieszczęść znajdę ją zawiei             Ad
 Serce zbolałe, oczy zaszły łzami,    		           g d
@@ -8911,26 +8881,33 @@ Módl się ze smutnymi,
 Wskaż moc Pana krwi,
 Aż Swych łask przed nimi Pan otworzy drzwi.
 `},
-{ numer: "SP185", tytul: "Kiedy w serce w grzech wplątane", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Kiedy w serce w grzech wplątane padnie światło Bożych słów — Tobie ono jest zesłane — Przyjm je, zbudź się z grzechu snów!
+{ numer: "SP185", tytul: "Kiedy w serce w grzech wplątane", zrodlo: 'pielgrzym', rel: ["G250"], tekst: `
+Kiedy w serce w grzech wplątane       D
+Padnie światło Bożych słów,                  h
+Tobie ono jest zesłane,                           G
+Przyjm je, zbudź się z grzechu snów.     A
 
-Ref.: Słyszę, słyszę, o, ja słyszę,
-Słyszę, jak Pan woła mnie.
-Słyszę, słyszę, o, ja słyszę,
-Jak mnie On do Siebie zwie.
+Słyszę, słyszę tak ja słyszę,
+Słyszę, jak Pan wzywa mnie.
+Słyszę, słyszę ,tak ja słyszę,
+Jak mnie On do siebie zwie.
 
-2. Jezus cichym głosem woła,
-Wzywa cię do Siebie wciąż.
+Jezus cichym głosem woła,
+Wzywa cię do siebie wciąż.
 Serce oprzeć się nie zdoła,
 Gdy zrozumie głos ten już.
 
-3. Swego słowa prawdę jasną Chce nam w serca nasze tchnąć,
+Swego słowa prawdę jasną
+Chce nam w serca nasze tchnąć,
 Że bez Niego lampy zgasną,
 Gdy nas z ziemi zechce wziąć.
 
-4. Duszo, ciebie Jezus z nieba woła słodkim głosem Swym.
+Duszo, ciebie Jezus z nieba
+Woła błogim głosem Swym.
 Odkupienia tobie trzeba;
 Pójdź, a On uzdrowi cię!
+
+     W.S.Marshall
 `},
 { numer: "SP186", tytul: "Na krzyżum przelał krew", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Na krzyżum przelał krew,
@@ -9049,39 +9026,50 @@ Gdy wszyscy przeciwnicy Do Jego padną nóg,
 Gdy rzesze dzieci Bożych W przecudny wejdą kraj,
 Czy twoim będzie też ten raj?
 `},
-{ numer: "SP190", tytul: "O Boże, proszę", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O Boże, proszę, spójrz na mnie z nieba,
-Z tronu jasnego chwały Swej!
-Tonę w ciemnościach, pośpiesz, ach, pośpiesz,
-Zdroje Swej łaski w duszę zlej!
-Łzawym obłokiem oczy zamglone,
-Serce bólem okrutnym ściśnione;
-W nocy strapienia, nigdzie ulżenia.
-Boże wszechmocny, pomóż Ty!
+{ numer: "SP190", tytul: "O Boże, proszę", zrodlo: 'pielgrzym', rel: ["G184"], tekst: `
+a
+O Boże, proszę, spójrz na mnie z nieba,
+   F                            E
+Z jasnego tronu wszechmocy Swej!
+a
+Tonę w ciemnościach, pośpiesz, ach pośpiesz,
+  F                               E
+Zdroje Swej łaski w mą duszę zlej!
+C
+Oczy me były łzą się okryły,
+ G
+W bólu okrutnym serce me drży;
+  a
+W nocy strapienia, nigdzie ulżenia,
+   F                                 E
+Boże wszechmocny, dopomóż Ty!
 
-2. Żem Twojej łaski wielce niegodny,
-Wyznam, ach, wyznam w prochu rad. Tyś,
-Panie, święty; grzechy me ciężkie,
-Jam w nie głęboko bardzo wpadł.
-Kara spotyka mnie zasłużona,
-Dusza przed sądem Twoimi stracona,
-Nie masz ulżenia, w nocy strapienia;
-Tylko do Ciebie wznoszę wzrok.
+Żem łaski Twojej wielce niegodzien,
+Wyznam pokornie, wyznaję rad.
+Tyś Panie święty, grzechy me wielkie,
+Jam do głębokiej przepaści wpadł.
+Czeka mnie strata, śmierci zapłata,
+Duszę mą czeka straszliwy sąd;
+W nocy strapienia, nigdzie ulżenia,
+Zmiłuj się ,Boże, miej na mnie wzgląd!
 
-3. Wiem, żeś nam Syna Swego miłego Zesłał w ten ziemski padół nasz,
-Boleść śmiertelną nieść Mu kazałeś,
-W męce zsiniała Jego twarz.
-Umarł ten Święty; długi zgładzone,
-Już rozerwał Pan gniewu zasłonę.
-Już noc minęła, łaska rozpięła Jasnych nad nami skrzydeł biel.
+Wiem żeś nam Syna Swego miłego
+Zesłał w ten padół bolesnych łez.
+Mękę okrutną znieść Mu kazałeś,
+Nim głowę schylił, nim nastał kres.
+Umarł ten Święty, ciężar już zdjęty,
+Piekło zadrżało, anielska dłoń
+Z nocy skonania jeńcom odsłania
+Wolność i łaskę, ojczystą błoń!
 
-4. Więc ja do tego światła jasnego Niosę znękaną duszę swą.
-Spójrz na nią,
-Boże, w łaskę obfity,
-Jest pokropiona Pańską krwią!
-Odpuść, zachowaj,
-Dla Jego znoju Otwórz mi, otwórz bramy pokoju!
-W nocy strapienia Swego ulżenia Użycz, o Panie, użycz mi!
+Więc ja do tego światła jasnego
+Duszę zbolałą przyniosę swą.
+Spójrz na nią Boże, w łaskę obfity,
+Boć pokropiona jest Pańską krwią!
+Dla Jego znoju przyjm duszę moją,
+Otwórz łaskawie niebieskie drzwi;
+W nocy strapienia Swego ulżenia
+Zawsze mój Panie, użyczaj mi!
 `},
 { numer: "SP191", tytul: "Padnij pod krzyżem!", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Padnij pod krzyżem!
@@ -9129,7 +9117,7 @@ Tu nie pomogą łzy.
 Moc grzechu we mnie zniszcz i złam,
 I przyjm me serce Ty!
 `},
-{ numer: "SP193", tytul: "O smutny, bolesny to stan", zrodlo: 'pielgrzym', rox: "026", werset: "2 Kor 7,10", tekst: `
+{ numer: "SP193", tytul: "O smutny, bolesny to stan", zrodlo: 'pielgrzym', rel: ["026"], werset: "2 Kor 7,10", tekst: `
 O smutny, bolesny to stan,	a F E a
 Gdy w duszach nie może się Pan	A A7 d
 Zupełnie wysławić, Swych rządów w nich sprawić,	E a
@@ -9249,70 +9237,56 @@ Tobie grzechy me wyznaję I statecznym w wierze Ci zostaję.
 Bym nadzieję w doczesności,
 A zbawienie potem miał w wieczności.
 `},
-{ numer: "SP197", tytul: "Prócz liści nic", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Prócz liści nic!
-Ach, marny plon! Patrz,
+{ numer: "SP197", tytul: "Prócz liści nic", zrodlo: 'pielgrzym', rel: ["G272"], tekst: `
+         d                 C
+Prócz liści nic! Ach, marny plon! Patrz,
+a
 Zbawca roni łzy!
+             d
 Tak cię gorąco kochał On,
+                                C
 Dla ciebie zniósł męczeński zgon.
-Cóż Mu przynosisz ty?
-[:Prócz liści nic!:]
+         a                                       d
+Cóż Mu przynosisz ty? [:Prócz liści nic!:]
 
-2. Prócz liści nic!
-A owoc gdzie,
+     Prócz liści nic! A owoc gdzie,
 Coś w życiu przynieść miał?
 Cierpliwość Pańska kończy się,
 I wkrótce Bóg potępi cię,
-Gdy będziesz przed Nim stał,
-Nie mając nic.
-[:Prócz liści nic!:]
+Gdy będziesz przed Nim stał,  Nie mając nic.
+Prócz liści nic
 
-3. Prócz liści nic!
-I wstyd, i strach!
+      Prócz liści nic! I wstyd, i strach!
 Tak szybko życie mknie.
-Zburzyłeś szczęścia swego gmach I będziesz wieczność spędzać w łzach.
-Gdzież korzyść? pytam się.
-[:Prócz liści nic!:]
+Zburzyłeś szczęścia swego gmach
+I będziesz wieczność spędzać w łzach.
+Gdzież korzyść? pytam się. [:Prócz liści nic!:]
 
-4. Prócz liści nic!
-W niewierze trwasz.
+     Prócz liści nic! W niewierze trwasz.
 Ach, uwierz, człeku zły!
 Gdy nie uwierzysz, dobrze zważ,
 Usłyszeć straszny wyrok masz.
-Idź precz ode Mnie ty!
-[:Prócz liści nic!]
+Idź precz ode Mnie ty! [:Prócz liści nic!.]
+F C a d  C E    a  d  G a a d G E
 `},
-{ numer: "SP198", tytul: "Daj się całkiem dziś uchwycić", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Daj się całkiem dziś uchwycić W miłą Zbawiciela dłoń!
-Nie daj się już dłużej nęcić W więzy grzechu, śmierci toń!
-
-Ref.: Zwolnił ciebie Jezus — Bóg Z grzechu, śmierci, bólu, trwóg.
-Wierz, dokonał tego On!
-Chwal Go wiecznie aż po zgon!
-
-2. Złym jest na wpół być zbawionym,
-Nie dość to dla duszy twej!
-Słowo Boże uczy:
-Wierny Jest Bóg w obietnicy Swej.
-
-3. Nie pytaj, czy ci się uda Tu od grzechu wolnym być.
-Twoja walka nic ci nie da;
-Tylko się Jezusa chwyć!
-
-4. Odrzuć wszystko zło ci znane,
-To, co nie jest z Boga, złóż!
-To twej wierze hasło dane,
-Koniec wszelkiej nędzy już.
-
-5. Alleluja, Zbawicielu!
-Weź mnie z łaski, bom ja Twój!
-Już nie na wpół,
-Przyjacielu,
-Tu masz cały żywot mój!
-Mnie uwolnił Jezus — Bóg,
-Z grzechu, śmierci, bólu, trwóg.
-Wierzę, to uczynił On!
-Chwalić chcę Go aż po zgon!
+{ numer: "SP198", tytul: "Daj się całkiem dziś uchwycić", zrodlo: 'pielgrzym', rel: ["G62"], tekst: `
+Daj się całkiem dziś uchwycić w miłą Zbawiciela dłoń!                   A7 E7
+Nie daj się już dłużej nęcić w więzy grzechu, śmierci toń!          A7 D7 A7 E7 A7
+      Zwolnił ciebie Jezus-Bóg z grzechu śmierci, bólu trwóg.      E7 A7
+      Wierz, dokonał tego On! Chwal Go wiecznie aż po zgon!   E7 D7 E7 A7(E7)
+Złym jest na wpół być zbawionym, nie dość to dla duszy twej!
+Słowo Boże uczy: Wierny jest Bóg w obietnicy Swej.
+         Zwolnił ciebie….
+Nie pytaj czy ci się uda tu od grzechu wolnym być,
+Twoja walka nic ci nie da; tylko się Jezusa chwyć!
+           Zwolnił ciebie …..
+Odrzuć wszystko zło ci znane, to co nie jest z Boga, złóż!
+To twej wierze hasło dane, koniec wszelkiej nędzy już.
+           Zwolnił ciebie…
+Alleluja , Zbawicielu! Weź mnie z łaski bom ja Twój!
+Już nie na wpół Przyjacielu, tu masz cały żywot mój!
+          Mnie uwolnił Jezus-Bóg z grzechu śmierci, bólu, trwóg.
+          Wierzę,  to uczynił On! Chwalić chcę Go aż po zgon!
 `},
 { numer: "SP199", tytul: "Długo światła szukaliśmy", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Długo światła szukaliśmy,
@@ -9548,33 +9522,23 @@ Mając Ciebie w sercu, Panie,
 Łatwe z światem tym rozstanie,
 O najmilszy Jezu mój!
 `},
-{ numer: "SP208", tytul: "O, pójdźcie, posłuchajcie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, pójdźcie, posłuchajcie,
-Co Bóg uczynił mi,
-I wszyscy zaśpiewajcie Tę pieśń ku Jego czci!
-Ja pragnę wyznać głośno, Żeś, Boże, Ojcem mym;
-Tę pewność mam radosną,
-Że jestem dzieckiem Twym
-
-Ref.: O, pójdźcie, posłuchajcie,
-Co Bóg uczynił mi,
-I wszyscy zaśpiewajcie Tę pieśń ku Jego czci!
-
-2. Nic nie masz piękniejszego Nad to, co sprawił Pan;
-Zbawionym być przez Niego,
-To najszczęśliwszy stan.
-Jam w grzechach był zgubiony,
-Świat był zawładnął mną,
-Lecz teraz jam kupiony Jezusa świętą krwią!
-
-3. Opowiem wszystkim wszędzie,
-Powtórzę śmiało w głos,
-To pieśnią moją będzie,
-Iż spotkał mnie ten los.
-Niejeden to usłyszy,
-W modlitwie wzniesie dłoń,
-Przed Panem się uniży,
-A pokój przyjdzie doń.
+{ numer: "SP208", tytul: "O, pójdźcie, posłuchajcie", zrodlo: 'pielgrzym', rel: ["G144"], tekst: `
+a                                               G                  a
+O pójdźcie, posłuchajcie co Bóg uczynił mi,
+a                                          G                       a
+Wszyscy zaśpiewajcie tę pieśń ku Jego czci!
+     G                                               a
+Ja pragnę wyznać głośno, żeś, Boże ,Ojcem mym ;
+      G                                             E
+Tę pewność mam radosną, że jestem dzieckiem Twym.
+     Nic nie masz piękniejszego nad to, co sprawił Pan;
+     Zbawionym być  przez Niego, to najszczęśliwszy stan .
+     Jam w grzechach był zgubiony, świat był zawładnął mną,
+     Lecz teraz jam kupiony Jezusa świętą krwią!
+Opowiem wszystkim wszędzie, powtórzę śmiało w głos,
+To pieśnią moją będzie , iż spotkał mnie ten los.
+Niejeden to usłyszy w modlitwie wzniesie dłoń,
+Przed Panem się uniży, a pokój przyjdzie doń
 `},
 { numer: "SP209", tytul: "Przy tym pozostanę już", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Przy tym pozostanę już,
@@ -9683,7 +9647,7 @@ Rozgłaszać, z Tobą serce spleść,
 A zyskiem moim będzie to,
 Że stałem się własnością Twą.
 `},
-{ numer: "SP213", tytul: "Tak jakim jest", zrodlo: 'pielgrzym', rox: "192", werset: "J 1,29", tekst: `
+{ numer: "SP213", tytul: "Tak jakim jest", zrodlo: 'pielgrzym', rel: ["192"], werset: "J 1,29", tekst: `
      C            G          C        G              F
 Tak, jakim jest - nic nie mam, nie, prócz tego, że mnie głos Twój zwie,
    C    C7  F   f                  G G7 C
@@ -9735,34 +9699,37 @@ W swym czasie owoc da.
 6. Popłynie cicho życie twe Bez trwogi i bez burz,
 Więc Panu śmiało oddaj się I ufność swą w Nim złóż!
 `},
-{ numer: "SP215", tytul: "Weźmij, Jezu, życie me", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Weźmij,
-Jezu, życie me,
-W ręce Twe oddaję je!
-Wszystkie chwile, wszystkie dni Niechaj służą Twojej czci.
+{ numer: "SP215", tytul: "Weźmij, Jezu, życie me", zrodlo: 'pielgrzym', rel: ["G220"], tekst: `
+Weźmij, Jezu, życie me,                     a  E
+W ręce Twe oddaję je!                        E  a
+/Wszystkie chwile, wszystkie dni       d a
+Niechaj służą Twojej czci./ ×2                E a
 
 2. Oto ręce moje masz,
 Gdzie Ci służyć mogę, wskaż!
-Oby nogi moje szły Tam, gdzieś mi przykazał Ty.
+/Oby nogi moje szły
+Tam, gdzieś mi przykazał Ty./ ×2
 
-3. Weź mój głos i uczyć chciej Mówić, śpiewać ku czci Twej;
-Weź, o Panie, wargi me,
-Racz Swe słowa włożyć w nie!
+3. Weź mój głos i uczyć chciej
+Mówić, śpiewać ku czci Twej;
+/Weź, o Panie, wargi me,
+Racz Swe słowa włożyć w nie!/ ×2
 
-4. Moją majętnością chciej Podług woli rządzić Swej,
-Weź me siły, rozum mój, Bom ja,
-Mistrzu, cały Twój!
+4. Moją majętnością chciej
+Podług woli rządzić Swej,
+/Weź me siły, rozum mój,
+Bom ja, Mistrzu, cały Twój!/ ×2
 
-5. Moją wolą,
-Panie, rządź,
-Racz w nią Ducha Swego tchnąć;
-Weź me serce,
-Panie, weź I już tu w nim tron Swój wznieś!
+5. Moją wolą, Panie, rządź,
+ Racz w nią Ducha Swego tchnąć;
+/Weź me serce, Panie, weź
+I już tu w nim tron Swój wznieś!/ ×2
 
 6. Wszystko to, coś Ty dał mi,
 Bez zastrzeżeń oddam Ci,
-Niech Ci żywot służy mój, Bom ja,
-Panie, cały Twój.
+/Niech Ci żywot służy mój,
+Bom ja, Panie, cały Twój/×2
+                                                   F. R. Havergal
 `},
 { numer: "SP216", tytul: "Tu serce me!", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Tu serce me!
@@ -9789,7 +9756,7 @@ Do nędzy mej się zniż Z pociechą Swoich ran!
 Zbawienie, pokój, zmiłowanie Znajduje w ranach Twych, o Panie,
 [:To serce me!:]
 `},
-{ numer: "SP217", tytul: "Ujmij mą dłoń!", zrodlo: 'pielgrzym', rox: "106", werset: "Iz 41,13", tekst: `
+{ numer: "SP217", tytul: "Ujmij mą dłoń!", zrodlo: 'pielgrzym', rel: ["106"], werset: "Iz 41,13", tekst: `
 Ujmij mą dłoń! Jam słaby i bezradny;  		       aEa
 Nie ważę się bez Ciebie ni na krok.            CGC
 Ujmij mą dłoń, a wtedy, miły Zbawco,  		       Ga
@@ -9830,22 +9797,17 @@ Siostry, pieśń radości nućcie znów!
 Grzesznik Chrystusowi oddał serce swe,
 Padł w ramiona Ojca szczęśliw, zdrów!
 `},
-{ numer: "SP219", tytul: "W Swej litości, łaskawości", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. W Swej litości, łaskawości,
-Jakim jestem, przyjmij mnie!
-Zbawco święty niepojęty,
-Twoim być już odtąd chcę.
-
-Ref.: W Tobie szukam ukojenia,
-W Tobie pokój duszy mam.
-Pobłogosław dziecku Swemu I zachowaj w łasce Sam!
-
-2. Pełen wiary w Twej ofiary I w krwi Twojej zbawczą moc Pójdę z Tobą życia drogą Bez obawy w ciemną noc.
-
-3. Nocy cienie niech promienie Łaski Twej rozproszą mi;
-Niechaj zawdy,
-Boże prawdy,
-Słońce Twe w ciemnościach lśni!
+{ numer: "SP219", tytul: "W Swej litości, łaskawości", zrodlo: 'pielgrzym', rel: ["G76"], tekst: `
+W Swej litości, łaskawości, jakim jestem przyjmij mię           a Ea
+Zbawco święty, niepojęty, Twoim być już odtąd chcę             a E a
+     W Tobie szukam ukojenia, w Tobie pokój duszy mam.      C G d a
+     Pobłogosław dziecku Swemu i zachowaj w łasce Sam!       C G d E a
+Pełen wiary w Twej ofiary i w krwi Twojej zbawczą moc
+Pójdę z Tobą życia drogą bez obawy w ciemną noc.
+      W Tobie szukam…
+Nocy cienie niech promienie łaski Twej rozproszą mi;
+Niechaj zawdy, Boże prawdy, słońce Twe w ciemnościach lśni.
+      W Tobie szukam….
 `},
 { numer: "SP220", tytul: "Wszystko Tobie dziś oddaję", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Wszystko Tobie dziś oddaję,
@@ -9898,7 +9860,7 @@ W Jego łasce udział mam;
 Kocha w szczęściu i w niedoli,
 W śmierci mej godzinie Jezus mój jedynie.
 `},
-{ numer: "SP222", tytul: "Ach, oby Zbawcy wzór cierpienia", zrodlo: 'pielgrzym', rox: "197", werset: "1P 2,21", tekst: `
+{ numer: "SP222", tytul: "Ach, oby Zbawcy wzór cierpienia", zrodlo: 'pielgrzym', rel: ["197", "G115"], werset: "1P 2,21", tekst: `
 Ach, oby Zbawcy wzór cierpienia		e a
 Głęboko utkwił w sercu mym,		C D e
 I cel mojego był dążenia		e a
@@ -9922,23 +9884,30 @@ Jaki tam cudny pokój wionie! Ja tam przebywać zawsze chcę.
 Przez krew w Nim jestem pojednany Tutaj i kiedyś wiecznie tam,
 Z Nim będę razem połączony, Gdy wejdę stąd do niebios bram.
 `},
-{ numer: "SP223", tytul: "Bez zasług mych ukochał mnie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Bez zasług mych ukochał mnie Przed wieki Boży Syn.
-Na krzyżu ofiarował Się,
+{ numer: "SP223", tytul: "Bez zasług mych ukochał mnie", zrodlo: 'pielgrzym', rel: ["G1"], tekst: `
+E
+ Bez zasług mych ukochał mię
+                      G A  E
+ Przed wieki Boży Syn.
+
+ Na krzyżu ofiarował Się,
+                 G    A   E
 By mnie oczyścić z win.
 
-2. Przez przenajświętszą Swoją krew I Swój męczeński zgon Bóg — Syn przebłagał Ojca gniew,
-Przed Boski wwiódł mnie tron.
+2. Przez przenajświętszą Swoją krew
+ I Swój męczeński zgon
+ Bóg — Syn przebłagał Ojca gniew,
+ Przed Boski wwiódł mnie tron.
 
-3. Pokładam w Zbawcy ufność swą,
-On w ręku ma mój los,
-On mnie prawicą broni Swą,
-Odpiera każdy cios.
+3.  Pokładam w Zbawcy ufność swą,
+ On w ręku ma mój los,
+ On mnie prawicą broni Swą,
+ Odpiera każdy cios.
 
-4. Gdy tak w przymierzu z Bogiem trwam,
-Czyż mnie pokona kto?
-Chrystusa dziś z dobrodziejstw znam,
-Lecz w niebie ujrzę Go.
+4.  Gdy tak w przymierzu z Bogiem trwam,
+ Czyż mnie pokona kto?
+ Chrystusa dziś z dobrodziejstw znam,
+ Lecz w niebie ujrzę Go.
 `},
 { numer: "SP224", tytul: "Chcę kochać Ciebie, Boży Synu", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Chcę kochać Ciebie, Boży Synu,
@@ -9968,7 +9937,7 @@ Lecz za to, że zbawiłeś mnie.
 Chcę kochać Ciebie, Panie mój,
 Aż wyschnie życia zdrój.
 `},
-{ numer: "SP225", tytul: "Jest źródło", zrodlo: 'pielgrzym', rox: "104", werset: "Za 13,1", tekst: `
+{ numer: "SP225", tytul: "Jest źródło", zrodlo: 'pielgrzym', rel: ["104"], werset: "Za 13,1", tekst: `
 Jest źródło skąd na grzeszny świat            a d
 Przeczysta spływa krew 		                     GC
 By zetrzeć grzechu każdy ślad		               ad
@@ -9988,39 +9957,42 @@ Moc Ducha zsyłasz co dzień znów tak jak za dawnych lat
 Jam niegdyś także w grzechach żył lecz Pan wybawił mnie
 Do śmierci póki starczy sił radośnie śpiewać chcę.
 `},
-{ numer: "SP226", tytul: "Jam Twą własnością!", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jam Twą własnością! Dzięki Ci, Panie, O,
-Zbawicielu, przyjmij wyznanie:
+{ numer: "SP226", tytul: "Jam Twą własnością!", zrodlo: 'pielgrzym', rel: ["G190"], tekst: `
+D                                    A             D
+Jam Twą własnością! Dzięki Ci Panie!
+G                      A
+O Zbawicielu przyjm to wyznanie:
+D                      A                     D
 Ja Cię miłuję, czczę Cię z radością,
-Ciebie uwielbiam, jam Twą własnością.
+G              D
+Ciebie uwielbiam;
+A                    D
+Jam Twą własnością!
 
-2. W ścieżkach zwątpienia ciężko błądziłem,
-Zaród już śmierci w piersi nosiłem,
-Lecz Tyś mnie olśnił Swoją światłością,
-Tak iż rzec mogę: jam Twą własnością.
-
-3. Niegdyś ja w mocy świata bywałem,
-Teraz Cię swoim Królem obrałem.
-Twoje łagodne jarzmo z radością Nosić chcę odtąd: jam Twą własnością.
-
-4. Nikt mnie ze świętych ksiąg nie wymaże,
-Nikt mi już innej drogi nie wskaże.
-Pod Twoim okiem żyć jest błogością,
-Umrzeć mi zyskiem: jam Twą własnością.
-
-5. O mój Pasterzu, w Swoje ramiona Bierzesz owieczkę, tuląc do łona,
+O mój pasterzu, w Swoje ramiona
+Bierzesz owieczkę, tuląc do łona;
 Przeto do Ciebie śpiesząc z wdzięcznością,
-Wołam szczęśliwy: jam Twą własnością.
+Wołam szczęśliwy:
+Jam Twą własnością!
 
-6. W Tobie, o Jezu, dobra mam wszelkie,
-Z Ciebie mi płynie szczęście to wielkie,
-W Tobie spoczywam już z bezpiecznością W błogim pokoju: jam Twą własnością.
+W Tobie, o Jezu, dobra mam wszelkie,
+Z Ciebie mi płynie szczęście to wielkie;
+Spocznę na łonie Twym z bezpiecznością
+W błogim pokoju:
+Jam Twą własnością!
 
-7. Póki na ziemi dajesz mieszkanie,
-Jam Twą własnością,
-Zbawco i Panie;
+Nikt mnie ze świętych ksiąg nie wymaże,
+Nikt mi już innej drogi nie wskaże;
+Pod Twoim okiem żyć jest błogością,
+Umrzeć mi zyskiem;
+Jam Twą własnością!
+
+Póki na ziemi dajesz mieszkanie,
+Jam Twą własnością, Zbawco i Panie!
 Kiedyś zaś w niebie, odzian świętością,
-Wiecznie zaśpiewam: jam Twą własnością.
+Wiecznie zaśpiewam:
+Jam Twą własnością!
+                                         Z francuskiego  Śpiewnik KE-A w PRL W-wa 1956
 `},
 { numer: "SP227", tytul: "Niewinny Ty Baranku Boży", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Niewinny Ty Baranku Boży, O,
@@ -10175,51 +10147,64 @@ Boża miłości,
 Tyś radość ma,
 [:W Tobiem szczęśliwy, jam własność Twa!:]
 `},
-{ numer: "SP232", tytul: "Kiedy żyłem w grzechach swych", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Kiedy żyłem w grzechach swych,
-Bez Boga byłem ja,
-W sercu mieszkał ciągle grzech,
-Była to dola zła;
-Lecz mnie Jezus, tylko On w świecie odnalazł tym,
-Podał mi Swą świętą dłoń,
-Bym zbawion był.
+{ numer: "SP232", tytul: "Kiedy żyłem w grzechach swych", zrodlo: 'pielgrzym', rel: ["G119"], tekst: `
+d                                                                      g
+Kiedy żyłem w grzechach swych, Bez Boga byłem ja,
+A                                                           d
+W sercu mieszkał ciągle grzech, Była to dola zła;
+d                                                            g
+Lecz mnie Jezus , tylko On W świecie odnalazł tym,
+A                                                       d
+Podał mi Swą świętą dłoń, Bym zbawiony był.
+          d                                                     g
+Ref.: / Miłość to, miłość Twa, miłość to miłość Twa
+A                                     d
+Sprawiła, Jezu mój, żem wolny ja! / x2
 
-Ref.: [:Miłość to Twa, miłość to Twa Sprawiła,
-Jezu mój, żem wolny ja!:]
-
-2. Tobie,
-Jezu, daję dziś Serce zbolałe swe.
-Chcę Cię kochać,
-Ty Sam wiesz,
-Że już Ci służyć chcę.
+     Tobie, Jezu, daję dziś Serce zbolałe swe,
+Chcę Cię kochać; Ty Sam wiesz; Że już Ci służyć chcę.
 Weź mój czas i każdy dzień Sam kieruj ręką Swą,
 Do ostatnich życia tchnień Tyś tarczą mą.
 
-3. Duszo droga, nawróć się,
-Ocuć się z grzechów snu,
-Spójrz, jak Jezus kocha cię,
-Tylko zaufaj Mu!
-On za ciebie niósł Swój krzyż,
-Jego posłuchaj słów,
-Uwierz w Niego jeszcze dziś,
-A będziesz zdrów.
-`},
-{ numer: "SP233", tytul: "Znalazłem grunt, gdzie ma kotwica", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Znalazłem grunt, gdzie ma kotwica Na wieki niewzruszona tkwi:
-Jest nim Jezusa ran krynica,
-Stąd zdrój wytryska świętej krwi.
-Ten grunt na wieki będzie trwał,
-[:Choć i ten świat się będzie chwiał.:]
+Ref.: Miłość to, miłość Twa… 2x
 
-2. Przepaści, w tobie utonęły Przez śmierć Chrystusa grzechy me.
-Tam sądu nie masz, zagoiły Wszelkie bolesne rany się.
-Pan za mnie przelał świętą krew [:I załagodził Boży gniew.:]
+    Duszo droga, nawróć się, Ocuć się z grzechów snu,
+    Spójrz jak Jezus kocha cię, Tylko zaufaj Mu!
+    On za ciebie niósł Swój krzyż, Jego posłuchaj słów,
+    Uwierz w Niego jeszcze dziś, A będziesz zdrów.
+
+Ref.: Miłość to, miłość Twa… 2x
+`},
+{ numer: "SP233", tytul: "Znalazłem grunt, gdzie ma kotwica", zrodlo: 'pielgrzym', rel: ["G13"], tekst: `
+E                                                         GAE
+Znalazłem grunt, gdzie ma kotwica
+E                                                          GAE
+Na wieki niewzruszona tkwi:
+E                                                           GAE
+Jest nim Jezusa ran krynica,
+E                                                          GAE
+Stąd zdrój wytryska świętej krwi.
+
+E                                         H7
+Ten grunt na wieki będzie trwał,
+A                                        E          H7
+Choć i ten świat się będzie chwiał.
+
+2. Przepaści, w tobie utonęły
+Przez śmierć Chrystusa grzechy me.
+Tam sądu nie masz, zagoiły
+Wszelkie bolesne rany się.
+
+Pan za mnie przelał świętą krew
+I załagodził Boży gniew
 
 3. Dopóki mieszkam na tej ziemi,
 Na gruncie tym ja będę stać;
-Za wszelką cenę wraz z wiernymi Przy Zbawcy swoim pragnę trwać.
+Za wszelką cenę wraz z wiernymi
+Przy Zbawcy swoim pragnę trwać.
+
 Rozbrzmiewać śpiew mój wiecznie ma:
-[:Miłości Boża, tyś bez dna!:]
+Miłości Boża, tyś bez dna!
 `},
 { numer: "SP234", tytul: "Miłości, wnieś słoneczny brzask", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Miłości, wnieś słoneczny brzask W me biedne serce, wnieś!
@@ -10300,24 +10285,36 @@ Do wszelkiej prawdy prowadzi Duch mnie.
 Aż Swym bogactwem obdarzy mnie Pan,
 Duch Święty będzie obficie mi dan!
 `},
-{ numer: "SP237", tytul: "Nie mogę pojąć, jak Tyś - święty Bóg", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Nie mogę pojąć, jak Tyś — święty Bóg Swą świętą krwią me grzechy zgładzić mógł.
+{ numer: "SP237", tytul: "Nie mogę pojąć, jak Tyś - święty Bóg", zrodlo: 'pielgrzym', rel: ["G3"], tekst: `
+      e
+Nie mogę pojąć, jak Tyś — święty Bóg
+                                                  H7
+Swą świętą krwią me grzechy zgładzić mógł.
+                     e                  a
 Wiem tylko, że się cud miłości stał,
+e                    H7      e
 Żeś za mnie życie dał.
 
-Ref.: Do Ciebie,
-Panie, ja uciekam się,
+ref.: Do Ciebie, Panie, ja uciekam się,
 Bez zasług mych o łaskę proszę Cię.
 Wszak Zbawicielem moim Tyś się stał,
 Gdyś za mnie życie dał.
+
+ref.: Do Ciebie, Panie…
 
 2. Jam życie puste i nikczemne wiódł,
 Goryczy pełen, pełen świeckich złud.
 Lecz Tyś nade mną wielką litość miał,
 Boś za mnie życie dał.
 
-3. Głębokość niezmierzoną łaski tej Objawił Jezus mi w miłości Swej,
-Że mnie wybawić z wszelkiej nędzy chciał I za mnie życie dał.
+ref.: Do Ciebie, Panie…
+
+3. Głębokość niezmierzoną łaski tej
+Objawił Jezus mi w miłości Swej,
+Że mię wybawić z wszelkiej nędzy chciał
+I za mnie życie dał
+
+ref.: Do Ciebie, Panie…
 `},
 { numer: "SP238", tytul: "Tylko Ciebie, Jezu drogi", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Tylko Ciebie, Jezu drogi,
@@ -10362,29 +10359,37 @@ Chcę ich użyć w Twojej służbie Ku Twej chwale, ku Twej czci.
 Bom wliczony w świętych rząd,
 By obchodzić z niebianami Wieczny dzień weselnych świąt.
 `},
-{ numer: "SP240", tytul: "Nie wiem, dlaczego miłość Swą", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Nie wiem, dlaczego miłość Swą Pan Bóg mi poznać dał,
+{ numer: "SP240", tytul: "Nie wiem, dlaczego miłość Swą", zrodlo: 'pielgrzym', rel: ["G123"], tekst: `
+a              G
+Nie wiem dlaczego miłość Swą
+a                               G
+Pan Bóg mi poznać dał,
+a                         G
 Jak wielkie Jego łaski są,
-Że życie za mnie dał!
+a                           G
+ Że życie za mnie dał!
 
-Ref.: Jednak wiem, komum ja uwierzył I nic z Chrystusem mnie nie rozłączy.
-Jam swe życie Mu powierzył I wiem, dokąd zajdę z Nim.
+Nie wiem, dlaczego wiary moc
+Udzielił duszy mej,
+Jak znikła z serca zwątpień noc
+W promieniach łaski tej.
 
-2. Nie wiem, dlaczego wiary moc Udzielił duszy mej,
-Jak znikła z serca zwątpień noc W promieniach łaski tej.
-
-3. Nie wiem, jak Jego Święty Duch Mą myśl skierował wzwyż,
+      Nie wiem, jak Jego Święty Duch
+Mą myśl skierował wzwyż,
 Jak duszy mej otworzył słuch,
 Mój zwrócił wzrok na krzyż.
 
-4. Nie wiem też, ile bólu, trwóg,
-Radości, błogich dni Pielgrzymce mej wyznaczył Bóg,
+      Nie wiem też, ile bólu, trwóg,
+Radości, błogich dni
+Pielgrzymce mej wyznaczył Bóg,
 Lecz wiem, że bliskim mi.
 
-5. Nie wiem też, kiedy przyjdzie czas,
+      Nie wiem też, kiedy przyjdzie czas,
 Czy w nocy, czy wśród dnia,
 Gdy Pan zawoła wszystkich nas,
 Korony złote da.
+Nie wiem…
+                                                                      D. W. Whittle
 `},
 { numer: "SP241", tytul: "Nie znałem Jezusa", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Nie znałem Jezusa, ni życia też Zeń,
@@ -10404,22 +10409,21 @@ Ja kocham cię, dziecię, zdaj na Mnie swój los!
 Po boju, zwycięstwie oblecze mnie w biel.
 Przez śmierci dolinę iść mogę ja z Nim, — On strzeże Swe dziecię — w to wierzyć ja śmiem.
 `},
-{ numer: "SP242", tytul: "Odpuszczone są me winy", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Odpuszczone są me winy,
-Wolny z grzechów jestem ja;
-Chrystus dał mi żywot inny — O, jak błoga wolność ta!
-
-Ref.: Alleluja, alleluja!
-Jezus za mnie zmarł!
-Alleluja, alleluja!
-Wolny z grzechów jestem ja!
-
-2. Dla ufności szczerej w Niego Wolność mi prawdziwą dał.
-Gdy zlał na mnie Ducha Swego,
-Sprawił, bym w wolności trwał.
-
-3. Od mych ciężkich kajdan grzechu Uwolniony jestem ja.
-Wszystkim głosić śmiem pociechę, że ta błogość wiecznie trwa.
+{ numer: "SP242", tytul: "Odpuszczone są me winy", zrodlo: 'pielgrzym', rel: ["G147"], tekst: `
+D                                 A       G                                             D
+Odpuszczone są me winy, wolny z grzechów jestem ja;
+D                                     A      G                                   D
+Chrystus dał mi żywot inny-o, jak błoga wolność ta .
+            A      G                       D
+     Alleluja ,Jezus za mnie zmarł!
+            A     G           A                                 D
+     Alleluja! Wolny z grzechów jestem ja!
+Dla ufności szczerej w Niego wolność mi prawdziwą dał.
+Gdy zlał na mnie Ducha Swego, sprawił, bym w wolności trwał.
+       Alleluja ,Jezus za mnie zmarł!....
+Od mych ciężkich kajdan grzechu uwolniony jestem ja.
+Wszystkim głosić  śmiem pociechę, że ta błogość wiecznie trwa.
+      Alleluja ,Jezus za mnie zmarł!.…
 `},
 { numer: "SP243", tytul: "O, Jezu grzechy moje", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O,
@@ -10583,28 +10587,27 @@ Na krzyż przybity — Zbawicielu mój!
 Żeś Ty za mnie umarł, to jest mej nadziei grunt;
 Ma pociecha, siła, życie płynie stąd.
 `},
-{ numer: "SP249", tytul: "Ułaskawienia dostąpiłem", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Ułaskawienia dostąpiłem,
-Któregom nie był godzien ja!
-Czym w pysze swojej pogardziłem,
-To uczyniła łaska Twa, że dziś szczęśliwe serce me [:Wysławia miłosierdzie Twe.:]
+{ numer: "SP249", tytul: "Ułaskawienia dostąpiłem", zrodlo: 'pielgrzym', rel: ["G211"], tekst: `
+G               C                  G         D                                 G
+Ułaskawienia dostąpiłem, któregom nie był godzien ja.
+G                        C            G    e             C               D            G
+Czym w pysze swojej pogardziłem,    to uczyniła łaska Twa.
+C                D                      G  e      C               D                     D
+Że dziś szczęśliwe serce me       wysławia miłosierdzie Twe
+C                 D                    G
+ wysławia miłosierdzie Twe
 
-2. Grzechami wszak nie zasłużyłem Na łaskę, lecz na Boży gniew,
-A mimo to jej dostąpiłem Przez Chrystusową świętą krew.
-Więc któż mi dziś zbawienie śle?
-[:Nikt, tylko miłosierdzie Twe.:]
+Grzechami wszak nie zasłużyłem na łaskę ,lecz na Boży gniew,
+A mimo to jej dostąpiłem przez Chrystusową świętą krew.
+Więc któż mi dziś zbawienie śle? /: nikt, tylko miłosierdzie Twe:/
 
-3. To głosząc światu, nie przestaję Pokornych hołdów Bogu nieść I łaski Jego moc wyznaję,
-Jako najgłębszą wiary treść.
-Radości pełen korzę się,
-[:I wielbię miłosierdzie Twe.:]
+To głosząc światu, nie przestaje pokornych hołdów Bogu nieść,
+I łaski Jego moc wyznaję, jako najgłębszą wiary treść.
+Radości pełen korzę się /: i wielbię miłosierdzie Twe:/
 
-4. Nikt z niego już mnie nie wyzuje,
-Bo ono wiary mojej rdzeń,
-I na nim modły me gruntuję,
-I ono treścią moich pień.
-Więc w smutku tę pociechę mam,
-[:Że Boże miłosierdzie znam.:]
+Nikt z niego już mnie nie wyzuje, bo ono wiary mojej rdzeń,
+I na nim modły me gruntuje, i ono treścią moich pień.
+Więc w smutku tę pociechę mam, /:że Boże miłosierdzie znam:/
 `},
 { numer: "SP250", tytul: "Z pokorą, z podziwem spoglądam", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Z pokorą, z podziwem spoglądam W to morze litości i łask;
@@ -10643,30 +10646,37 @@ Wszyscy ludzie ziemi tej,
 I w promiennym szczęścia blasku Twoją by odżyli łaską,
 [:Już by zeszli z drogi złej.:]
 `},
-{ numer: "SP252", tytul: "W mą duszę promień słońca padł", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. W mą duszę promień słońca padł I światłem zalał serce me. O, któżby,
-Jezu, z ludzi zgadł,
-Że taki pokój w śmierci Twej!
+{ numer: "SP252", tytul: "W mą duszę promień słońca padł", zrodlo: 'pielgrzym', rel: ["G282"], tekst: `
+fis                                E   H   fis
+ W mą duszę promień słońca padł
+                           E H  fis
+I światłem zalał serce me.
+ O, któżby, Jezu, z ludzi zgadł,
+ Że taki pokój w śmierci Twej!
 
-Ref.: O, jak pięknie słońce świeci,
-Jego światło grzeje mnie.
-W mym sercu ogień pali się, Ja pragnę,
-Jezu, wielbić Cię!
+    W mym sercu niegdyś władła noc,
+    Lecz jasny się pojawił dzień,
+    Gdy krwi Jezusa cudną moc
+    Poznawszy, uwierzyłem Weń.
 
-2. W mym sercu niegdyś władła noc,
-Lecz jasny się pojawił dzień,
-Gdy krwi Jezusa cudną moc Poznawszy, uwierzyłem Weń.
+        a                               Cis   fis
+ref,: / W mym sercu ogień pali się,
+           E    H    fis
+Ja pragnę, Jezu, wielbić Cię!/ X2
 
-3. Radości świata, pełne złud,
-Odejdźcie precz — wszak Zbawcę mam.
-On szczęściem syci duszy głód,
-On drogi me oświecił Sam.
+   Radości świata, pełne złud,
+    Odejdźcie precz wszak Zbawcę mam.
+    On szczęściem syci duszy głód,
+    On drogi me oświecił Sam.
+    Chwal teraz Pana, serce me,
+    Bo zmartwychwstania w Nim jest moc;
+    Więc śpiewaj Jemu pieśni swe
+    Po wszystkie dni aż w śmierci noc.
 
-4. Chwal teraz Pana, serce me,
-Bo zmartwychwstania w Nim jest moc;
-Więc śpiewaj Jemu pieśni swe po wszystkie dni, aż w śmierci noc.
+ref,: / W mym sercu ogień pali się,
+Ja pragnę, Jezu, wielbić Cię!/ X2
 `},
-{ numer: "SP253", tytul: "Bliżej, o, bliżej", zrodlo: 'pielgrzym', rox: "174", werset: "Jk 4,8", tekst: `
+{ numer: "SP253", tytul: "Bliżej, o, bliżej", zrodlo: 'pielgrzym', rel: ["174"], werset: "Jk 4,8", tekst: `
 1. Bliżej o bliżej wznieś mnie i tul,         DAhD
 Do siebie Chryste przez radość i ból          GDEA
 Trzymaj mnie zawsze na sercu Swym                    DAGA
@@ -10716,7 +10726,7 @@ Jezusie Ty nasz!
 Błogie zbawienie pielgrzymom raz dasz,
 Kiedy głos trąby wezwie nas tam Na Twe wesele do niebios bram.
 `},
-{ numer: "SP255", tytul: "Gdy spojrzę tylko na cudowny krzyż", zrodlo: 'pielgrzym', rox: "078", werset: "Ga 6,14", tekst: `
+{ numer: "SP255", tytul: "Gdy spojrzę tylko na cudowny krzyż", zrodlo: 'pielgrzym', rel: ["078"], werset: "Ga 6,14", tekst: `
 Gdy spojrzę tylko na cudowny krzyż, 		           aCG
 na którym skonał w mękach Książe chwał.          a      (E)
 Znikają całkiem blaski zasług mych,              aCG
@@ -10820,7 +10830,7 @@ Niech sprzeciwy moje zginą Przeciw temu, co Ty dasz.
 3. Obym był przekształtowany według wzoru, jakiś dał,
 Abym całkiem Ci oddany Lśnił się blaskiem Twoich chwał.
 `},
-{ numer: "SP260", tytul: "Gdyś się całkiem oddał Panu", zrodlo: 'pielgrzym', rox: "202", werset: "Ga 2,20", tekst: `
+{ numer: "SP260", tytul: "Gdyś się całkiem oddał Panu", zrodlo: 'pielgrzym', rel: ["202", "G33"], werset: "Ga 2,20", tekst: `
 
 Gdyś się całkiem oddał Panu,	d C d
 Wtedy z ziarna wzrasta źdźbło;  C d
@@ -10906,7 +10916,7 @@ Na Twe czekam rozkazy,
 Nie znam ofiar, ni bólu,
 Chcę je pełnić bez zmazy!
 `},
-{ numer: "SP263", tytul: "Jam nie swój, nie, jam zwolniony", zrodlo: 'pielgrzym', rox: "152", werset: "1Kor 6,19", tekst: `
+{ numer: "SP263", tytul: "Jam nie swój, nie, jam zwolniony", zrodlo: 'pielgrzym', rel: ["152", "G116"], werset: "1Kor 6,19", tekst: `
 1. Jam nie swój, nie, jam zwolniony! Śmierć Jezusa śmiercią mą.    eDAe
 Przeradosne znam poselstwo: Jezus mię wyzwała krwią!
 
@@ -10922,26 +10932,34 @@ Niechaj w życie me wypisze Życia Swego wzniosły rys.
 4. Jam nie swój! Przyjęty jestem W mnogi wybawionych rząd,
 By obchodzić z niebianami Wieczny dzień weselnych świąt.
 `},
-{ numer: "SP264", tytul: "Jam w grzechach niegdyś martwy był", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jam w grzechach niegdyś martwy był,
+{ numer: "SP264", tytul: "Jam w grzechach niegdyś martwy był", zrodlo: 'pielgrzym', rel: ["G37"], tekst: `
+    e                                    C
+Jam w grzechach niegdyś martwy był,
+  D                              e
 Zwątpiłem w sercu swym,
-Lecz teraz Chrystusowa śmierć I życie zyskiem mym.
-
-Ref.: Ach, cóż za wieść:
-Więc śmiem i ja Do Twych się uciec ran!
-O Chryste, jam na wieki Twój,
-Boś Ty mój Bóg i Pan.
-
-2. O wysokości, gdzież twój szczyt,
+        e                       C
+Lecz teraz Chrystusowa śmierć
+   D                    e
+I życie zyskiem mym.
+              G                              D
+     Ach, cóż za wieść; więc śmiem i ja
+          C                 D       e
+     Do Twych się uciec ran!
+         G                        D
+     O Chryste ,jam na wieki Twój,
+           C           D       e
+    Boś Ty mój Bóg i Pan.
+O wysokości ,gdzież twój szczyt,
 O toni, gdzież twe dno?
-Miłości, kruszysz serca głaz,
+Miłości kruszysz serca głaz,
 Uzdrawiasz duszę mą.
-
-3. Niewdzięczne, zimne serce me Od Pana stroni wciąż.
+     Ach, cóż za wieść…
+Niewdzięczne, zimne serce me
+Od Pana stroni wciąż.
 Zapałaj świętym ogniem ty,
-Do nieba, w górę dąż!
-
-4. Choć żyję, już nie żyję ja,
+Do nieba w górę dąż!
+       Ach, cóż za wieść…
+Choć żyję ,nie żyję ja,
 W Chrystusie życie me.
 On kocha mnie po wszystek czas,
 Za mnie poświęcił się.
@@ -10976,7 +10994,7 @@ Imię Swe głoskami ognistymi W serce me głęboko wpój!
 Z Tobą grzechy swoje w grób położyć,
 Do świętego dzieła z Tobą ożyć — Naszym hasłem w każdy dzień Do ostatnich życia tchnień.
 `},
-{ numer: "SP266", tytul: "O, imię najzacniejsze", zrodlo: 'pielgrzym', rox: "148", werset: "Prz 18,10", tekst: `
+{ numer: "SP266", tytul: "O, imię najzacniejsze", zrodlo: 'pielgrzym', rel: ["148"], werset: "Prz 18,10", tekst: `
 1. O, imię najzacniejsze, O światło najjaśniejsze,	C F A d G C
 O życie najcudniejsze, Pan mój, Jezus!	F C G C
 
@@ -11012,26 +11030,29 @@ Tylko w Twojej woli trwać.
 Gdy się zwierzam Ci z wszystkich myśli swych,
 Jak przyjaciół czyni dwóch.
 `},
-{ numer: "SP268", tytul: "Już bez zakonu — o, błogie życie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Już bez zakonu — o, błogie życie!
-Jezus wolnością darzy obficie,
+{ numer: "SP268", tytul: "Już bez zakonu — o, błogie życie", zrodlo: 'pielgrzym', rel: ["G39"], tekst: `
+  e                               D
+Już bez zakonu - o, błogie życie!
+                                        e
+ Jezus wolnością darzy obficie
+                                          D
 On doskonale tu zbawia nas,
+                                H                      e
 Ma moc krew Jego po wszystek czas.
-
-Ref.: Wiecznie wolny!
-Starte już zło,
-Wiecznie wolny!
-Grzeszny, wierz w to!
-Chrystus uwalnia zupełnie nas,
-Ma moc krew Jego po wszystek czas.
-
-2. Nie ma w Chrystusie już potępienia!
-Wszystko, co przyrzekł, w Nim się wypełnia!
-Do Mnie przychodźcie! tak woła nas.
+      Wiecznie wolny! Starte już zło                   G D
+      Wiecznie wolny! Grzeszny wierz w to!      D e
+      Chrystus uwalnia zupełnie nas,                  G D
+      Ma moc krew Jego po wszystek czas.        D H e
+Nie ma w Chrystusie już potępienia !
+Wszystko co przyrzekł, w Nim się wypełnia!
+Do mnie przychodźcie! Tak woła nas,
 Ma moc to słowo po wszystek czas!
-
-3. O dzieci Boże, wyście wybrane W szczęściu, w radości żyć tutaj w Panu;
-Pełnię zbawienia obierzcie raz, — Ma moc śmierć Pańska po wszystek czas!
+      Wiecznie wolny! Starte już zło…
+O dzieci Boże wyście wybrane
+W szczęściu, w radości żyć tutaj w Panu;
+ Pełnię zbawienia obierzcie raz,
+ma moc śmierć Pańska po wszystek czas!
+      Wiecznie wolny! Starte już zło…                    P. P. Bliss
 `},
 { numer: "SP269", tytul: "Jezusa krew, teń święty zdrój", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Jezusa krew, ten święty zdrój Oczyszcza serce me;
@@ -11048,7 +11069,7 @@ Niweczy ciemną noc.
 3. Jedynie krew z Jezusa ran Da wejść do raju bram;
 Tej krwi wspaniały zdrój jest dan Za twierdzę pewną nam.
 `},
-{ numer: "SP270", tytul: "O Panie, pragnie dusza ma", zrodlo: 'pielgrzym', rox: "190", werset: "Rz 12,2", tekst: `
+{ numer: "SP270", tytul: "O Panie, pragnie dusza ma", zrodlo: 'pielgrzym', rel: ["190", "G281"], werset: "Rz 12,2", tekst: `
 O Panie, pragnie dusza ma		d A7
 Dla Ciebie święcie żyć,		F C d
 Bo wiem, że jest to wola Twa,		d A7
@@ -11188,7 +11209,7 @@ Ucichł mój żal, tęsknoty tło I każda droga w życiu tym Prowadzi w niebo p
 I raz na końcu owych dróg Otworzy rajskie drzwi mi Bóg,
 Powita mnie niebieska straż — Wtedy Go ujrzę twarzą w twarz.
 `},
-{ numer: "SP275", tytul: "Nie mogę, nie chcę żyć samemu sobie", zrodlo: 'pielgrzym', rox: "176", werset: "Rz 14,7-8", tekst: `
+{ numer: "SP275", tytul: "Nie mogę, nie chcę żyć samemu sobie", zrodlo: 'pielgrzym', rel: ["176", "G217"], werset: "Rz 14,7-8", tekst: `
 Nie mogę i nie chcę żyć samemu sobie           aE
 Serce pyszne, pełne złudnych mar.              Ea
 Oddaję się Jezusie cały Tobie!
@@ -11336,33 +11357,41 @@ Ma przeszłość, teraźniejszość — Jak mógłbym smucić się?
 Już błyszczy życia słońce Na każde tchnienie mi I kraj, miłością tchnący,
 Przed wzrokiem moim lśni.
 `},
-{ numer: "SP280", tytul: "O Jezu, ja pragnę omyty być z plam", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O Jezu, ja pragnę omyty być z plam;
-Zamieszkaj i króluj Ty we mnie już Sam!
+{ numer: "SP280", tytul: "O Jezu, ja pragnę omyty być z plam", zrodlo: 'pielgrzym', rel: ["G170"], tekst: `
+    a            C           G                  a
+O Jezu ja pragnę omyty być z plam;
+      C              G                                  a
+Zamieszkaj i króluj że Ty we mnie sam!
+a                          C                G
 Dopomóż, bym pozbył się bożków i zrzekł,
-Krwią Twoją omyty był bielszy nad śnieg.
+a                     C                G                  a
+Krwią Twoją omyty jam bielszy niż śnieg!
+             C               G                                a
+     Tak bielszy niż śnieg, o bielszy niż śnieg!
+                 C              G                                a
+      Krwią Twoją omyty jam bielszy niż śnieg!
 
-Ref.: Tak, bielszy nad śnieg, o, bielszy nad śnieg!
-Krwią omyj mnie Swoją i wybiel nad śnieg!
-
-2. Nie zostaw grzesznego w mym sercu już nic.
+Nie zostaw grzesznego w mym sercu już nic,
 By szczęście zbawionych jaśniało z mych lic,
-By obraz Twój, w sercu wyryty, mnie strzegł,
-I świecił białością, wspanialszą, niż śnieg.
+By obraz Twój w sercu wyryty mnie strzegł,
+I świecił białością wspanialszą niż śnieg.
 
-3. O Jezu, ochotnie w ofierze Ci dam I siebie samego i wszystko, co mam.
-Ty tylko Sam kieruj i sprawuj mój bieg I szatą przyoblecz, co bielsza nad śnieg!
+      Tak bielszy niż śnieg…
 
-4. Ja czekam z tęsknotą, o Jezu Ty mój,
-Przyjdź rychło i poświęć i z Sobą mnie spój!
-Nie odszedł zawiedzion od Ciebie tu nikt,
-Więc teraz mnie wybiel we krwi Swej nad śnieg.
+O, Jezu ochotnie w ofierze Ci dam
+I siebie samego, i wszystko co mam.
+Ty tylko sam kieruj i sprawuj mój bieg
+I daruj mi szatę, co bielsza niż śnieg.
 
-5. Jezusie, ja chwytam się w wierze Twych słów;
-Wyraźnie mi mówisz:
-Bądź czysty i zdrów!
-Me serce jest ciche, jak czysta toń rzek,
-Boś Ty je oczyścił, wybielił nad śnieg.
+     Tak bielszy niż śnieg…
+
+Jezusie ja czepiam się wiernie Twych słów:
+„Chcę, abyś był czysty, grzeszniku i zdrów!”
+Ja ufam że wiedziesz na zbawczy mnie brzeg,
+Wśród wielkich ucisków wybielisz nad śnieg.
+
+         Tak bielszy niż śnieg…
+                                            H. V.  Niebour
 `},
 { numer: "SP281", tytul: "O Jezu, Twą jest sprawa ta", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O Jezu,
@@ -11493,35 +11522,29 @@ Jest moc w świętej krwi, moc w świętej krwi.
 Chcesz—li żyć Panu i chwałę Mu nieść?
 Codziennie masz siłę w tej krwi.
 `},
-{ numer: "SP286", tytul: "Spojrzeniem przenikaj mnie Swym", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Spojrzeniem przenikaj mnie Swym,
-Wybadaj mą duszę i zważ!
-Że próżna i lekka, to wiem,
-Więc kornie się zbliżam,
-Pokornie się zbliżam Przed Twą świętą twarz.
+{ numer: "SP286", tytul: "Spojrzeniem przenikaj mnie Swym", zrodlo: 'pielgrzym', rel: ["G208"], tekst: `
+  e                   H7             e       H7  e               H7        G
+Spojrzeniem przenikaj mnie Swym,Wybadaj mą duszę i zważ!
+      a                       D                 G
+Że próżna i lekka to wiem, więc kornie się zbliżam,
+   a                                      D            H7      e       H7
+Pokornie się zbliżam przed Twą świętą twarz.
 
-2. Cóż marny obchodzi mnie świat?
-Wszak nie da pokoju ni krzty;
-O, wyżej prowadzi mój ślad,
-Mój klejnot najdroższy,
-Mój klejnot najmilszy,
-Mój Jezu — toś Ty!
+Cóż marny obchodzi mnie świat? Wszak nie da pokoju ni krzty;
+O, wyżej prowadzi mój ślad, mój klejnot najdroższy,
+Mój klejnot najmilszy, mój Jezu- toś Ty!
 
-3. Co sercu najmilsze, toć dam.
-Ma własność na ziemi jest Twą!
-Czy za nią uganiać się mam? Tyś Sam, Panie Jezu, Tyś Sam, Panie Jezu,
-Własnością jest mą.
+Co sercu najmilsze, toć dam, ma własność na ziemi jest Twą!
+Czy za nią uganiać się mam? Tyś Sam, Panie Jezu,
+Tyś Sam, Panie Jezu, własnością jest mą.
 
-4. W tej wierze chcę Ciebie się jąć, żeś odjął i zgładził mój grzech I serce złe raczył mi wziąć, Boś,
-Panie łaskawy,
-Obrońco wszechmocny,
-Ratunkiem jest wszech!
+W tej wierze chcę Ciebie się jąć, żeś odiął i zgładził mój grzech
+I serce złe raczył mi wziąć, boś Panie łaskawy,
+Obrońco wszechmocny, ratunkiem jest wszech!
 
-5. Cześć Tobie, o Jezu mój, cześć!
-Ty jesteś krynicą mych sił,
-Sam trzymać mnie raczysz i wieść;
-Ty możesz ratować I chcesz mnie ratować,
-Jam z Tobą się zżył!
+Cześć Tobie ,o Jezu mój, cześć, Ty jesteś krynicą mych sił,
+Sam trzymać mnie raczysz i wieść, Ty możesz ratować
+I chcesz mię ratować, jam z Tobą się zżył!
 `},
 { numer: "SP287", tytul: "Twa postać jasna staje", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Twa postać jasna staje Przed sercem w noc i w dzień,
@@ -11636,34 +11659,28 @@ I ciągle czujnym być!
 Twój Jezus niech jedynie Rozkoszą będzie twą,
 A wtedy w sercu zginie Próżności ziemskiej zło.
 `},
-{ numer: "SP292", tytul: "Panie, mną, Bo w Tobie wolność ma", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Zawładnij, Panie, mną,
-Bo w Tobie wolność ma,
-Oręża pozbaw rękę mą;
-Twa moc zwycięstwo da.
-Ja w boju muszę lec.
-Gdy walczę w sile swej;
-Gdy ramię Twe mnie będzie strzec,
-Zwyciężę w mocy Twej.
+{ numer: "SP292", tytul: "Panie, mną, Bo w Tobie wolność ma", zrodlo: 'pielgrzym', rel: ["G27"], tekst: `
+ e G D e 4x (D)
+Zawładnij  Panie, mną, Bo w Tobie wolność ma,
+Oręża pozbaw rękę mą; Twa moc zwycięstwo da.
+Ja w boju muszę lec, gdy walczę w sile swej;
+Gdy ramię Twe mnie będzie strzec, zwyciężę w mocy Twej.
 
-2. Omdlałe serce me,
-Brak sił mi w drodze wzwyż I chwiejny krok mój, burze złe Miotają wzdłuż i wszerz.
-Me pęta mocą Swą Na czas i wieczność skrusz;
-Pojmany tu przez miłość Twą Zwycięsko przejdę już.
+Omdlałe serce me, brak sił mi w drodze wzwyż
+I chwiejny krok mój, burze złe miotają wzdłuż i wszerz.
+Me pęta mocą Swą, na czas i wieczność skrusz;
+Pojmany tu przez miłość Twą, zwycięsko przejdę już.
 
-3. Daremne trudy me,
-Bez Ciebie zawsze są;
-Swym ogniem przeto rozpal mnie I ożyw mocą Swą.
-Świat Twych nie pozna sług,
-Gdy całym życiem ich Nie będzie Duch Twój rządzić mógł,
-Twej chwały pisać w nich.
+Daremne trudy me, bez Ciebie zawsze są
+Swym ogniem przeto rozpal mnie i ożyw mocą Swą.
+Świat Twych nie pozna sług, gdy całym życiem ich
+Nie będzie Duch Twój rządzić mógł, Twej chwały zjawić w nich.
 
-4. Czystości woli brak,
-Nim Ty posiędziesz ją;
-Do tronu tylko wiedzie szlak Przez własną nicość mą.
-Ten mocno będzie stał I przetrwa każdy bój,
-Kto w sercu Twym schronienie miał,
-Tam znalazł życia zdrój.
+Czystości woli brak, nim Ty posiędziesz ją;
+Do tronu tylko wiedzie szlak przez własną nicość mą.
+Ten mocno będzie stał i przetrwa każdy ból,
+Kto w sercu Twym schronienie miał, tam znalazł życia zdrój.
+                                                                                                             George Matheson (1842 -1906)
 `},
 { numer: "SP293", tytul: "Jak błogo zbawionym być", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Jak błogo zbawionym być Twą,
@@ -11775,7 +11792,7 @@ Pan mój, w niej;
 Bo widzę w dali cudny kraj,
 Ojczyznę duszy mej.
 `},
-{ numer: "SP297", tytul: "Gdy pokój niebieski", zrodlo: 'pielgrzym', rox: "130", werset: "J 14,27", tekst: `
+{ numer: "SP297", tytul: "Gdy pokój niebieski", zrodlo: 'pielgrzym', rel: ["130"], werset: "J 14,27", tekst: `
 1. Gdy pokój niebieski Bóg w duszę mi tchnie, 		       DAD
 Choć burzy zagraża mi szał,         			                hEA
 To jednak we wierze pieśń chwały Mu ślę: 		            DGEA
@@ -11798,30 +11815,40 @@ W ciemnościach nie będę się bał; Ni męki,
 ni burze zaszkodzić mi śmią,
 W Nim pokoju wiecznego mam dział.
 `},
-{ numer: "SP298", tytul: "Ja idę tą drogą, co wiedzie do chwał", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Ja idę tą drogą, co wiedzie do chwał,
-Duch Święty prowadzi tu mnie.
+{ numer: "SP298", tytul: "Ja idę tą drogą, co wiedzie do chwał", zrodlo: 'pielgrzym', rel: ["G117"], tekst: `
+         e
+Ja  idę tą drogą, co wiedzie do chwał,
+          D                             e
+Duch Święty prowadzi tu mię.
+      e
 On pokój niebiański Swój w duszę mą wlał,
+          D                                   e
 Więc Zbawcę radośnie wciąż czczę.
-
-Ref.: Cześć Barankowi!
-Wolność dał mi.
-Z Nim i w pustyni błogie mam dni,
+          G                           D
+Ref .: Cześć Barankowi! Wolność dał mi.
+    A                        e
+ Z Nim i w pustyni błogie mam dni,
+ G                                D
 Aż dojdę, gdzie Jego wspaniałość lśni,
-Tam ujrzę Go już twarzą w twarz.
+ A              H                         e
+ Tam ujrzę Go już twarzą w twarz.
 
-2. Ja idę tą drogą, co wiedzie do chwał I wołam:
-Grzeszniku, o słysz!
-Zbawiciel cię kocha;
-On mocy ci dał,
+      Ja idę tą drogą, co wiedzie do chwał
+I wołam: Grzeszniku, o słysz!
+Zbawiciel cię kocha; On mocy ci dał,
 Byś doszedł wspaniale z Nim wzwyż.
 
-3. Ja idę tą drogą, co wiedzie do chwał,
-W Nim szczęście zupełne ja mam.
+Ref.: Cześć Barankowi! Wolność dał mi…
+
+    Ja idę tą drogą, co wiedzie do chwał,
+    W Nim szczęście zupełne ja mam.
 Lecz gdy do wieczności już wejść będę śmiał,
 Wspanialej mi będzie z Nim tam.
+
+Ref.: Cześć Barankowi! Wolność dał mi...
+M. brasch
 `},
-{ numer: "SP299", tytul: "Jak błogo wiedzieć: Jezus jest mój", zrodlo: 'pielgrzym', rox: "083", werset: "J 10,28", tekst: `
+{ numer: "SP299", tytul: "Jak błogo wiedzieć: Jezus jest mój", zrodlo: 'pielgrzym', rel: ["083"], werset: "J 10,28", tekst: `
  Jak błogo wiedzieć: Jezus jest mój!  		          GCG
 Jakże ten pokój słodzi mi znój!      		           e A7 D
 On życie z nieba Wieczny w Nim dział 		           GCG
@@ -12007,7 +12034,7 @@ Co mnie wiernie tu prowadzi — W Jego łasce spocząć śmiem.
 6. Tam uwielbi Bożą miłość Jego odkupiony zbór,
 I z Syjońskich gór popłynie Wieczny uwielbienia chór.
 `},
-{ numer: "SP307", tytul: "Mój jest Zbawiciel, ustały już żale", zrodlo: 'pielgrzym', rox: "146", werset: "Iz 53,11", tekst: `
+{ numer: "SP307", tytul: "Mój jest Zbawiciel, ustały już żale", zrodlo: 'pielgrzym', rel: ["146", "G232"], werset: "Iz 53,11", tekst: `
 1. Mój jest Zbawiciel, ustały już żale!  		           ad
 W Nim radość, wytchnienie, On koi me łzy. 		          Ea
 O Jego ja muszę powiedzieć ci chwale,     		          ad
@@ -12041,26 +12068,25 @@ O, nie milcz, lecz, bracie, rozgłaszaj to wciąż;
 Zwycięskiej miłości moc dziwną sław wszędzie,
 Rozpalaj nią serca, z Jezusem je wiąż.
 `},
-{ numer: "SP308", tytul: "Nad skarby jest droższym mi Jezus mój", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Nad skarby jest droższym mi Jezus mój,
-Nie zwiedzie mię uciech światowych tu rój.
+{ numer: "SP308", tytul: "Nad skarby jest droższym mi Jezus mój", zrodlo: 'pielgrzym', rel: ["G71"], tekst: `
+Nad skarby jest droższym mi Jezus mój                       a D G e
+Nie zwiedzie mnie uciech światowych tu rój.               a D G
 Nad wszystko cenniejszym Zbawiciel mi,
 On niebios złocistych otworzy drzwi.
-
-Ref.: Nie chcę tu nic mieć.
-Nie chcę w straszną sieć Grzechu wplątać nogi mej.
-Najdroższym, najmilszym mój Jezus mi,
-Godnym tej najgłębszej czci!
-
-2. Mnie Jezus jest droższy nad sławy blask,
+       Nie chcę tu nic mieć, niechęcę w straszną sieć
+       Grzechu wplątać nogi mej
+       Najdroższym, najmilszym mój Jezus mi,
+       Godnym tej najgłębszej czci!
+Mi Jezus droższy nad sławy blask,
 Nad ludzi pochwały, nad hojność ich łask.
 Gdy w sercu mym słyszę tu Jego głos,
 To szczęścia mam pełno, radości dość.
-
-3. W piękności nie równy Mu żaden kwiat,
-On droższym nad wszystko, co daje tu świat.
+        Nie chcę tu nic mieć…
+W piękności nie równy mu żaden kwiat,
+On droższym nad wszystko co daje tu świat
 Jezusa chcę kochać i Jego znać,
 I Jemu me życie do służby dać.
+         Nie chcę tu nic mieć…
 `},
 { numer: "SP309", tytul: "Niegdyś noc mnie ogarniała", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Niegdyś noc mnie ogarniała,
@@ -12114,27 +12140,37 @@ Już teraz wiem, że miłość Jego niesie mnie.
 Wciąż droga spływa z krzyża krew,
 Omyty w niej ten nucę śpiew.
 `},
-{ numer: "SP311", tytul: "Od kiedy Pan mi pewność dał", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Od kiedy Pan mi pewność dał,
+{ numer: "SP311", tytul: "Od kiedy Pan mi pewność dał", zrodlo: 'pielgrzym', rel: ["G124"], tekst: `
+E                                        A
+Od kiedy Pan mi pewność dał,
+                   E                       H7
 Że w Nim zbawienia mego dział,
+                 E                           A
 Nie lękam się już ziemskich trwóg,
-Prowadzi mnie mój Pan i Bóg.
-
+                E            H7    E
+Prowadzi mię mój Pan i Bóg.
+               E                  A
 Ref.: O, alleluja, stało się,
-Mój Jezus już odkupił mnie!
-Czy sprzyja los,
-Czy ciężki cios,
-Gdzie Jezus, tam radości głos.
+                  E                 H7
+ Mój Jezus już odkupił mię!
+                    E                      A
+ Czy sprzyja los, Czy ciężki cios,
+                      E          H7    E
+  Gdzie Jezus, tam radości głos,
 
-2. Od kiedy On mi źródłem łask,
-Oświeca mnie niebieski blask,
+      Od kiedy On mi źródłem łask,
+Oświeca mię niebieski blask,
 I życie me już nie jest mym,
 Jam już na wieki, Jezu, Twym.
 
-3. Od kiedy wiem, co w Zbawcy mam,
+Ref.: O, alleluja…
+
+      Od kiedy wiem, co w Zbawcy mam.
 Nie pytam się o ziemski kłam.
 On żywy chleb, co z nieba zszedł,
-Nasyca mnie wśród moich bied.
+Nasyca mię wśród moich bied.
+Ref.: O, alleluja…
+                                                                                  E. E. butler
 `},
 { numer: "SP312", tytul: "Radośnie wyśpiewuje", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Radośnie wyśpiewuje To Boże miasto wciąż.
@@ -12245,44 +12281,31 @@ Piękna jest droga tu w świetle Twym!
 Chcę Ciebie chwalić, uwielbiać, sławić,
 Aż kiedyś w górze ja ujrzę Cię.
 `},
-{ numer: "SP316", tytul: "Jezus moim hasłem", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jezus moim hasłem Odtąd będzie Sam;
-Nie opuszczę Jego — On mój Zbawca, Pan!
-
-2. On dał mi dziedzictwo,
-W łasce przyjął mnie.
-Co za radość, szczęście.
-Że w to wierzyć śmiem!
-
-3. Na pewno miłuje On gorąco mnie.
-Błogie, słodkie życie,
-Odkąd o tym wiem.
-
-4. Kiedy o tym myślę,
-W płaczu korzę się,
-Że On w Swej dobroci Sam nawiedził mię.
-
-5. Chociaż mnie nędznemu Tu wszystkiego brak,
-On mnie jednak wybrał,
-Błogosławił tak.
-
-6. Tego, co Mu sprawił Ciężki serca ból,
+{ numer: "SP316", tytul: "Jezus moim hasłem", zrodlo: 'pielgrzym', rel: ["G18"], tekst: `
+  dFg BCAd
+d                                F                  g
+Jezus moim hasłem, odtąd będzie Sam;
+B                     C       A                        d
+Nie opuszczę Jego, On mój Zbawca, Pan!
+On dał mi dziedzictwo, w łasce przyjął mię.
+Co za radość, szczęście, że w to wierzyć śmiem!
+Na pewno miłuje, On gorąco mię.
+Błogie, słodkie życie, odkąd o tym wiem.
+Kiedy o tym myślę, w płaczu korzę się,
+Że On w Swej dobroci, Sam nawiedził mię.
+Chociaż mnie nędznemu, tu wszystkiego brak,
+On mnie jednak wybrał, błogosławił tak.
+Tego, co Mu sprawił ciężki serca ból,
 Z wiecznej zguby wyrwał Zbawca — Jezus, Król.
-
-7. Pojąć ja nie mogę,
-Jak się stał ten cud,
-Że mój drogi Jezus Podjął taki trud.
-
-8. To uczynił dla mnie On z miłości Sam;
-Wiedzie w wieczne życie,
-Do niebieskich bram.
-
-9. „Abba” mogę wołać,
-W Nim radować się I w objęciach Zbawcy Odpoczywać śmiem.
-
-10. Jezus pozostanie Zawsze Panem mym;
-Amen, alleluja!
-Wiecznie będę z Nim!
+Pojąć ja nie mogę,, jak się stał ten cud,
+Ze mój drogi Jezus, podjął taki trud.
+To uczynił dla mnie, On z miłości Sam;
+Wiedzie w wieczne życie,, do niebieskich bram.
+„Abba" mogę wołać,,w  Nim radować się
+I w objęciach Zbawcy, odpoczywać śmiem.
+Jezus pozostanie, zawsze Panem mym;
+Amen, alleluja! Wiecznie będę z Nim!
+                                                                                                                                       J. D. Feddersen
 `},
 { numer: "SP317", tytul: "W mojej duszy radość brzmi", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. W mojej duszy radość brzmi,
@@ -12352,30 +12375,32 @@ Czyńcie Panu dzięki,
 Który błogosławi,
 Duch wasz niech na wieki Dobroć Jego sławi!
 `},
-{ numer: "SP319", tytul: "Znam imię nad imiona", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Znam imię nad imiona Największe w świecie tym:
-Zeń błogość niezgłębiona I pokój w sercu mym.
-To imię światła blaski Na drogę życia śle;
-Bóg zdroje święte łaski Na ziemię zlał przez nie.
-
-Ref.: To imię Jezus na wieki trwa,
-W nim moja dusza zdrój szczęścia ma;
-Wspaniałe imię Jezus!
-Tak cudnie w sercu gra.
-
-2. W imieniu tym zbawienie Dla wszystkich dane dusz,
-A słodkie jego brzmienie Ucisza wichry burz;
-Z nim nowa wchodzi wiosna,
-Gdzie serca dręczył grzech,
-Wdzięczności pieśń radosna Dlań z ust wypływa wszech.
-
-3. Twór wszelki niechaj głosi Imienia tego treść;
-Niech mocny hymn się wznosi,
-By oddać jemu cześć!
-Bo choćby wszechświat cały Wciąż nowym pieniem brzmiał,
-Nie odda dosyć chwały Za to, co w nim Bóg dał.
+{ numer: "SP319", tytul: "Znam imię nad imiona", zrodlo: 'pielgrzym', rel: ["G213"], tekst: `
+                     C                F                C
+Znam imię nad imiona największe w świecie tym;
+                     G                                    C
+Zeń błogość niezgłębiona i pokój w sercu mym.
+ F          C                             F              C
+To imię światla blaski na drogę życia śle;
+                   G                                 C
+Bóg zdroje świętej łaski na ziemię zlał przez nie.
+F           C       F            C                                 G                                C
+To imię Jezus na wieki trwa, w nim moja dusza zdrój szczęścia ma;
+F          C         F  C                           G                                   C
+To imię Jezus, Jezus, wspaniałe imię Jezus! Tak cudnie w sercu gra.
+F                C...
+W imieniu tym zbawienie dla wszystkich dane dusz,
+A słodkie jego brzmienie ucisza wichry burz;
+Z nim nowa wchodzi wiosna, gdzie serca dręczył grzech,
+Wdzięczności pieśń radosna dlań z ust wypływa wszech.
+To imię Jezus...
+Twór wszelki niechaj głosi Imienia tego treść;
+Niech mocny hymn się wznosi, by oddać jemu cześć!
+Bo choćby wszechświat cały wciąż nowym pieniem brzmiał,
+Nie odda dosyć chwałyza to co w nim Bóg dał.
+To imię Jezus....                                                                          J. Kajfosz
 `},
-{ numer: "SP320", tytul: "Ach potrzebuję Cię", zrodlo: 'pielgrzym', rox: "156", werset: "J 15,4", tekst: `
+{ numer: "SP320", tytul: "Ach potrzebuję Cię", zrodlo: 'pielgrzym', rel: ["156"], werset: "J 15,4", tekst: `
 1. Ach, potrzebuję Cię, Łaskawy Panie mój!  D G D
 Twe imię skałą mą, W nim jest pociechy ZDRÓJ! 
 A D E A
@@ -12394,7 +12419,7 @@ Tyś słońcem, tarczą mą Na wszystkich drogach mych.
 5. Ach, potrzebuję Cię! Przez Ciebie w górze mi,
 Kochany Jezu mój, Korona życia lśni!
 `},
-{ numer: "SP321", tytul: "Bądź wola Twoja", zrodlo: 'pielgrzym', rox: "069", werset: "Iz 64,8", tekst: `
+{ numer: "SP321", tytul: "Bądź wola Twoja", zrodlo: 'pielgrzym', rel: ["069"], werset: "Iz 64,8", tekst: `
 1. Bądź wola Twoja, o Panie mój,	C d
 skrusz i przekształtuj w obraz mnie Swój!	G C
 Tyś jest garncarzem, jam gliną Twą,	C7 F F7
@@ -12415,34 +12440,25 @@ Wodą żywota serce me pój!
 Niech mię napełni Duch Święty Twój,
 By życia Twego trysł ze mnie zdrój!
 `},
-{ numer: "SP322", tytul: "Chcesz—li wiedzieć, co ja wiem", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Chcesz—li wiedzieć, co ja wiem,
-Poznać, co jest szczęściem mym,
-Czyją pragnę głosić cześć,
-Jaka pieśni mojej treść: — Jezus ukrzyżowany!
-
-2. Kto jest skałą wiary mej,
-Pokrzepieniem duszy mdłej?
-Kto Swą dla mnie przelał krew?
-Kto przejednał Boży gniew? — Jezus ukrzyżowany!
-
-3. Kto brud grzechu ze mnie zmył?
-Kto jest źródłem moich sił?
-Kto łagodzi ciężki znój,
-W serce wlewa balsam Swój? — Jezus ukrzyżowany!
-
-4. Z kogo byt mój żywot wziął,
-Kto weń Ducha Swego tchnął,
-Sprawiedliwość Swą mi dał I sług Bożych szczęsny dział? — Jezus ukrzyżowany!
-
-5. Kto mnie wyrwał z śmierci szpon,
-Opromienia światłem zgon?
-Kto do rajskich wiedzie wrót,
-Bym z anioły życie wiódł? — Jezus ukrzyżowany!
-
-6. Wiesz więc teraz, co ja wiem,
-Co jest chlubą, szczęściem mym.
-W życiu, w śmierci oddaj się Temu, który zbawił cię — Jezus ukrzyżowany!
+{ numer: "SP322", tytul: "Chcesz—li wiedzieć, co ja wiem", zrodlo: 'pielgrzym', rel: ["G60"], tekst: `
+Chceszli wiedzieć, co ja wiem, poznać , co jest  szczęściem mym,         e a
+Czyją pragnę głosić cześć, jaka pieśni  mojej  treść:                                D G H7
+                              Jezus ukrzyżowany!                                                    e H7 e (H7)
+Kto jest skałą wiary mej, pokrzepieniem duszy mdłej?
+Kto Swą dla mnie przelał krew? Kto przejednał Boży gniew?-
+                               Jezus ukrzyżowany!
+Kto brud grzechu ze mnie zmył? Kto jest źródłem moich sił?
+Kto łagodzi ciężki znój, w serce wlewa balsam Swój?-
+                               Jezus ukrzyżowany!
+Z kogo byt mój żywot wziął, kto weń Ducha Swego tchnął,
+Sprawiedliwość Swą mi dał i sług Bożych szczęsny dział?
+                               Jezus ukrzyżowany!
+Kto mnie wyrwał z śmierci szpon, opromienia światłem zgon?
+Kto do rajskich wiedzie wrót, bym z anioły życie wiódł?-
+                               Jezus ukrzyżowany!
+Wiesz więc teraz, co ja wiem, co jest chlubą, szczęściem mym.
+W życiu, w śmierci oddaj się Temu, który zbawił cię-
+                                Jezus ukrzyżowany!
 `},
 { numer: "SP323", tytul: "Choć się zdaje , żem jest sam", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Choć się zdaje, żem jest sam,
@@ -12506,35 +12522,26 @@ Gdzie każe Pan słowo nieść.
 Żar mej miłości Mu dam,
 Siły do służby najlepsze I wszystko, co tylko mam.
 `},
-{ numer: "SP326", tytul: "Cóż miałbym, gdyby nie był mnie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Cóż miałbym, gdyby nie był mnie Mój Jezus obrał Sobie?
-Sam tylko ból na serca dnie,
-Ach, bez Jezusa, serce me,
-[:Już byłoby po tobie,:] po tobie!
-
-2. Cóż mógłby dać mi cały świat,
-Cóż, za Jezusa mego?
-Choć miałbym świata panem być,
-Nie chciałbym bez Jezusa żyć;
-[:Nie mógłbym żyć bez Niego,:] bez Niego!
-
-3. Bo któż by w bólu ulgę dał,
-Któż na śmiertelnym łożu?
-Kto sądu by rozpędził strach?
-Bez Niego żyłbym wciąż we łzach,
-[:Gdy trwogi się rozmnożą,:] rozmnożą!
-
-4. Nie miałbym nic, prócz wiecznych mąk,
-Za krótką chwilą chwały.
-Bez Pana żyć, okropna rzecz!
-O straszna myśli, odejdź precz,
-[:Bo drżę ze zgrozy cały,:] drżę cały!
-
-5. Lecz, że Jezusa teraz mam,
-O, jakąż to błogością!
-On władcą wszystkich słońc i ziem,
-Więc także wszystko, wszystko mym,
-[:Bo On jest mą własnością,:] własnością!
+{ numer: "SP326", tytul: "Cóż miałbym, gdyby nie był mnie", zrodlo: 'pielgrzym', rel: ["G131"], tekst: `
+  a                           C                            G                  a
+Cóż miałbym, gdyby nie był mnie mój Jezus obrał sobie?
+         a                       C                     G                  a
+Sam tylko ból na serca dnie, ach bez Jezusa serce me,
+          G                a
+[: Już byłoby po tobie!: ]
+Cóż mógłby dać mi cały świat, cóż, za Jezusa mego?
+Choć miałbym świata panem być, nie chciałbym bez Jezusa żyć;
+[: Nie mógłbym żyć bez Niego!:]
+Bo któż by w bólu ulgę dał, któż, na śmiertelnym łożu?
+Kto sądu by rozpędził strach? Bez Niego żyłbym wciąż we łzach;
+[: Gdy trwogi się rozmnożą:]
+Nie miałbym nic, prócz wiecznych mąk, za krótką chwilę chwały.
+Bez Pana żyć, okropna rzecz! O straszna myśli , odejdz precz,
+[:Bo drżę ze zgrozy cały:]
+Lecz, że Jezusa teraz mam, o jakąż to błogością!
+On władcą wszystkich słońc i ziem, więc także wszystko, wszystko mym,
+[:Bo On jest mą własnością:]
+                                                                                                                    A,Morath
 `},
 { numer: "SP327", tytul: "Dziękuję Tobie, Ojcze mój", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Dziękuję Tobie, Ojcze mój,
@@ -12619,7 +12626,7 @@ O Jezusie, drogi Panie,
 Gdy nadejdzie me skonanie,
 Daj, bym głos Twój słyszał!
 `},
-{ numer: "SP330", tytul: "Gdybym Cię nie miał", zrodlo: 'pielgrzym', rox: "157", werset: "J 6,68", tekst: `
+{ numer: "SP330", tytul: "Gdybym Cię nie miał", zrodlo: 'pielgrzym', rel: ["157"], werset: "J 6,68", tekst: `
 1. Gdybym Cię nie miał, Jezu ukochany,	a E a
 Gdyby nie krzyż Twój i nie Twoje rany,	a d
 W którą bym wtedy zwrócił nędzny stronę	E a
@@ -12869,47 +12876,42 @@ Ty mnie zwiesz Do świętych rzesz,
 Z Tobą wiecznie się połączę,
 Gdy swój żywot skończę.
 `},
-{ numer: "SP339", tytul: "Jedno jest potrzebne, Panie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jedno jest potrzebne, Panie!
-Daj mi rychło poznać je!
-Wszystkie sprawy świata tego Ciężkim jarzmem stają się,
-Pod którym się serce daremnie frasuje I zamiast radości ból sobie gotuje.
-To jedno gdy zyskam, zachowam je rad,
-To jedno zastąpi mi cały ten świat.
+{ numer: "SP339", tytul: "Jedno jest potrzebne, Panie", zrodlo: 'pielgrzym', rel: ["G133"], tekst: `
+Jedno jest potrzebne ,Panie! Daj mi rychło poznać je!     a e a e a e a e
+Wszystkie sprawy świata tego ciężkim jarzmem stają się,
+Pod którym się serce daremnie frasuje                       C G C G
+I zamiast radości ból sobie gotuje.                               C G C G
+To jedno gdy zyskam, zachowam je rad,                     C G C G
+To jedno zastąpi mi cały ten świat.                              C G C G a e
 
-2. Jeśli chcesz je znaleźć, duszo,
-To nie tam, gdzie ziemska śniedź.
-Niech marności cię nie kuszą,
-Ponad ziemskie sfery wzleć!
-Gdzie z Bogiem się ludzkość po wieki jednoczy I gdzie doskonałość olśniewa nam oczy;
-Tam cząstka najlepsza, jedyny skarb mój,
-Me jedno, me wszystko, zbawienia tam zdrój.
+    Jeśli chcesz je znaleźć duszo ,to nie tam gdzie ziemska śniedź.
+    Niech marności cie nie kuszą, ponad ziemskie sfery wzleć!
+    Gdzie z Bogiem się ludzkość po wieki jednoczy,
+    I gdzie doskonałość olśniewa nam oczy;
+    Tam cząstka najlepsza, jedyny skarb mój,
+    Me jedno, me wszystko, zbawienia tam zdrój.
 
-3. Z czym przed Bogiem się ostoję?
-Tylko z Tobą, skarbie mój!
-I jedynie przez krew Twoją Mogę wziąć zbawienia strój.
-Tyś Sam wykupienie zgotował mi, Panie,
-Gdyś życie na krzyżu Swe położył za mnie;
+Z czym przed Bogiem się ostoję? Tylko z Tobą skarbie mój!
+I jedynie przez krew Twoją mogę wziąć zbawienia strój.
+Tyś Sam wykupienie zgotował mi Panie,
+Gdyś życie na krzyżu  Swe położył za mnie;
 Tam szatę zbawienia zdobyłeś Ty mi,
 Dla której ma wiara na wieki się lśni.
 
-4. Daj, by dusza moja cała Mogła na Twój obraz żyć,
-Ciebie Panem swym obrała;
-Poświęceniem racz jej być!
-A czego do życia Boskiego potrzeba,
-Jest w Tobie, mój Zbawco, tu dane mi z nieba.
-Ty zerwij me więzy, uwolnić mnie chciej I życie Twe,
-Jezu, do serca mi wlej!
+    Daj by dusza moja cała mogła na Twój obraz żyć,
+    Ciebie Panem swym obrała; poświęceniem racz jej być!
+    A czego do życia Boskiego potrzeba,
+    Jest w Tobie, mój Zbawco, tu dane mi z nieba.
+    Ty zerwij me więzy, uwolnić mnie chciej
+    I życie Twe, Jezu, do serca mi wlej!
 
-5. Więc Ty,
-Jezu mój jedyny,
-Zechciej wszystkim dla mnie być;
-Doświadcz myśli, osądź czyny,
-Nie daj mi w obłudzie żyć.
-Patrz, czyli po błędnych manowcach nie kroczę;
+Więc Ty ,Jezu mój jedyny, zechciej wszystkim dla mnie być;
+Doświadcz myśli, osądź czyny ,nie daj mi w obłudzie żyć.
+Patrz czyli po błędnych manowcach nie kroczę;
 Niech nigdy z dróg Twoich zbawiennych nie zboczę;
 Bym nie dbał o życie, ni śmierci się bał,
-Lecz zyskał Jezusa — niezbędny skarb.
+Lecz zyskał Jezusa- niezbędny skarb miał.
+                                                                                                        J.H.Schroder
 `},
 { numer: "SP340", tytul: "Jezu, któż jak Ty", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Jezu, któż jak Ty Daje pokój mi?
@@ -12966,43 +12968,48 @@ Nigdy nie będę już sam.
 Słyszę, jak Pan mówi: „Z tobą jestem Ja!” W górze Go zobaczę Kiedyś twarzą w twarz,
 Tam Mu podziękuję za tę obronę i straż.
 `},
-{ numer: "SP342", tytul: "Kto los swój oddał w ręce Boga", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Kto los swój oddał w ręce Boga,
+{ numer: "SP342", tytul: "Kto los swój oddał w ręce Boga", zrodlo: 'pielgrzym', rel: ["G164"], tekst: `
+e                        D           G        a
+Kto los swój oddał w ręce Boga,
+        e                           D         H7
 Kto w Nim nadzieję złożył swą,
-Nie dotknie tego żadna trwoga,
+ e                     D        G             a
+Nie przyjdzie nań przenigdy trwoga,
+     e                          D         e
 I pomoc znajdzie w dolę złą.
+H7                                    e
 Kto sercem się z swym Bogiem zrósł,
+          D                               H7
 Ten na opoce dom swój wzniósł.
 
-2. Niech serce twe więc bacznie słucha,
-Co Bóg ci każe, czego chce,
+Niech serce twe więc bacznie słucha,
+Co Bóg ci karze, czego chce,
 I przyjmuj to w pokorze ducha,
-Co mądrość ci najwyższa śle.
+Co Mądrość ci najwyższa śle.
 Ten, który stworzył, wyniósł nas,
 Wie, czego brak nam w każdy czas.
 
-3. On wie, co radość twoją wzmoże,
-I twe potrzeby dobrze zna,
-Więc wytrwaj w wierze i w pokorze,
-Niech fałszem wzgardzi dusza twa;
-A Bóg ci ześle skarby łask I w prawdy cię powiedzie blask.
-
-4. Gdy ból ci wydrze z piersi łkanie,
+Gdy ból ci z piersi wydrze łkanie,
 Nie mniemaj, że Bóg rzucił cię,
 Że tylko o tym ma staranie,
-Któremu los uśmiecha się,
-Bo nie zna nikt tych czasów, zmian,
+Któremu los uśmiecha się;
+Bo nie zna nikt tych czasów zmian,
 Ni celów, które przejrzał Pan.
 
-5. Skinieniem jednym strącić z wyżyn Pysznego w nicość może Bóg,
-Maluczkich zaś wywyższyć z nizin I wyrwać z wszelkich cierpień, trwóg.
+Skinieniem jednym strącić z wyżyn
+Pysznego w nicość mocen Bóg,
+Maluczkich zaś wywyższyć z nizin
+I wyrwać z wszelkich cierpień, trwóg,
 O, nieraz możny pada w pył,
-A wstaje, kto poniżon był.
+A wstaje , kto poniżon był.
 
-6. Więc Bogu powierz życie swoje I w sercu zawsze Boga miej,
-On na cię ześle łaski zdroje I mieć cię będzie w pieczy Swej;
-Choćby ci groził zguby cios.
-Nie spadnie z głowy twojej włos.
+Więc Bogu powierz życie swoje,
+I w sercu zawsze Boga miej,
+On na cię ześle łaski zdroje
+I mieć cię będzie w pieczy swej!
+Choćby ci groził zguby cios,
+Nie spadnie z głowy twej ni włos.
+                                                            Georg Neumark
 `},
 { numer: "SP343", tytul: "O Panie Jezu miły", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O Panie Jezu miły, z Swą łaską przy nas bądź,
@@ -13214,7 +13221,7 @@ Zwycięstwa jasny strój.
 Gorąco serce pragnie Swe śpiewy zgodnie zlać Z rzeszami wybawionych,
 Przed tronem Bożym stać.
 `},
-{ numer: "SP351", tytul: "O, ugnij mnie", zrodlo: 'pielgrzym', rox: "063", werset: "Jr 18,6", tekst: `
+{ numer: "SP351", tytul: "O, ugnij mnie", zrodlo: 'pielgrzym', rel: ["063"], werset: "Jr 18,6", tekst: `
 O, ugnij mnie jak zboża łan,	d g d A
 poranku wiewem, Panie, gniesz,	d C F A
 tak tchnieniem Ducha Swego mnie	d g
@@ -13235,7 +13242,7 @@ tak ja ochotnie wolę mą, pod Twoją wolę poddać chcę.
 6. O, ugnij mnie i z gliny tej, tak na nic nie przydatnej Ci,
 naczynie użyteczne stwórz, co Cię w pokorze zawsze czci.
 `},
-{ numer: "SP352", tytul: "Pan Bóg jest mą siłą", zrodlo: 'pielgrzym', rox: "151", werset: "Ps 18,3", tekst: `
+{ numer: "SP352", tytul: "Pan Bóg jest mą siłą", zrodlo: 'pielgrzym', rel: ["151"], werset: "Ps 18,3", tekst: `
 1. Pan Bóg jest mą siłą i obrona miłą!               dA dA
 Stać bezpiecznie może, gdy ma Ciebie Boże, ma dusza. dC Ag Ad
 
@@ -13316,7 +13323,7 @@ Pełen świętych łask,
 Jest siłą moich dróg,
 [:W Nim żywota blask.:]
 `},
-{ numer: "SP355", tytul: "Pohańbiony mój Kapłanie", zrodlo: 'pielgrzym', rox: "007", werset: "Iz 53,5", tekst: `
+{ numer: "SP355", tytul: "Pohańbiony mój Kapłanie", zrodlo: 'pielgrzym', rel: ["007"], werset: "Iz 53,5", tekst: `
 Pohańbiony mój Kapłanie, coś na krzyżu zawisł, zbladł,   d a7 d a7 d (a7 d)
 Twe mię dźwiga zmiłowanie, chociem tak głęboko padł.     d a7 d a7 d (a7 d)
 Zajaśniały szczęściem lica, odkąd Tyś mój Bóg i Pan,     C F a7 d a7 A7
@@ -13485,7 +13492,7 @@ Zwyciężyła Boża moc!
 U nóg Zbawiciela chcę ja zawsze być,
 Głosić Jego łaskę, z Nim na wieki żyć.
 `},
-{ numer: "SP362", tytul: "W pamięci miej", zrodlo: 'pielgrzym', rox: "080", werset: "Ap 2,5", tekst: `
+{ numer: "SP362", tytul: "W pamięci miej", zrodlo: 'pielgrzym', rel: ["080", "G277"], werset: "Ap 2,5", tekst: `
 1. W pamięci miej, Ma duszo chwile te,	a d a
 gdyś wstała z grzechów snu, gdy dobry Pan	d a E a
 odświętnie przybrał cię, gdyś serce dała Mu!	E a E a
@@ -13552,31 +13559,31 @@ Chwała Mu, chwała Mu!
 Radość w sercu wciąż mi odnawia,
 Chwała Mu i cześć!
 `},
-{ numer: "SP364", tytul: "Tyś ucieczką moją", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Tyś ucieczką moją, Panie!
-Tego nie powstydzę się.
-Tyś jest mocą Swoją w stanie Chronić od przygody mię,
-Przeto ufność swą położę W łasce i litości Twej:
-Ty mię wesprzesz, dobry Boże,
-Pośród trosk i doli złej.
+{ numer: "SP364", tytul: "Tyś ucieczką moją", zrodlo: 'pielgrzym', rel: ["G210"], tekst: `
+e                                            D
+Tyś ucieczką moją, Panie! Tego nie powstydzę się.
+C                                                 H7
+Tyś jest mocą Swoją w stanie chronić od przygody mię.
+e                                            D
+Przeto ufność swą położę w łasce i litości Twej;
+C                                                      H7                           e
+Ty mnie wesprzesz dobry Boże, pośród trosk i doli złej.
 
-2. Od grzeszników mię obronisz I od nieprzyjaciół mych,
-Od ich złości mię ochronisz I od zdradnych sideł ich.
-Niech nie mówią, żeś porzucił Wiernych Swych na pastwę im;
-Obyś umysł ich odwrócił Od służenia żądzom złym!
+Od grzeszników mnie obronisz i od nieprzyjaciół mych,
+Od ich złości mię ochronisz i od zdradnych sideł ich.
+Niech nie mówią, żeś porzucił wiernych Swych na pastwę im;
+Obyś umysł ich odwrócił od służenia żądzom złym!
 
-3. Będą wówczas zawstydzeni,
-Hańba dotknie duszy ich I odstąpią zniewoleni Od zamiarów niecnych swych.
-W Tobie szukam swej obrony,
-Bo ja nic nie zdołam sam,
-W Tobie tylko z każdej strony Pomoc i osłonę mam.
+Będą wówczas zawstydzeni, hańba dotknie duszy ich
+I odstąpią zniewoleniod zamiarów niecnych swych.
+W Tobie szukam swej obrony, bo ja nic nie zdołam sam,
+W Tobie tylko z każdej strony pomoc i osłonę mam.
 
-4. Boże mocny, Boże cudów,
-Przenajświętszy Ojcze nasz,
-Co dla szczęścia wszystkich ludów Dobroć, moc i łaskę masz,
-Który widzisz serca drgnienie I najskrytsze myśli znasz,
-Racz wysłuchać me westchnienie,
-Przenajświętszy Ojcze nasz!
+Boże mocny, Boże cudów, Przenajświętszy Ojcze nasz,
+Co dla szczęścia wszystkich ludów dobroć, moc i łaskę masz,
+Który widzisz serca drgnienie i najskrytsze myśli znasz,
+Racz wysłuchać me westchnienie, Przenajświętszy Ojcze nasz!
+                                                                                                                  Spleszyński
 `},
 { numer: "SP365", tytul: "Wszędzie mi z Jezusem błogo", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Wszędzie mi z Jezusem błogo, w noc i w dzień,
@@ -13652,90 +13659,105 @@ Tyś jest pokojem mym.
 Panie drogi,
 Ja słuchać chcę!:]
 `},
-{ numer: "SP368", tytul: "Za rękę weź mnie, Panie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Za rękę weź mnie, Panie,
-I prowadź Sam,
-Aż dusza moja stanie U niebios bram.
-Bez Ciebie ani kroku Nie zrobię, nie!
-Stań Ty u mego boku I prowadź mnie!
+{ numer: "SP368", tytul: "Za rękę weź mnie, Panie", zrodlo: 'pielgrzym', rel: ["G26"], tekst: `
+                           D                                A     Fis                     h      G                   D
+Za rękę weź mnie, Panie, i prowadź sam, aż serce bić przestanie
+A                             D
+u niebios bram.
+Bez Ciebie ani kroku nie zrobię, nie! Stań Ty u mego boku i prowadź mnie. D A Fis h G D A D
 
-2. Do serca miłosiernie Me serce tul,
-By zniosło wszystko wiernie,
-I krzyż, i ból.
-Niech spocznie dziecię Twoje U Twoich nóg,
-Okażże miłość Swoją — Tyś jest mój Bóg!
+Do serca miłosiernie, me serce tul, by zniosło wszystko wiernie i krzyż i ból, niech dziecię Twe przybieży, do Twoich nóg, niech w miłość Twą uwierzy, boś Ty mój Bóg.
 
-3. Niech ufam Twojej mocy W najgorszy czas;
-Ty wiedziesz i wśród nocy Do celu nas.
-Za rękę weź mię, Panie,
-I prowadź Sam,
-Aż dusza moja stanie U niebios bram.
+Niech ufam Twojej mocy w najgorszy czas: Ty wiedziesz i wśród nocy do celu nas. Za rękę weź mnie Panie, i prowadź sam, aż dusza moja stanie u niebios bram.
 `},
-{ numer: "SP369", tytul: "Z Panem dnia każdego chodź", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Z Panem dnia każdego chodź,
-Jako dziecię ufaj Jemu,
-Miejsce Panu zrób świętemu,
-Własny rozum, siłę rzuć!
+{ numer: "SP369", tytul: "Z Panem dnia każdego chodź", zrodlo: 'pielgrzym', rel: ["G221"], tekst: `
+(eDCH7 eDcH7)
+			 eH7…...
+			 Z Panem dnia każdego chodź
+   Jako dziecię ufaj Jemu,
+   Miejsce Panu zrób świętemu,
+		   Własny rozum, siłę rzuć !
 
-Ref.: Z Panem chodząc każdy dzień,
-Czerpiesz zawsze życie Zeń.
+ref.:  /Z Panem chodząc, każdy dzień,
+         	   Czerpiesz zawsze życie Zeń./ ×4
 
-2. Z Panem dnia każdego chodź!
-Wszak ci dojdą z pośród wielu,
-Których wodzem Pan do celu,
-Przeto własne drogi rzuć!
+2.  Z Panem dnia każdego chodź !
+   Wszak ci dojdą z pośród wielu,
+   Których wodzem Pan, do celu,
+   Przeto własne drogi rzuć !
 
-3. Każdy dzień chodź tylko z Nim!
-Gdy we wszystkim Doń się zwrócisz,
-Ducha życiem nie zasmucisz,
-Prawda, światłość tylko w Nim.
+ref.:   Z Panem chodząc, każdy dzień…×4
+
+3.  Każdy dzień chodź tylko z Nim
+   Gdy we wszystkim Doń się zwrócisz,
+   Ducha życiem nie zasmucisz,
+   Prawda, światłość tylko w Nim.
+
+ref.:   Z Panem chodząc, każdy dzień…×4
 `},
-{ numer: "SP370", tytul: "Bóg obietnice Swe spełni", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Bóg obietnice Swe spełni;
-Wieczne i pewne są.
-Jezus potwierdził je w pełni Świętą, niewinną krwią.
+{ numer: "SP370", tytul: "Bóg obietnice Swe spełni", zrodlo: 'pielgrzym', rel: ["G2"], tekst: `
+E              D     A     E     DA
+ Bóg obietnice swe spełni,
+ Wieczne i pewne są. EEDAEEDA
+ Jezus potwierdził je w pełni EEDAEEDA
+ Świętą, niewinną krwią.EEDAEEDA
 
-Ref.: Wszystko tu runąć może,
-Góry upadną w morze,
-Lecz obietnice Boże Wieczne i pewne są!
+ref.:  Wszystko tu runąć może, DDAAEEEE
+   		Góry upadną w morze, DDAAEEEE
+   		Lecz obietnice Boże DDAACCDD
+   		Wieczne i pewne są!H7
 
-2. Wierz, i jak Abraham szczerze w niebo wzrok podnieś swój;
-Rośniesz w nadziei i wierze,
-Kiedy gwiazd liczysz rój.
+3. Wierz i jak Abraham szczerze
+ W niebo wzrok podnieś swój,
+ Rośniesz w nadziei i wierze,
+ Kiedy gwiazd liczysz rój.
+      ref.: Wszystko tu runąć może…
 
-3. Wierz, choć ciemności nastały — Słońca nie wygasł blask!
-Błyśnie za chwilkę wspaniały Światła wiecznego brzask!
+4. Wierz, choć ciemności nastały,
+ Słońca nie wygasł blask!
+ Błyśnie za chwilkę wspaniały
+ Świata wiecznego brzask!
+       ref.: Wszystko tu runąć może…
 
-4. Wierz, choć i do ognistego Pieca świat wrzuci cię.
-Postać tam Syna Bożego Przy tobie zjawi się.
+5. Wierz, i choć do ognistego
+ Pieca świat wrzuci Cię.
+ Postać tam Syna Bożego
+ Przy Tobie zjawi się.
+ref.: Wszystko tu runąć może…
 `},
-{ numer: "SP371", tytul: "Co Bóg ci obiecał, na pewno też da", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Co Bóg ci obiecał, na pewno też da,
-Co rzekł, nie ulegnie już zmianie;
-Choć rzeczą tak trudną to często się zda,
-Bóg wierny Swym słowom zostanie!
+{ numer: "SP371", tytul: "Co Bóg ci obiecał, na pewno też da", zrodlo: 'pielgrzym', rel: ["G214"], tekst: `
+    Co Bóg ci obiecał, na pewno też da,             e  D  e
+    Co rzekł nie ulegnie już zmianie.                  e  H7
+    Choć rzeczą tak trudną to często się zda,      e  D  e
+    Bóg wierny Swym słowom zostanie.            G H7 e
 
-Ref.: O, nie wątp więc nigdy, z ufnością Doń śpiesz,
-Tu szkodzi niewiara i chwianie!
-Usłuchaj i wierz,
-Za słowo Go bierz,
-On wierny Swym słowom zostanie!
+ref.   O, nie wątp więc nigdy, z ufnością doń śpiesz
+					         Tu szkodzi niewiara i chwianie !
+         Usłuchaj i wierz, Za słowo Go bierz,
+		         On wierny swym słowom zostanie.
 
 2. Świat wierzy w znikomość, miłuje swą złość,
-Na blasku on czczym poprzestanie,
-Zaś Pan w obiecaną wprowadzi cię włość,
-On wierny Swym słowom zostanie!
+    Na blasku on czczym poprzestanie
+    Zaś Pan w obiecaną wprowadzi cię włość,
+    On wierny Swym słowom zostanie.
 
-3. O,
-Bóg nie zawiedzie, choć runie i świat!
-Jak błogo, gdy w Nim masz ufanie!
-On słyszy twe prośby, pomoże ci rad;
-On wierny Swym słowom zostanie!
+ref.   O, nie wątp więc nigdy…
+
+3. O, Bóg nie zawiedzie, choć runie i świat !
+    Jak błogo gdy w nim masz ufanie !
+    On słyszy twe prośby, pomoże ci rad;
+    On wierny Swym słowom zostanie.
+
+ref.   O, nie wątp więc nigdy…
 
 4. Wnet dojdziesz do celu, ukończysz swój bieg;
-Pan da ci u Siebie mieszkanie I w szatę oblecze cię bielszą niż śnieg — On wiernym Swym słowom zostanie!
+    Pan da ci u siebie mieszkanie
+    I w szatę oblecze cię bielszą niż śnieg –
+    - On wierny Swym słowom zostanie !
+
+ref.   O, nie wątp więc nigdy…
 `},
-{ numer: "SP372", tytul: "Bóg wierny słowom Swym", zrodlo: 'pielgrzym', rox: "126", werset: "Pwt 7,9", tekst: `
+{ numer: "SP372", tytul: "Bóg wierny słowom Swym", zrodlo: 'pielgrzym', rel: ["126"], werset: "Pwt 7,9", tekst: `
 1. Bóg wierny słowom Swym! On nigdy się nie zmienia    GDG C DG
 i kocha dzieci Swe, choć śle im doświadczenia;         GDG C DG
 On nieraz ciężki krzyż dla próby zsyła im,    		       e H7e H7
@@ -13761,7 +13783,7 @@ Bóg wszelkim ciosom wnet skuteczny kres położy.
 I da ci poznać Sam - Bo miłość wielka w Nim –
 Że krzyż zbawienny jest, Bóg wierny słowom Swym!
 `},
-{ numer: "SP373", tytul: "Choć w życiu tym nie pojmiesz już", zrodlo: 'pielgrzym', akordy: false, tekst: `
+{ numer: "SP373", tytul: "Choć w życiu tym nie pojmiesz już", zrodlo: 'pielgrzym', rel: ["G11"], akordy: false, tekst: `
 1. Choć w życiu tym nie pojmiesz już,
 Dlaczegoś nieraz z bólu łkał,
 W krainie pełnej słońca zórz,
@@ -13818,7 +13840,7 @@ Bądź zawsze stróżem dla duszy mej!
 Z ufnością patrzę ja w każdy czas,
 Gdyż wierzę, że mi zwycięstwo dasz.
 `},
-{ numer: "SP375", tytul: "Czekaj, duszo moja, W pokornej czci", zrodlo: 'pielgrzym', rox: "184", werset: "Ps 42,12", tekst: `
+{ numer: "SP375", tytul: "Czekaj, duszo moja, W pokornej czci", zrodlo: 'pielgrzym', rel: ["184", "G200"], werset: "Ps 42,12", tekst: `
 Czekaj duszo moja, w pokornej czci!		          eDCe
 Zbytnia żałość twoja, Pan pomoże ci! 		        eDCDe
 Wnet zniknie cień i nastanie dzień,
@@ -13887,27 +13909,24 @@ Ciszę zsyła w czasie burz.
 4. Jak nam zacne imię Jezus Dla przelanej świętej krwi!
 Przez nie daje Bóg zbawienie I otwiera w niebo drzwi.
 `},
-{ numer: "SP378", tytul: "Gdy się wiara moja chwieje", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Gdy się wiara moja chwieje,
-Jezus trzyma mię;
-W Nim jedyną mam nadzieję,
-Mocno trzyma mię.
+{ numer: "SP378", tytul: "Gdy się wiara moja chwieje", zrodlo: 'pielgrzym', rel: ["G17"], tekst: `
+Gdy się wiara moja chwieje, Jezus pomoc śle. W Nim jedynie mam nadzieję, że pokrzepi mnie.             E H7 E H7 E
 
-Ref.: Jezus trzyma mię,
-Mocno trzyma mię;
-On, co mię wykupił krwią,
-Jest ostoją mą.
+REF. Jezus krzepi mnie, pomoc Swoją śle, On rozprasza zwątpień noc, Jezus krzepi mnie, pomoc Swoją śle, w serce wlewa moc.                H7 E H7 A H7 E (H7)
 
-2. Nigdy bym się sam nie ostał — Jezus trzyma mię,
-Sam pokusom bym nie sprostał — Jezus trzyma mię.
+Nigdy bym się nie ostała, lecz On pomoc da; swym pokusom nie sprostała - On ostoja ma .
 
-3. Jak źrenicy oka Swego Jezus strzeże mię,
-Miłość Zbawcy łaskawego Wiecznie trzyma mię.
+REF. Jezus krzepi mnie...
 
-4. Duszę moją On zachowa,
-Jezus trzyma mię,
-I wierności mi dochowa,
-Nie opuści mię.
+Jak źrenicy oka swego strzec mnie zawsze rad, On zachowa mnie od złego, od szatańskich zdrad.
+
+REF. Jezus krzepi mnie...
+
+Duszę moją On oczyści, zetrze grzech i bród, i mnie grzesznej kiedyś ziści zmartwychwstania cud.
+
+REF. Jezus krzepi mnie...
+
+                                                                       A. R. Habershon
 `},
 { numer: "SP379", tytul: "Gdy się życia srożą burze", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Gdy się życia srożą burze,
@@ -13934,28 +13953,25 @@ Choć wokoło ciemna noc,
 Moja dusza się nie trwoży;
 Patrzę na Jezusa moc.
 `},
-{ numer: "SP380", tytul: "Jako gołębica chyża", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jako gołębica chyża,
-Kiedy burzy grom się zbliża,
-Kryje się w szczeliny skał,
-Tak mój pragnie duch stroskany W Jezusowe skryć się rany,
-[:Aby pokój trwały miał.:]
+{ numer: "SP380", tytul: "Jako gołębica chyża", zrodlo: 'pielgrzym', rel: ["G203"], tekst: `
+A          E        A         D                               E    A
+Jako gołębica chyża, kiedy burzy grom się zbliża,
+D                 E              A
+Kryje się w szczeliny skał.
+Tak mój pragnie duch stroskany w Jezusowe skryć się rany,
+/Aby pokój trwały miał/
 
-2. Gdy cierpienia na mnie spadną,
-W duszę się obawy wkradną,
+Gdy cierpienia na mnie spadną, w duszę sięobawy wkradną,
 Któż schronienie dla mnie ma?
-W Tobie jednym,
-Chryste Panie,
-Składam całe swe ufanie,
-[:Bo Twa śmierć mi żywot da.:]
+W Tobie jednym, Chryste Panie ,składam całe swe ufanie,
+/Bo Twa śmierć mi żywot da/
 
-3. We dnie, w nocy, w każdej porze Duch mój szuka Cię w pokorze, Skało moja, Panie mój,
-Gdyż, o Jezu,
-Twe cierpienie,
-To ma chluba, pocieszenie,
-[:Mą obroną krzyż jest Twój.:]
+We dnie w nocy w każdej porze duch mój szuka Cię w pokorze,
+Skało moja, Panie mój,
+Gdyż, o Jezu, Twe cierpienie, to ma chluba pocieszenie,
+/Mą ochroną krzyż jest Twój/
 `},
-{ numer: "SP381", tytul: "Gdy u boku Zbawca mój", zrodlo: 'pielgrzym', rox: "108", werset: "Ps 16,8", tekst: `
+{ numer: "SP381", tytul: "Gdy u boku Zbawca mój", zrodlo: 'pielgrzym', rel: ["108", "G216"], werset: "Ps 16,8", tekst: `
 1. Gdy u boku Zbawca mój nie potknę się,	e a
 nie potknę się, nie potknę
 W Nim mam moc i światła zdrój,	H7 e
@@ -14036,55 +14052,32 @@ I wdzięcznych pieśni snuje Świetlaną, jasną nić;
 Tym słońcem, co promienie Swej łaski na mnie śle,
 I lutni mej natchnieniem Jest Jezus — niebo me.
 `},
-{ numer: "SP383", tytul: "Jeden skarb bym posiąść chciał", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jeden skarb bym posiąść chciał Sercu najzacniejszy,
-Który by na wieki trwał,
-Skarb ten najpewniejszy.
-Nie uszkodzi mi go rdza,
-Złodziej oń niewiele dba,
-Powódź mi go nie podmyje,
-Ogień nie pożera,
-Ani czas wydziera.
-
-2. Czyliż znajdę klejnot ten W krasie i w urodzie?
-Ta rozpłynie się, jak sen,
-Prędko nas odchodzi.
-Piękność ciała, jakby kwiat,
-Dzisiaj kwitnie, jutro zbladł;
-Młódź upada, młódź omdlewa;
-Nawet w życia wiośnie Kąkol śmierci rośnie.
-
-3. Czyliż mam się chciwie piąć Po zaszczyty ziemi?
-Czyż to szczęściem jest, gdy siąść Mogę z dostojnymi?
-Nie dam się zaślepić, nie,
-Tej zwodniczej losów grze!
-Pan i królów strąca z tronów;
-Kto dziś stoi dumnie,
-Jutro złożon w trumnie.
-
-4. Czy mi szczęście może dać Hojność i mamona?
-Ach, jak na niej często znać,
-Że jest krwią splamiona!
-Kosztownego złota wór,
-Cięższy jest od skał i gór.
-Ból sumienia, utrapienia,
-Troski i kłopoty Skarb przynosi złoty.
-
-5. Jeden skarb najdroższy znam, — Jeden cenię sobie:
-W niebie go złożony mam,
-Nim się chętnie zdobię.
-Jezus skarb najdroższy mój,
-Najcenniejszy serca strój;
-W Nim wytchnienie, ukojenie.
-Dzisiaj i na potem Jezus mym klejnotem.
-
-6. Przezeń tylko, tylko w Nim Wszystko ma znaczenie;
-Kiedy Jezus Panem mym,
-Wszystko wzrasta w cenie.
-Młodość, krasa, złoto, cześć,
-Wszystko może szczęście nieść,
-Wszystko Pana wielbić może;
-On ubłogosławi Wszystkie nasze sprawy.
+{ numer: "SP383", tytul: "Jeden skarb bym posiąść chciał", zrodlo: 'pielgrzym', rel: ["G64"], tekst: `
+Jeden skarb bym posiąść chciał sercu najzacniejszy,      a e G a (e G)
+Który by na wieki trwał, skarb ten najpewniejszy.          a e G a (e G)
+Nie uszkodzi mi go rdza, złodziej oń nie wiele dba,        a e G a (e G)
+Powódź mi go nie podmyje, ogień nie pożera,                a e G a
+      Ani czas wydziera .                                                          G a (E)
+Czyliż znajdę klejnot ten w krasie i w urodzie?
+Ta rozpłynie się jak sen, prędko nas odchodzi.
+Piękność ciała, jakby kwiat, dzisiaj kwitnie jutro zbladł;
+Młódź upada, młódź omdlewa; nawet w życia wiośnie
+                Kąkol śmierci rośnie.
+Czyliż mam się chciwie piąć po zaszczyty ziemi?
+Czyż to szczęście jest gdy siąść mogę z dostojnymi?
+Nie dam się zaślepić , nie, tej zwodniczej losów grze!
+Pan i królów strąca z tronów. Kto dziś stoi dumnie.
+               Jutro złożon w trumnie.
+Czy mi szczęście może dać hojność i mamona?
+Ach, jak na niej często znać, że jest krwią splamiona!
+Kosztownego złota wór cięższy jest od skał i gór.
+Ból sumienia, utrapienia, troski i kłopoty
+              Skarb przynosi złoty.
+Jeden skarb najdroższy znam, jeden cenię sobie:
+W niebie go złożony mam nim się chętnie zdobię.
+Jezus skarb najdroższy mój, najcenniejszy serca strój;
+W Nim wytchnienie,  ukojenie, dzisiaj i na potem
+              Jezus mym klejnotem.
 `},
 { numer: "SP384", tytul: "Jest dobrym to, co czyni Bóg", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Jest dobrym to, co czyni Bóg,
@@ -14309,40 +14302,34 @@ Która ufa Ci;
 Wiedziesz pewnie, wiedziesz błogo,
 Gdzie Twa chwała lśni.
 `},
-{ numer: "SP391", tytul: "Jezu, Zbawco mojej duszy", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jezu,
-Zbawco mojej duszy,
-Do Swej piersi przytul mię,
-Coraz głośniej wody szumią,
-Burze bardziej srożą się.
+{ numer: "SP391", tytul: "Jezu, Zbawco mojej duszy", zrodlo: 'pielgrzym', rel: ["G204"], tekst: `
+          a          d          a        d             a         F          G
+Jezu, Zbawco  mojej duszy, do Swej pierśi przytul mnie,
+           a          d            a         d         a             G       a
+Coraz głośniej   wody szumią, burze bardziej srożą się.
+     Chroń nas pośród burz żywota ,póki trwa pielgrzymki trud,
+     I do pewnej wiedź przystani w łasce swej  Twój wierny lud.
 
-Ref.: O, jak błogo ufać Tobie,
-Ja się już na Ciebie zdam;
-Błogo Ciebie ujrzeć w górze,
-Być przy Tobie wiecznie tam!
+           a       G     C      d          a         G         C       G
+O, jak błogo ufać Tobie, ja się już na Ciebie zdam,
+           a        G           C        d              a        G           a
+Błogo Ciebie ujrzeć w górze, być przy Tobie wiecznie tam.
 
-2. Chroń nas pośród burz żywota,
-Póki trwa pielgrzymki trud,
-I do pewnej wiedź przystani W łasce Swej Twój wierny lud!
+Nie mam innej tu ucieczki, Tyś opoką wiary mej;
+Nie pozostaw mnie samego, od przygody chroń mnie złej.
 
-3. Nie mam innej tu ucieczki,
-Tyś opoką wiary mej;
-Nie pozostaw mnie samego,
-Od przygody chroń mię złej!
+     A gdy Tobie ufam Panie, nie przemoże mnie już wróg,
+     Bo ja w cieniu skrzydeł Twoich spocznę cicho u Twych nóg.
 
-4. A gdy Tobie ufam, Panie,
-Nie przemoże mnie już wróg,
-Bo ja w cieniu skrzydeł Twoich Spocznę cicho u Twych nóg.
+O, jak błogo ufać Tobie,...
+W Tobie łaska, odkupienie, poświęcenia zdroje są
+Niech zbawienie na mnie spływa, weź mnie czystym w radość Swą.
 
-5. W Tobie łaska, odkupienie,
-Poświęcenia zdroje są,
-Niech zbawienie na mnie spływa,
-Weź mnie czystym w radość Swą!
+     Źródłem Tyś wiecznego życia, źródłem nowych, wiecznych sił;
+     Nigdy pragnąć ten nie będzie, kto ze źródła tego pił.
 
-6. Źródłem Tyś wiecznego życia,
-Źródłem nowych, wiecznych sił;
-Nigdy pragnąć ten nie będzie,
-Kto ze źródła tego pił.
+O, jak błogo ufać Tobie,...
+                                                                                                                                     Ch. Wesley
 `},
 { numer: "SP392", tytul: "Łaską trzeba żyć", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Łaską trzeba żyć,
@@ -14492,34 +14479,27 @@ Do końca mnie zachowa rad.
 4. Mój Ojciec w niebie dobrze wie O chwili, kiedy wziąć mnie chce.
 O Panie, obym w każdym dniu Gotowym był i czekał tu.
 `},
-{ numer: "SP398", tytul: "Mój wierny Bóg", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Mój wierny Bóg Z ojcowskich Swoich rąk Nie puści dziatek, nie.
-Mój wierny Bóg W radości, w chwilach mąk Na łonie nosi je.
-Padnijcie, wzgórza, ruńcie, góry!
-Swoimi mnie okrywa pióry [:Mój wierny Bóg.:]
-
-2. Mój wierny Bóg Jest przyjacielem mym — To mej ufności grunt;
-I wrogich zgraj Nie boję się, bo wiem,
-Że On sprawuje rząd.
-Gdy ciężka pokus przyjdzie chwila,
-Cudownie z góry mnie posila [:Mój wierny Bóg.:]
-
-3. Mój wierny Bóg Już przed wiekami mię Na własność wybrał Swą;
-Do chwały Swej Zaprasza mię i zwie,
-Bym naśladował Go,
-I wszystkie moje gładzi grzechy,
-W Chrystusie daje zdrój pociechy [:Mój wierny Bóg.:]
-
-4. Mój wierny Bóg Nie spuszcza z dziatek Swych Na ziemi bacznych ócz; Raduje się,
-Gdy znajdzie które z nich Prawego szczęścia klucz.
-Pomaga ciężkie nieść brzemiona I boju wiary Sam dokona [:Mój wierny Bóg.:]
-
-5. Twój wierny Bóg,
-Ma duszo, niechże już Własnością będzie twą!
-Wierności ślub Swojemu Panu złóż,
-Co Swą cię kupił krwią!
-Bądź Mu oddaną, stałą w wierze,
-Aż cię w chwalebny strój przybierze [:Twój wierny Bóg.:]
+{ numer: "SP398", tytul: "Mój wierny Bóg", zrodlo: 'pielgrzym', rel: ["G139"], tekst: `
+Mój wierny Bóg z ojcowskich Swoich rąk nie puści dziatek, nie.   D h G A
+Mój wierny Bóg w radości, w chwilach mąk na łonie nosi je.
+Padnijcie , wzgórza ,ruńcie , góry! Swoimi mnie okrywa pióry
+[:Mój wierny Bóg:]
+Mój wierny Bóg jest przyjacielem mym-to mej ufności grunt;
+I wrogich zgraj nie boję się bo wiem, że On sprawuje rząd.
+Gdy ciężkich pokus przyjdzie chwila, cudownie z góry mnie posila
+[:Mój wierny Bóg:]
+Mój wierny Bóg już przed wiekami mnie na własność wybrał Swą;
+Do chwały Swej zaprasza mnie i zwie ,bym naśladował Go.
+I wszystkie moje gładzi grzechy, w Chrystusie daje zdrój pociechy
+[:Mój wierny Bóg:]
+Mój wierny Bóg nie spuszcza z dziatek Swych na ziemi bacznych ócz;
+Raduje się, gdy znajdzie które z nich prawego szczęścia klucz.
+Pomaga ciężkie nieść brzemiona i boju wiary Sam dokona
+[:Mój wierny Bóg:]
+Twój wierny Bóg ma duszo, niechże już własnością  będzie twą!
+Wierności ślub swojemu Panu złóż, co Swą cię kupił krwią!
+Bądź mu oddaną, stałą w wierze, aż cię w chwalebny strój przybierze
+[:Twój wierny Bóg:]
 `},
 { numer: "SP399", tytul: "Mówi świat, iż niebezpiecznie", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Mówi świat, iż niebezpiecznie Drogą wąską jest mi iść,
@@ -14574,37 +14554,29 @@ Patrz na miłość — w niej twój dział,
 Byś zupełną radość miał!
 Kieruj Nań wzrok swój wciąż!
 `},
-{ numer: "SP401", tytul: "Najlepszy z wszystkich przyjaciel", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Najlepszy z wszystkich przyjacieli jest w niebie, tu ich mało mam.
-Świat mej szczerości nie podzieli,
-Obłudę jego z dawna znam,
-Lecz Jezus mi z szczerości znan.
-Najlepszym przyjacielem Pan!
+{ numer: "SP401", tytul: "Najlepszy z wszystkich przyjaciel", zrodlo: 'pielgrzym', rel: ["G205"], tekst: `
+e                 D                             C                          D                 e        D C D
+Najlepszy z wszystkich przyjacieli jest w niebie tu ich mało mam.
+e                       D                 C                  D                    e       D C D
+Swiat mej szczerości nie podzieli, obłudę jego zdawna znam,
+         e                                 D     C                    D                 e       D C D
+Lecz Jezus mi z szczerości znan, najlepszym przyjacielem Pan!
 
-2. Świat jest podobny chwiejnej trzcinie — Mój Jezus to opoka ma.
-Choć wszystka ma nadzieja zginie,
-On zawsze przy mnie wiernie trwa;
-Prowadzi mię na jasny łan.
-Najlepszym przyjacielem Pan!
+Wiat jest podobny chwiejnej trzcinie-mój Jezus to opoka ma.
+Choć wszystka ma nadzieja zginie, On zawsze przy mnie wiernie trwa;
+Prowadzi mnie na jasny łan.Najlepszym przyjacielem Pan!
 
-3. Świat temu miłość swą sprzedaje,
-Z którego ciągnąć może zysk,
-A przyjaźń jego wnet ustaje,
-Ilekroć zgaśnie szczęścia błysk.
-Niech świata zaszczyt pryśnie zwian:
-Najlepszym przyjacielem Pan!
+Swiat temu miłość swą sprzedaje , z którego ciągnąć może zysk,
+A przyjażń jego wnet ustaje, ilekroć zgasnie szczęścia błysk.
+Niech świata zaszczyt pryśnie zwian; Najlepszym przyjacielem Pan!
 
-4. Sam dał się za mnie ukrzyżować I przelał za mnie własną krew;
-W ucisku gotów mię ratować,
-On już przebłagał Boży gniew.
-Me szczęście płynie z Jego ran;
-Najlepszym przyjacielem Pan!
+Sam dał się ukrzyżować i przelał za mnie własną krew;
+W ucisku gotów mię ratować, On już prebłagał Ojca gniew.
+Me szczęśćie płynie z Jego ran;Najlepszym przyjacielem Pan!
 
-5. Przyjaciel ten mi serce daje, więc On jest mój a Jegom ja!
-Tak wiernie zawsze mię miłuje,
-Do mego ostatniego dnia.
-Ach, czy to nie jest błogi stan?
-Najlepszym przyjacielem Pan!
+Przyjaciel ten mi serce daje, więc On jest mój a Jegom ja!
+Tak wiernie zawsze mię miłuje, do mego ostatniego dnia.
+Ach ,czy to nie jest błogi stan? Najlepszym przyjacielem Pan!
 `},
 { numer: "SP402", tytul: "Nie puszczę Cię, Jezu mój", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Nie puszczę Cię, Jezu mój,
@@ -14681,7 +14653,7 @@ I niech srogo z trwogi drżą;
 Ja na skrzydłach mocnej wiary W wieczne wzbiję się obszary I u Ciebie, Jezu mój,
 Będę miał przybytek swój!
 `},
-{ numer: "SP405", tytul: "O duszo moja, dzięki składaj", zrodlo: 'pielgrzym', rox: "072", werset: "Ps 103,2", tekst: `
+{ numer: "SP405", tytul: "O duszo moja, dzięki składaj", zrodlo: 'pielgrzym', rel: ["072"], werset: "Ps 103,2", tekst: `
 1. O, duszo moja dzięki składaj,               aC
 wciąż dzięki składaj Bogu łask!     	       Ca
 Spojrzawszy w przeszłość opowiadaj,            ad
@@ -14785,7 +14757,7 @@ W ojczyznę, pełną kras,
 Któż to opisać zdoła,
 Co tam otoczy nas!
 `},
-{ numer: "SP410", tytul: "Pasterzem mym Pan", zrodlo: 'pielgrzym', rox: "129", werset: "Ps 23,1", tekst: `
+{ numer: "SP410", tytul: "Pasterzem mym Pan", zrodlo: 'pielgrzym', rel: ["129"], werset: "Ps 23,1", tekst: `
 1. Pasterzem mym Pan! O, słodki to ton,	a G C
 Bo bardziej mnie nikt nie kocha jak On.	C G C
 Owieczkom, co w Jego oddały się dłoń,	a E a E
@@ -14812,7 +14784,7 @@ Ty Swoje dzieci w Swej opiece masz;
 Wznosimy modły dziś ku Twej chwale,
 Boś Ty nam tarczą, Boże, Ojcze nasz!
 `},
-{ numer: "SP412", tytul: "Polecaj Panu drogi", zrodlo: 'pielgrzym', rox: "163", werset: "Ps 37,5", tekst: `
+{ numer: "SP412", tytul: "Polecaj Panu drogi", zrodlo: 'pielgrzym', rel: ["163"], werset: "Ps 37,5", tekst: `
 Polecaj Panu drogi I cały życia znój;         		         aEaFE
 On zwolni cię od trwogi, Da przejść przez krzyż i bój.   a F H E7a
 Kto chmurom, wichrom, burzy Wyznaczać umie szlak,        (C) G C H7 E7
@@ -14868,35 +14840,28 @@ Czy pokój wkoło mnie, lub burza rwie;
 Jak błogo, gdy przeminie burzy szał,
 Być w domu Ojca pośród wiecznych chwał.
 `},
-{ numer: "SP414", tytul: "Precz ode mnie, ciężkie troski", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Precz ode mnie, ciężkie troski,
-Stróż mój żyje, czuwa wciąż.
+{ numer: "SP414", tytul: "Precz ode mnie, ciężkie troski", zrodlo: 'pielgrzym', rel: ["G126"], tekst: `
+    e                        H7        e                                   H7      e
+    Precz ode mnie ciężkie troski, Stróż mój żyje, czuwa wciąż.
+e                      H7     e                                H7     e
 Zna mój Pocieszyciel Boski Boleść, którą zadał wąż.
-[:Co Bóg chce i czyni tu,
-Jest mym dobrem, chwała Mu!:]
+e                      H7    e                                    H7      e
+/Co Bóg chce i czyni tu, Jest mym dobrem, chwała Mu!/x2
 
-2. Jeszcze przed powstaniem świata On los życia mego znał,
-Nosił mię przez wszystkie lata I jak Ojciec o mnie dbał.
-[:Tu nie rządzi ślepy los — Bóg we wszystkim ma Swój głos.:]
+ Jeszcze przed powstaniem świata On los życia mego znał, Nosił mię przez wszystkie lata I jak Ojciec o mnie dbał.
+    /Tu nie rządzi ślepy los - Bóg we wszystkim ma Swój głos/x2
 
-3. Policz wszystkie chwile twoje,
-Odkąd błysł ci życia brzask,
-Zlicz cierpienia, trudy, znoje,
-Lecz i szczęście z Jego łask.
-[:Powiedz, czy nie zawsze Bóg mądrze wiódł twój każdy krok?:]
+ Policz wszystkie chwile twoje, Odkąd błysł ci życia brzask,
+Zlicz cierpienia, trudy, znoje, Lecz j szczęście z Jego łask.
+ /Powiedz, czy nie zawsze Bóg Mądrze wiódł twój każdy krok?/x2
 
-4. Poświęć Panu całe życie,
-Nie troszcz się, zaufaj Mu!
-On jest Ojcem — da obficie,
-Co ci jest potrzebnym tu.
-[:Proś Go więc po wszystkie dni:
-Ojcze, pobłogosław mi!:]
+   Poświęć Panu całe życie, Nie troszcz się, zaufaj Mu!
+    On jest Ojcem - da obficie, Co ci jest potrzebnym tu.
+    /Proś Go więc po wszystkie dni: Ojcze, pobłogosław mi!/x2
 
-5. Módl się więc i nie bądź trwożny, chwiejny na kształt morskich fal. Gdyś ubogi,
-On wielmożny, Ufaj Mu,
-On zna twój żal.
-[:Pan zaradzi, nie bój się,
-Jego moc wybawi cię.:]
+   Módl się więc i nie bądź trwożny Chwiejny na kształt morskich fal.
+   Gdyś ubogi, On wielmożny, Ufaj Mu, On zna twój żal
+    /Pan zaradzi, nie bój się, Jego moc wybawi cię/x2
 `},
 { numer: "SP415", tytul: "Sam Pan Bóg raczy być pasterzem moim", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Sam Pan Bóg raczy być Pasterzem moim,
@@ -14919,7 +14884,7 @@ Boże, nie puścisz z Swej świętej opieki;
 Gdy zaś bieg skończę,
 Twoja to dobrota W niebie udzieli wiecznego żywota.
 `},
-{ numer: "SP416", tytul: "Przyjacielem naszym Jezus", zrodlo: 'pielgrzym', rox: "135", werset: "J 15,15", tekst: `
+{ numer: "SP416", tytul: "Przyjacielem naszym Jezus", zrodlo: 'pielgrzym', rel: ["135"], werset: "J 15,15", tekst: `
 1. Przyjacielem naszym Jezus, jak wspaniałym wiernym On !   C F C G G7
 Z Ojcem swoim nas pojednał I z szatańskich wyrwał szpon     CFCGC
 Któż to może wypowiedzieć, ile łask tracimy tu              G C F C G G7
@@ -14988,24 +14953,26 @@ Tam pokój serce owładnie I nic nie zaszkodzi nam,
 Wszelki z duszy już smutek, żal spadnie,
 Strach wszelki zaniknie tam.
 `},
-{ numer: "SP419", tytul: "Swe nadzieje w Panu złóż", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Swe nadzieje w Panu złóż,
-Świat swą przyjaźń rwie;
-Tylko Jezus, wierny Stróż Nie zawiedzie, nie.
+{ numer: "SP419", tytul: "Swe nadzieje w Panu złóż", zrodlo: 'pielgrzym', rel: ["G128"], tekst: `
+      E                                        GA E                                     GA
+Swe nadzieje w Panu złóż, Świat swą przyjaźń rwie;
+E                                   GAE                                  GA
+Tylko Jezus, wierny Stróż, Nie zawiedzie, nie.
+E                                  GA E                              GA
+  Ref.: Jezus wiernym jest,      Nie zawiedzie cię;
+E                                GA E                                      GA
+ Niebu, ziemi będzie kres, Lecz On nie zmieni się!
 
-Ref.: Jezus wiernym jest,
-Nie zawiedzie cię;
-Niebu, ziemi będzie kres,
-Lecz On nie zmieni się!
+      W chwilach trwóg i groźnych burz, Gdy świat chwieje się,
+      Wspomnij — Jezus stoi tuż, Nie zawiedzie cię!
 
-2. W chwilach trwóg i groźnych burz,
-Gdy świat chwieje się,
-Wspomnij — Jezus stoi tuż,
-Nie zawiedzie cię!
+Ref.: Jezus wiernym jest…
 
-3. Jego miłość życia noc Przetrwa, wątpień mgłę,
-Tylko wierz w tę wieczną moc,
-Nie zawiedziesz się!
+      Jego miłość życia noc Przetrwa, wątpień mgłę,
+Tylko wierz w tę wieczną moc, Nie zawiedziesz się!
+
+Ref.: Jezus wiernym jest…
+                                                                                               A. A. Luther
 `},
 { numer: "SP420", tytul: "Ufam, jako dziecię", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Ufam, jako dziecię, Tobie,
@@ -15138,60 +15105,70 @@ Gdy zawodzi rozum twój.
 Twój Zbawiciel cię zrozumie;
 Zwyciężony jest w Nim bój.
 `},
-{ numer: "SP425", tytul: "Zbawco, wiedź Sam dziecię Swe", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Zbawco, wiedź Sam dziecię Swe,
-Silne, pewne ramię Twe;
-Grodem, skałą w świecie złym, Jezu,
-Tyś ufaniem mym.
-
-Ref.: Wiedź mnie, wiedź mnie,
-Wiedź przez ciemność w światłość mnie!
-Gdy się wszystko chwieje, rwie,
-Ufam w mocne rządy Twe.
-
-2. Gdy wróg grozi,
-Tyś stróż mój,
-W burzach mam ja pokój Twój.
-Wszystkim zawsze jesteś mi,
-Jezu, więc ja ufam Ci.
-
-3. Bierz mnie więc za rękę mą I w Ojczyznę prowadź Swą.
-Śmiało stawiam każdy krok,
-Idzie ze mną Jezus — Bóg.
+{ numer: "SP425", tytul: "Zbawco, wiedź Sam dziecię Swe", zrodlo: 'pielgrzym', rel: ["G97"], tekst: `
+Zbawco wiedź Sam dziecię Swe, silne pewne ramię Twe;       ad
+Grodem skałą w świecie złym, Jezu ,Tyś ufaniem mym.          Ea
+      Wiedź mnie ,wiedź mnie, wiedź przez ciemność,
+      Wiedź przez ciemność w światłość mnie!
+      Gdy się wszystko chwieje rwie,
+      Ufam w mocne rządy Twe.
+Gdy wróg grozi Tyś stróż mój, w burzach mam ja pokój Twój.
+Wszystkim zawsze jesteś mi, Jezu, więc ja ufam Ci.
+      Wiedź mnie ,wiedź mnie, wiedź przez ciemność…
+Bierz mnie więc za rękę mą i w Ojczyznę prowadź Swą.
+Śmiało stawiam każdy krok, idzie ze mną Jezus-Bóg.
+                                                                                                     F.M.Davis
 `},
-{ numer: "SP426", tytul: "Zbawienia z łaski mam dostąpić", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Zbawienia z łaski mam dostąpić. — Czy wierzysz w to, o serce, mów!
+{ numer: "SP426", tytul: "Zbawienia z łaski mam dostąpić", zrodlo: 'pielgrzym', rel: ["G194"], tekst: `
+                    a
+Zbawienia z łaski mam dostąpić,-
+                       G                      a
+Czy wierzysz w to, o serce mów!
+a
 Dlaczego nie przestajesz wątpić,
+                        G                       a
 Gdy prawdą księga Bożych słów?
+                       C                       G
 Więc prawda to, nie żaden kłam:
-[:Bóg „z łaski” niebo otwarł nam.:]
+                          d                     a
+(:Bóg „z łaski” niebo otwarł nam:)
+                          d           E        a
+(:Bóg „z łaski” niebo otwarł nam:)    d E a
 
-2. Gdy „z łaski”, milcz o swej godności I nie wspominaj własnych cnót.
-Bóg, co się ciałem stał z miłości,
+Gdy „z łaski”, milcz o swej godności
+I nie wspominaj własnych cnót.
+Bóg ,co się ciałem stał z miłości,
 On drogą nam do nieba wrót.
 Przez śmierć zbawienie zjednał Pan,
-[:Więc „łaska” płynie z Jego ran.:]
+(:Więc „łaska” płynie z Jego ran:)
 
-3. To słowo „z łaski” dla sumienia Balsamem jest, gdy serce twe Zapragnie grzechów odpuszczenia I z bólem wspomni winy swe.
+To słowo „z łaski” dla sumienia
+Balsamem jest ,gdy serce twe
+Zapragnie grzechów odpuszczenia
+I z bólem wspomni winy swe.
 Któż zgłębi tajnie Bożych dróg,
-[:Że świat ten „z łaski” zbawia Bóg!:]
+(:Że świat ten „z łaski” zbawia Bóg:)
 
-4. Tak, słowa „z łaski” świat przetrwają,
+Tak słowa „z łaski” świat przetrwają,
 Jak wiecznie wiernym Pan Bóg Sam.
-Co słudzy Pańscy zalecają I co Bóg stwierdza w Piśmie nam,
+Co słudzy Pańscy zalecają
+I co Bóg stwierdza w Piśmie nam,
 W czym wiary grunt na wieki tkwi,
-[:To „łaska” dla Baranka krwi.:]
+(: To „łaska” dla Baranka krwi:)
 
-5. Tak, „z łaski” mnie też strwożonemu Otwiera serce wielki Bóg,
-Gdy brakło sił mnie zwątpiałemu Wśród walk życiowych, trosk i trwóg.
-I któż podporę trwalszą zna [:Nad „łaskę”, która wiecznie trwa!:]
+Tak „z łaski mnie też strwożonemu
+Otwiera serce wielki Bóg,
+Gdy zbrakło sił mnie, zwątpiałemu
+Wśród walk życiowych, trosk i trwóg.
+I któż podporę trwalszą zna
+(: Nad „łaskę”, która wiecznie trwa!:)
 
-6. Snem błogim „z łaski” w Panu zasnę,
+Snem błogim „z łaski” w Panu zasnę,
 Radości pełne serce me;
 Choć z trwogą grzech wspominam własny,
 Znam Tego, który zbawił mię.
 Więc, duszo, śpiewaj w każdy czas:
-[:Jedynie „łaska” zbawia nas.:]
+(: Jedynie „łaska” zbawia nas.:)
 `},
 { numer: "SP427", tytul: "Z dala od Jezusa", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Z dala od Jezusa szczęściem znaleźć chciał,
@@ -15262,48 +15239,63 @@ Choć grzeszny każdy ludzki czyn,
 Lecz Bóg się o nas troska.
 On Pasterz dobry, owce Swe Wybawić i odkupić chce Od wszelkich nieprawości.
 `},
-{ numer: "SP430", tytul: "Z Panem pragnę w wierze chodzić", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Z Panem pragnę w wierze chodzić,
-Lecz uczucia zwodzą mię,
+{ numer: "SP430", tytul: "Z Panem pragnę w wierze chodzić", zrodlo: 'pielgrzym', rel: ["G12"], tekst: `
+    E                                A
+Z Panem pragnę w wierze chodzić,
+E                       H7
+Lecz uczucia zwodzą mnie,
+E                        A
 Bo raz wierząc, a raz wątpiąc,
-Celu nie osiąga się.
-
-Ref.: Pokój błogi już ja mam,
+E                        H7
+Celu nie osiągnę ,nie
+                      E                      A
+              ref.: Pokój błogi już ja mam,
+         E                       H7
 Pan go z łaski dał mi Sam;
-Pokój słodki w sercu mym,
-Odkąd Jemu ufać śmiem.
+	              Pokój słodki w sercu mym,
+Odkąd Jemu ufać śmiem
 
-2. On pociągnął mnie ku Sobie,
-Na Swą pierś przygarnął mnie;
+2. On pociągnął mnie ku Sobie
+Na swą pierś przygarnął mnie;
 W Nim znalazłem całe niebo,
 O jak z tego cieszę się.
 
-3. Więc chcę tylko Jemu ufać,
+ref.: Pokój błogi już ja mam…
+
+3. Więc chcę tylko Jemu ufać
 Zawsze się na Niego zdać,
 Jezus niesie i przez ciernie,
-Nic mi się nie może stać!
+Nic mi się nie może stać.
+
+ref.: Pokój błogi już ja mam…
 `},
-{ numer: "SP431", tytul: "Bądź pasterzem naszym, Panie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Bądź pasterzem naszym, Panie,
+{ numer: "SP431", tytul: "Bądź pasterzem naszym, Panie", zrodlo: 'pielgrzym', rel: ["G197"], tekst: `
+ a                          C          E
+Bądz pasterzem naszym Panie,
+d                           E        a       E
 Stadem Twym pragniemy być;
-Wiedź je przez świat, aż tam stanie,
+a                                  C         E
+Wiedz je przez świat, aż tam stanie,
+d                           E            a
 Gdzie ma z Tobą wiecznie żyć.
-Żadna owca stada Twego Wpaść nie musi w zguby toń,
-Bowiem z boju je każdego Mocna Twa wyrywa dłoń.
+           G
+Żadna owca stada Twego
+                  a
+Wpaść nie musi w zguby toń,
+                G
+Bowiem z boju je każdego
+               E
+Mocna Twa wyrywa dłoń.
 
-2. W kogo,
-Jezu, jak nie w Ciebie Mamy wierzyć, wszak Ty Sam,
-Opuściwszy tron Swój w niebie Darowałeś Siebie nam.
-Pomoc Twa dla wszystkich wszędzie Dana jest w ofierze tej,
-Więc i my w Twych wiernych rzędzie Chcemy iść po drodze Twej.
+W kogo Jezu, jak nie w Ciebie mamy wierzyć, wszak Ty Sam,
+Opuściwszy tron Swój w niebie,Darowałeś Siebie nam.
+Pomoc Twa dla wszystkich wszędzieDana jest w ofierze tej,
+Więc i my w Twych wiernych rzędzieChcemy iść po drodze Twej.
 
-3. Chociaż Ciebie nie widzimy Dzisiaj jeszcze twarzą w twarz,
-Jednak imię Twe wielbimy,
-Że nam twarz Swą ujrzeć dasz,
-Gdy przed tronem Twym staniemy,
-A Ty Bogu oddasz nas.
-Spraw, niech lepiej poznajemy,
-Żeśmy Twoi w każdy czas.
+Chociaż Ciebie nie widzimy Dzisiaj jeszcze twarzą w twarz,
+Jednak imię Twe wielbimy,Że nam twarz Swą ujrzeć dasz,
+Gdy przed tronem Twym staniemy,A Ty Bogu oddasz nas.
+Spraw , niecz lepiej poznajemy, Żeśmy Twoi w każdy czas
 `},
 { numer: "SP432", tytul: "Biedne ptaszki mają swoje gniazdka", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Biedne ptaszki mają swoje gniazdka,
@@ -15327,34 +15319,29 @@ Nigdy ludziom nie był niedostępny, — Własnej chaty nie miał Władca ziem.
 Że cierniste życia drogi są — Nie narzekaj, lecz zaufaj Temu,
 Który hojnie daje łaskę Swą.
 `},
-{ numer: "SP433", tytul: "Chcę przy Tobie zostać, Panie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Chcę przy Tobie zostać, Panie,
-Stanąć w rzędzie Twoich sług.
-Nic mnie odwieść nie jest w stanie Od Twej prawdy, z Twoich dróg.
-Tyś jest życiem mego życia,
-Tyś krynicą moich sił;
-Jak latorośl, od powicia,
-W Ciebiem ja wszczepiony był.
+{ numer: "SP433", tytul: "Chcę przy Tobie zostać, Panie", zrodlo: 'pielgrzym', rel: ["G199"], tekst: `
+                 a  E                a   E                  a   E                 a   E
+Chcę przy Tobie zostać, Panie, stanąć w rzędzie Twoich sług.
+              G                                                   E
+Nic mię odwieść nie jest w stanie od Twej prawdy, z Twoich dróg.
+Tyś jest życiem mego życia, Tyś krynicą moich sił;
+Jak latorośl, od powicia, w Ciebiem ja wszczepiony był.
 
-2. Czy gdzie indziej szczęścia więcej,
-Niż u Ciebie znalazłbym,
-Który tyle mi tysięcy Niesiesz darów w ręku Swym?
-Gdzie, jeżeli nie u Ciebie,
-Mógłbym znaleźć pociech zdrój,
-Coś na ziemi i na niebie Już tron ugruntował Swój?
+Czy gdzie indziej szczęścia więcej, niż u Ciebie znalazłbym,
+Który tyle mi tysięcy niesiesz darów w ręku Swym?
+Gdzie, jeżeli nie u Ciebie, mógłbym znalezć pociech zdrój,
+Coś na ziemi i na  niebie już tron ugruntował Swój?
 
-3. Gdzież takiego znajdę Pana,
-Który tak się zajął mną,
-Że mnie wyrwał z rąk szatana Swoją własną drogą krwią?
-Mam—li takiej to miłości Nie położyć się do stóp?
-Nie zaprzysiąc Jej wierności Aż do śmierci, aż po grób?
+Gdzież takiego znajdę Pana, który tak się zajął mną,
+Że mnie wyrwał z rąk szatana Swoją własną, drogą krwią?
+Mam-li takiej to miłości nie położyć się do stóp?
+Nie zaprzysąc Jej wierności aż do śmierci, aż po grób?
 
-4. O, przy Tobie pozostanę,
-Jezu, w szczęściu, w chwili prób;
-Z Tobą serce jest związane Już na wieki, aż za grób.
-Twego tylko czekam słowa I wezwania z kraju mąk;
-Dusza odejść jest gotowa,
-Która z Twoich żyła rąk.
+O ,przy Tobie pozostanę, Jezu, w szczęściu, w chwili prób;
+Z Tobą serce jest związane już na wieki, aż za grób.
+Twego tylko czekam słowa i wezwania z kraju mąk;
+Dusza odejść jest gotowa, która z Twoich żyła rąk.
+                                                                                                     K..J.F.Spitta
 `},
 { numer: "SP434", tytul: "Czymżeśmy bez Ciebie, Jezu?", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Czymżeśmy bez Ciebie, Jezu?
@@ -15454,29 +15441,25 @@ A Jego słowo wiecznie trwa I światłem jest twych dróg.
 Gdzie Prawdy słońce świeci wciąż,
 Gdzie pierzcha ducha mrok!
 `},
-{ numer: "SP438", tytul: "Dziecino Boża, cicho cierp", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Dziecino Boża, cicho cierp,
-Choć ścieżkę pokrył mrok,
-I Temu się z ufnością zwierz,
-Co zna tysiące dróg!
-A gdy się chmur ulewnych czerń Nad górski wzniesie grzbiet,
-Za Panem tylko ufnie krocz,
-A światło błyśnie wnet.
+{ numer: "SP438", tytul: "Dziecino Boża, cicho cierp", zrodlo: 'pielgrzym', rel: ["G201"], tekst: `
+           a         E       a E            d                      E
+Dziecino Boża ,cicho cierp, choć ścieżkę pokrył mrok,
+            a         E           a  E             d     E       a          G
+I Temu się z ufnością zwierz ,co zna tysiące dróg!
+                 C     G                C G         d                         E
+A gdy się chmur ulewnych czerń nad górski wzniesie grzbiet.
+                 a       E       a E           d         E          a
+Za Panem tylko ufnie krocz, a światło błyśnie wnet.
 
-2. O, śmiało się na Ojca pierś,
-Dziecino Boża, rzuć,
-Wszak tyś własnością Jego jest,
-Więc Doń się ufnie zwróć!
-A choćby się nie wiedzieć jak Przewlekła długa noc,
-Zwycięży przecie ranny blask,
-Więc się nie pozwól zmóc!
+O śmiało się na Ojca pierś, dziecino Boża rzuć,
+Wszak tyś własnością Jego jest, więc doń się ufnie zwróć!
+A choćby się nie wiedzieć jak przewlekła długa noc.
+Zwycięży przecie ranny blask, więc się nie pozwól zmóc!
 
-3. A gdy z ufnością poddasz się Pod Jego święty wpływ,
-On towarzyszem będzie twym Wśród cichych, błogich niw!
-Więc ufaj Mu i cicho bądź,
-Choć wszędzie nocne mgły,
-Na Wodza swego tylko patrz,
-A światło wzejdzie ci!
+A gdy z ufnością poddasz się pod Jego święty wpływ,
+On towarzyszem będzie twym wśród cichych błogich niw!
+Więc ufaj Mu i cicho bądź, choć wszędzie nocne mgły,
+Na Wodza swego tylko patrz, a światło wzejdzie ci!
 `},
 { numer: "SP439", tytul: "Dzień po dniu Tobie, Jezusie mój, żyć", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Dzień po dniu Tobie,
@@ -15584,34 +15567,27 @@ Gdy w górze się zejdziemy,
 U Ojca odpoczniemy;
 O, co za błogi stan!
 `},
-{ numer: "SP442", tytul: "Gdy nazbyt stromą zda tobie się droga", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Gdy nazbyt stromą zda tobie się droga,
-W trudzie pielgrzymki pot spływa ci z czoła,
-Tak ciężką walka, tak wielką jest trwoga,
-Że nie wiesz, zali twa słabość podoła, — Panu to powiedz; twój Zbawiciel stoi Pośród strudzonych, krzepi ich i koi.
+{ numer: "SP442", tytul: "Gdy nazbyt stromą zda tobie się droga", zrodlo: 'pielgrzym', rel: ["G202"], tekst: `
+e  G   D
+Gdy nazbyt stromą zda tobie się droga, w trudzie pielgrzymki pot spływa ci z czoła.
+Tak ciężką walka, tak wielką jest trwoga, że nie wiesz czy twa słabość podoła,
+-Panu to powiedz ;twój Zbawiciel stoi pośród strudzonych, krzepi ich i koi.:/
 
-2. Panu to powiedz, gdy wkoło twej łodzi Srożą się wichry i piętrzą się fale,
-Kiedy cię własne twe ramię zawodzi,
-Próżne wysiłki, daremne twe żale,
-Wśród fal spienionych twój Zbawiciel stoi,
-Burzę ucisza i twą trwogę koi.
+Panu to powiedz, gdy wkoło twej łodzi srożą się wichry i piętrzą się fale,
+Kiedy cię własne twe ramię zawodzi, próżne wysiłki daremne twe żale,
+Wśród fal spienionych twój Zbawiciel stoi, burzę ucisza i twą trwogę koi.:/
 
-3. Gdy cierpisz nad tym, żeś skuty w łańcuchy Grzechu swojego i swojej niemocy, żeś na głos Zbawcy swojego tak głuchy,
-I miasto światła obierasz cień nocy, — Panu to powiedz;
-Spójrz, pod krzyżem stoi Ten, co cię zbawi, twe cierpienia koi.
+Gdy cierpisz nad tym żeś skuty w łańcuchy grzechu twojego i twojej niemocy,
+Ześ na głos Zbawcy swojego tak głuchy i zamiast światła obierasz cień nocy,
+-Panu to powiedz; spójrz , pod krzyżem stoi Ten, co cię zbawi, twe cierpienia koi.:/
 
-4. Panu to powiedz, żeś duchem ubogi,
-Gdy się z Nim modlić, gdy czuwać z Nim trzeba;
-Że mało łakniesz wśród ciężkiej swej drogi Manny niebieskiej i żywota chleba.
-Patrz tam, w ogrójcu twój Zbawiciel stoi,
-Dla ciebie walczy i twój smutek koi.
+Panu to powiedz, żeś duchem ubogi, gdy się z Nim modlić, gdy czuwać z Nim trzeba;
+Ze mało łakniesz wśród ciężkiej swej drogi manny niebieskiej i żywota chleba.
+Patrz tam w ogrójcu twój Zbawiciel stoi, dla ciebie walczy i twój smutek koi.:/
 
-5. Kiedyś wśród walki pozostał samotny,
-Kiedy najbliżsi cię opuścili,
-Gdy dzielisz Zbawcy los ciężki, sromotny,
-Boś tak opuszczon, jak On, w śmierci chwili, — Panu to powiedz:
-Ten w pobliżu stoi,
-Co łzy twe liczy i twój smutek koi.
+Kiedyś wśród walki pozostał samotny, kiedy najbliżsi już cię opuścili,
+Gdfy dzielisz Zbawcy los ciężki, sromotny, boś tak opuszczon, jak On w śmierci chwili,
+-Panu to powiedz; Ten w pobliżu stoi, co łzy twe liczy i twój smutek koi.:/
 `},
 { numer: "SP443", tytul: "Dopóki Zbawcę mam", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Dopóki Zbawcę mam I w sile Jego trwam,
@@ -15686,28 +15662,44 @@ Warto Zbawcy dać się wieść.
 Wspomnij Bożą wierność, będziesz pokój miał;
 Policz wszystkie dary, których nie ma świat — Że tak Bóg cię wiedzie, będziesz z tego rad.
 `},
-{ numer: "SP446", tytul: "Kiedy ból chce ciebie strawić", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Kiedy ból chce ciebie strawić,
-W wierze w Pana mocno stój!
-On chce w ogniu cię przepławić,
-Przekształtować w obraz Swój.
+{ numer: "SP446", tytul: "Kiedy ból chce ciebie strawić", zrodlo: 'pielgrzym', rel: ["G118"], tekst: `
+A                                     GB
+ Kiedy ból chce ciebie strawić,
+A                                          GB
+ W wierze w Pana mocno stój!
+A                                       GB
+ On chce w ogniu cię przepławić,
+A                                          GB
+ Przekształtować w obraz Swój
 
+A                                              GB
 Ref.: Nie rozpaczaj w ciemnej chwili,
-Przed zwątpieniem duszę strzeż;
-Co On przyrzekł, to wypełni,
-Wierz więc tylko, mocno wierz!
+ A                                          GB
+  Przed zwątpieniem duszę strzeż;
+G
+ Co On przyrzekł, to wypełni,
+		A                                        GB
+		Wierz wiec tylko, mocno wierz.
 
-2. Nie daj, aby wróg twój srogi Zwiódł cię — ufaj w Pańską moc.
-Pomnij, że twój Zbawca drogi Musiał też przejść ciemną noc.
+       Nie daj aby wróg twój srogi
+ Zwiódł cię – ufaj w Pańską moc.
+ Pomnij, że twój Zbawca drogi
+ Musiał też przejść  ciemną noc
 
-3. Jeśli z Zbawcą chcesz żyć wiecznie,
-Umrzeć musi twoje „ja”; hcesz Dlań działać użytecznie,
-Przez śmierć pójdzie droga twa.
+Ref.: Nie rozpaczaj w ciemnej chwili…
 
-4. Rzuć więc wszelkie wątpliwości,
-Mocno się Jezusa chwyć!
-Wszak On tylko to dopuści,
-Co zbawiennym może być.
+       Jeśli z Zbawcą chcesz żyć wiecznie,
+ Umrzeć musi twoje „ja”;
+ Chcesz Dlań działać użytecznie,
+ Przez śmierć pójdzie droga twa.
+
+Ref.: Nie rozpaczaj w ciemnej chwili…
+
+      Rzuć więc wszelkie wątpliwości,
+ Mocno się Jezusa chwyć!
+ Wszak On tylko to dopuści
+ Co zbawiennym może być
+Ref.: Nie rozpaczaj w ciemnej chwili…
 `},
 { numer: "SP447", tytul: "Kochaj", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Kochaj! — tak Zbawca świata nam rozkazał.
@@ -15737,7 +15729,7 @@ Niosąc pociski [:w sercu swym zatrute.:]
 Wtenczas zwyciężysz siebie oraz wroga,
 Miłością krzyża [:duszę swą wzbogacisz.:]
 `},
-{ numer: "SP448", tytul: "Ku Tobie, Boże mój", zrodlo: 'pielgrzym', rox: "090", werset: "2 Kor 11,24-25", tekst: `
+{ numer: "SP448", tytul: "Ku Tobie, Boże mój", zrodlo: 'pielgrzym', rel: ["090"], werset: "2 Kor 11,24-25", tekst: `
 Ku Tobie, Boże mój, ku Tobie wzwyż.	D G D A
 Przez ciężki życia znój, przez trud i krzyż.	D G D A D
 Choć mi wśród życia dróg zagładą grozi wróg,	D G A7
@@ -15829,42 +15821,34 @@ Duch Święty w pokornej Jawi się postaci,
 Na dół więc, me serce,
 On Swe dary da ci!
 `},
-{ numer: "SP451", tytul: "Mówisz, że miłujesz Boga", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Mówisz, że miłujesz Boga,
-A do brata niechęć masz?
-O, nie prawa twoja droga,
-Woli Bożej ty nie znasz!
-Bóg jest miłość;
-Dziecię Boże żyć miłością tylko może.
+{ numer: "SP451", tytul: "Mówisz, że miłujesz Boga", zrodlo: 'pielgrzym', rel: ["G122"], tekst: `
+g                  F                         B                  F
+Mówisz, że miłujesz Boga, A do brata niechęć masz?
+B                    F                       c                          D
+O, nie prawa twoja droga, Woli Bożej ty nie znasz!
+B                       F                         c                  D       g
+Bóg jest miłość; dziecię Boże żyć miłością tylko może.
 
-2. Bóg jest jeden,
-Jego dzieci Jednym ciałem świętym są,
-Jedno światło w sercach świeci,
-W jedno imię modły ślą.
-Jezus prosił w świętej chwili,
-Aby wszyscy jedno byli.
+      Bóg jest jeden, Jego dzieci Jednym ciałem świętym są,
+      Jedno światło w sercach świeci, W jedno imię modły ślą.
+      Jezus prosił w świętej chwili, Aby wszyscy jedno byli.
 
-3. Jedno Bóg dał wybawienie Wszystkim w Chrystusowej krwi,
-Jedno daje odpocznienie Tym, co w śmierć tu za Nim szli.
-Wszystko z łaski Twojej, Panie;
-Czyż bym kochać nie był w stanie?
+     Jedno Bóg dał wybawienie Wszystkim w Chrystusowej krwi,
+     Jedno daje odpocznienie Tym, co w śmierć tu za Nim szli.
+     Wszystko z łaski Twojej, Panie; Czyż bym kochać nie był w stanie?
 
-4. Tyleś z miłosierdzia Swego Ciężkich grzechów krwią Swą zmył, Ja zaś,
-Panie, do bliźniego W sercu bym urazę krył?
-Tyś za wrogów umiał prosić,
-Ja bym brata nie miał znosić?
+    Tyleś z miłosierdzia Swego Ciężkich grzechów krwią Swą zmył,
+    Ja zaś, Panie, do bliźniego W sercu bym urazę krył?
+    Tyś za wrogów umiał prosić, Ja bym brata nie miał znosić?
 
-5. Tym najmniejszym Ty służyłeś,
-Jezu, wiernie, aż po zgon.
-Służąc braciom, założyłeś W niebie Swój królewski tron.
-Naucz mnie — to me wołanie,
-Jak Ci służyć w bliźnich, Panie!
+    Tym najmniejszym Ty służyłeś, Jezu, wiernie, aż po zgon.
+    Służąc braciom, założyłeś W niebie Swój królewski tron.
+    Naucz mię - to me wołanie, Jak Ci służyć w bliźnich, Panie!
 
-6. Bez litości ciebie będzie Sądzić sprawiedliwy Bóg,
-Gdy zostawisz brata w biedzie,
-Choćbyś go ratować mógł.
-Naucz mnie — to me wołanie,
-Jak Ci służyć w bliźnich, Panie!
+    Bez litości ciebie będzie Sądzić sprawiedliwy Bóg,
+    Gdy zostawisz brata w biedzie, Choćbyś go ratować mógł.
+    Naucz mię - to me wołanie, jak Ci służyć w bliźnich, Panie!
+                                                                                                                    Ch. T. Gellert
 `},
 { numer: "SP452", tytul: "Muszę mieć Cię, Zbawicielu", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Muszę mieć Cię, Zbawicielu,
@@ -16037,33 +16021,22 @@ By zabrać do Siebie Swój lud,
 To śpiewać Ci będziem ku wiecznej czci Twej,
 Uwielbiać miłości Twej cud.
 `},
-{ numer: "SP459", tytul: "Pielgrzymem jestem do niebios stron", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Pielgrzymem jestem do niebios stron;
-Mym życiem, mym wszystkim jest Jezus.
-Ojczyzna cudna, gdzie lśni się On;
-Jedynym pragnieniem mym Jezus.
-
-Ref.: Jezus, Jezus!
-Jedynym pragnieniem mym Jezus.
-
-2. O, co za rozkosz żyć w świetle tym!
-Mym życiem, mym wszystkim jest Jezus.
-Nie pojmie świat, co jest skarbem mym,
-Mym życiem, mym wszystkim jest Jezus.
-
-3. Choć czarne się srożą chmury burz,
-Mym życiem, mym wszystkim jest Jezus.
-On mym pokojem, światłością wciąż;
-Mym życiem, mym wszystkim jest Jezus.
-
-4. Gdy przyjdzie śmierci doliną iść,
-Mym życiem, mym wszystkim jest Jezus.
-Do chwały cudnej da Jezus wnijść.
-Mym życiem, mym wszystkim jest Jezus.
-
-5. Tak kiedyś w górze zanucę tam:
-Mym życiem, mym wszystkim jest Jezus.
-Baranku Boży, ja z Ciebie mam Me życie, me wszystko, mój Jezu!
+{ numer: "SP459", tytul: "Pielgrzymem jestem do niebios stron", zrodlo: 'pielgrzym', rel: ["G70"], tekst: `
+Pielgrzymem jestem do niebios stron;mym życiem mym wszystkim jest Jezus  EAGAEGAE
+Ojczyzna cudna, gdzie lśni się On; jedynym pragnieniem mym Jezus
+      Jezus, Jezus! Jedynym pragnieniem mym Jezus.                                  A  E      G A E
+O, co za Roskosz żyć w świetle tym! Mym życiem, mym wszystkim jest Jezus.
+Nie pojmie świat, co jest skarbem mym, mym życiem, mym wszystkim jest Jezus.
+    Jezus, Jezus!  Jedynym pragnieniem mym Jezus.
+Choć czarne się srożą chmury burz, mym życiem mym wszystkim jest Jezus.
+On mym pokojem, światłością wciąż; Mym życiem mym wszystkim jest Jezus.
+    Jezus, Jezus!  Jedynym pragnieniem mym Jezus.
+Gdy przyjdzie śmierci doliną iść, mym życiem mym wszystkim jest Jezus.
+Do chwały cudnej da Jezus wejść. Mym życiem, mym wszystkim jest Jezus.
+    Jezus, Jezus ! Jedynym pragnieniem mym Jezus.
+Tak kiedyś w górze zanucę tam: mym życiem, mym wszystkim jest Jezus.
+Baranku Boży, ja z Ciebie mam me życie, me wszystko, mój Jezus!
+    Jezus, Jezus! Jedynym pragnieniem mym Jezus!
 `},
 { numer: "SP460", tytul: "Pójdę za Jezusem", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Pójdę za Jezusem!
@@ -16147,7 +16120,7 @@ Gdy ci dolega ból.
 6. Więc zawsze, duszo droga, bądź Oddaną całkiem Mu,
 Wśród hańby, trwóg, lub szczęścia wciąż Czcij Jego imię tu.
 `},
-{ numer: "SP463", tytul: "Sam nie czyń nic", zrodlo: 'pielgrzym', rox: "182", werset: "J 15,5", tekst: `
+{ numer: "SP463", tytul: "Sam nie czyń nic", zrodlo: 'pielgrzym', rel: ["182", "G127"], werset: "J 15,5", tekst: `
 Sam nie czyń nic! Jezus ci da Do życia moc! Alleluja! 		        G D H7 e
 Cichym wciąż być, jak dziecię żyć To jest ten tor do żywota bram.
 
@@ -16307,7 +16280,7 @@ Pan cię przyciąga w Swe ramiona,
 Tylko z Nim chodź,
 On drogę zna!
 `},
-{ numer: "SP469", tytul: "Zwróć swój na Jezusa", zrodlo: 'pielgrzym', rox: "068", werset: "Hbr 12,2", tekst: `
+{ numer: "SP469", tytul: "Zwróć swój na Jezusa", zrodlo: 'pielgrzym', rel: ["068"], werset: "Hbr 12,2", tekst: `
 1. Zwróć swój wzrok na Jezusa!  D A h D7
 Jak wielki jest twarzy tej czar!	G e A
 Urok ziemskich spraw dziwnie zblednie wnet.	D A h G
@@ -16348,7 +16321,7 @@ Jego miłości więcej bliźnim nieść,
 Więcej w zaparciu, w cichości jak On trwać,
 Jemu podobnym we wszystkim chcę się stać.
 `},
-{ numer: "SP471", tytul: "Za Jezusem pójde w życia drogę", zrodlo: 'pielgrzym', rox: "178", werset: "J 10,27", tekst: `
+{ numer: "SP471", tytul: "Za Jezusem pójde w życia drogę", zrodlo: 'pielgrzym', rel: ["178", "G212"], werset: "J 10,27", tekst: `
 1. Za Jezusem pójdę w życia drogę,             eaD
 Tylko w Nim radości dział mi dan,
 Tylko w Nim cel dążeń znaleźć mogę
@@ -16455,29 +16428,29 @@ Kiedy potrzebuje cię,
 Powiedz swemu dziś Mistrzowi:
 Oto jestem, poślij mnie!
 `},
-{ numer: "SP475", tytul: "Czy dla innych pożytkiem twe życie?", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Czy dla innych pożytkiem twe życie?
-Boża miłość czy w tobie jaśnieje?
-Czy grzesznikom zwiastujesz zbawienie I w zgubionych rozniecasz nadzieje?
+{ numer: "SP475", tytul: "Czy dla innych pożytkiem twe życie?", zrodlo: 'pielgrzym', rel: ["G130"], tekst: `
+              a                                       d                  G                                   C          E
+Czy dla innych pożytkiem twe życie? Boża miłość czy w tobie jaśnieje?
+              a                                        d                         E                                    a
+Czy grzesznikom zwiastujesz zbawienie i w zgubionych rozniecasz nadzieje?
+                               a                                     d
+  Ref.: Daj, Panie bym pożytecznym był dziś!
+                                G                              C       E
+             Z Swoją miłością do serca się zbliż!
+                                  a                        d
+             Me biedne życie obdarz obficie,
+                               E                                      a
+             Bym pożytecznym dla innych był dziś!
 
-Ref.: Daj,
-Panie, bym pożytecznym był dziś!
-Z Swoją miłością do serca się zbliż!
-Me biedne życie obdarz obficie,
-Bym pożytecznym dla innych był dziś!
+Czy pomocą dla innych twe życie? Czy swym bliźnim brzemiona zdejmujesz?
+Masz-li balsam dla serc utrapionych? Czy  strudzonym spoczynek wskazujesz?
 
-2. Czy pomocą dla innych twe życie?
-Czy swym bliźnim brzemiona zdejmujesz?
-Masz—li balsam dla serc utrapionych?
-Czy strudzonym spoczynek wskazujesz?
+Czy ochłodą dla innych twe życie? Czyś jest chętny i zawsze gotowy
+Tym najmniejszym, czym możesz usłużyć i z niedoli ich wyrwać grzechowej?
 
-3. Czy ochłodą dla innych twe życie?
-Czyś jest chętny i zawsze gotowy Tym najmniejszym, czym możesz, usłużyć I z niedoli ich dźwignąć grzechowej?
-
-4. Ach, daremne i próżne twe życie,
-Jeśli miejsce zostawiasz grzechowi.
-Przeto Panu się oddaj zupełnie,
-On ożywi cię, wzmocni, odnowi!
+Ach daremne i próżne twe życie, jeśli miejsce zostawisz grzechowi,
+Przeto Panu się oddaj zupełnie, On ożywi cię, wzmocni, odnowi!
+                                                                                                                                  H.G.Smyth
 `},
 { numer: "SP476", tytul: "Puszczaj chleb swój w każdym czasie", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Puszczaj chleb swój w każdym czasie Tu po wodzie, jak chce Pan,
@@ -16877,7 +16850,7 @@ Spoczynek zmęczonym Pan śle,
 Więc żnijmy wytrwale ze Zbawcą swym wraz,
 Do stóp znośmy Mu snopy swe.
 `},
-{ numer: "SP491", tytul: "Ni znaczyć, ni błyszczeć nie chcę", zrodlo: 'pielgrzym', rox: "186", werset: "2Tm 2,21", tekst: `
+{ numer: "SP491", tytul: "Ni znaczyć, ni błyszczeć nie chcę", zrodlo: 'pielgrzym', rel: ["186", "G68"], werset: "2Tm 2,21", tekst: `
 Ni znaczyć, ni błyszczeć nie chcę, ja czekam u Pańskich nóg,     aEadE
 Czy mnie, tej skorupy biednej, On w służbie by użyć mógł.        aEadEa
 Więc daję Mu serce swoje, by On swej oliwy w nie wlał ,          CGFE
@@ -16928,38 +16901,29 @@ Panie, wskrześ,
 Niech je obaczy świat,
 By wszyscy już poznali Cię I szli za Tobą w ślad!
 `},
-{ numer: "SP493", tytul: "O, czy widzisz świat znękany?", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, czy widzisz świat znękany?
-Tylko miłość ma tę moc,
-By zagoić jego rany,
-Światło zlać w tę ciemną noc.
-Szczęścia wcale nie zna świat,
-Choć go kwieciem darzy maj,
-Nic w nim, oprócz złud i zdrad.
-Tylko miłość jemu daj!
-
-Ref.: Miłość, tak jak słonka żar Koi serca ciepłem swym.
-Choć to trudno, nieś ten dar W Bożej mocy w świecie złym.
-
-2. Jeśli szczere masz pragnienie Nieść dla wszystkich wzdłuż i wszerz Pomoc, radę, pokrzepienie,
-Tylko miłość z sobą bierz.
-Miłość ta podniosła cię I ujęła twoją dłoń,
-Więc i ty w nią uzbrój się I do bliźnich z nią się skłoń.
-
-3. Nieraz duszom wszystko znika,
-Co radością było im,
-Ciebie miłość niech przenika,
-Niech ją ujrzą w życiu twym.
-Chce jej zaznać każdy człek.
-Jeśli bóle leczyć chcesz,
-Nie pomoże inny lek, — Tylko miłość podać śpiesz!
-
-4. Jeśli imię twe wpisane W księgi wiernych Bożych sług,
-Jest ci serce nowe dane,
-Byś miłować wszystkich mógł.
-Tą miłością wciąż masz żyć!
-A to hasło sobie weź: „Chcesz—li użytecznym być,
-Tylko miłość wszędzie nieś!”
+{ numer: "SP493", tytul: "O, czy widzisz świat znękany?", zrodlo: 'pielgrzym', rel: ["G31"], tekst: `
+ a                                                   d                     a
+O czy widzisz świat znękany? Tylko miłość ma tę moc,
+    d                   G                     a             E             a
+By zagoić jego rany, światło zlać w tę ciemną noc.
+Szczęścia wcale nie zna świat, choć go kwieciem darzy maj,
+Nic w nim oprócz złud i zdrad. Tylko miłość jemu daj!
+   Ref: Miłość tak jak słońca żar koi serca ciepłem swym,
+           Choć to trudno nieść ten dar w Bożej mocy w świecie złym.
+Jeśli szczere masz pragnienie nieść dla wszystkich wzdłuż i wszerz
+Pomoc ,radę, pokrzepienie, tylko miłość z sobą bierz.
+Miłość ta podniosła cię i ujęła twoją dłoń,
+Więc i ty w nią uzbrój się i do bliźnich z nią się skłoń
+      Ref: Miłość tak jak słońca żar ….
+Nieraz duszom wszystko znika ,co  radością było im,
+Ciebie miłość niech przenika, niech ją widzą w życiu twym.
+Chce jej zaznać każdy człek .Jeśli bóle leczyć chcesz
+Nie pomoże inny lek,- tylko miłość podać śpiesz!
+      Ref: Miłość tak jak słońca żar …
+Jeśli imię twe wpisane w księgi wiernych Bożych sług,
+Jest ci serce nowe dane, byś miłować wszystkich mógł.
+Tą miłością wciąż masz żyć! A to hasło sobie weź:
+„Chcesz-li użytecznym być, tylko miłość  wszędzie nieś!”       J. Paul
 `},
 { numer: "SP494", tytul: "O, nie czekaj aż nadejdzie", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O, nie czekaj, aż nadejdzie wielkich czynów dzień,
@@ -17317,7 +17281,7 @@ Zwycięstw palmy Wabią cię i wieńce z róż,
 [:Aniołowie nucą psalmy,
 Tam na wieki spoczniesz już.:]
 `},
-{ numer: "SP509", tytul: "Daj nam, Panie, wytrwać w czasie burz", zrodlo: 'pielgrzym', rox: "124", werset: "Jk 1,12", tekst: `
+{ numer: "SP509", tytul: "Daj nam, Panie, wytrwać w czasie burz", zrodlo: 'pielgrzym', rel: ["124"], werset: "Jk 1,12", tekst: `
 1.Daj nam Panie wytrwać w czasie burz,          ada
 Byśmy tam przed Twoim tronem,       		          CG
 Przed rycerstwem niezwalczonym       		         FE
@@ -17617,41 +17581,30 @@ Szaty swoje w niej omyli,
 Wybielili ponad śnieg.
 Przed stolicą Bożą wciąż Swego Pana kornie czczą.
 `},
-{ numer: "SP521", tytul: "Kto przezwycięży ten pożywał będzie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Kto przezwycięży, ten pożywał będzie Z zieleniejących wiecznie rajskich drzew;
-Tam koniec śmierci, koniec ziemskiej biedzie,
-Tam wyzwolony wzniesie chwały śpiew.
-Pan da mu z nieba Żywota chleba [:I czego trzeba, by radość miał.:]
+{ numer: "SP521", tytul: "Kto przezwycięży ten pożywał będzie", zrodlo: 'pielgrzym', rel: ["G225"], tekst: `
+eDe……
+1.Kto przezwycięży, ten pożywał będzie z zieleniejących wiecznie rajskich drzew; Tam koniec śmierci, koniec ziemskiej biedzie, Tam wyzwolony wzniesie chwały śpiew.
+e                                                     D                  H7               (e)
+/ Pan da mu z nieba żywota chleba i czego trzeba by radość miał / 2x
 
-2. Kto przezwycięży, nie ugodzi tego,
-Ni wtóra śmierć, ni plaga z Pańskich czasz;
-Pan wzbudzi nowe pienia w duszy jego,
-Gdy da oglądać świętą Swoją twarz.
-Po mężnym boju Rany się zgoją,
-[:Wzniesie w pokoju dziękczynny hymn.:]
+2. Kto przezwycięży, nie ugodzi tego, ni wtóra śmierć, ni plaga z Pańskich czasz; Pan wzbudzi nowe pienia w duszy jego,
+Gdy da oglądać Świętą swoją twarz.
+/ Po mężnym boju, rany się zgoją, wzniesie w pokoju dziękczynienia hymn. / 2x
 
-3. Kto przezwycięży, kto przy Słowie stanie Do końca życia, temu zwierzy Pan Nad poganami zwierzchność, panowanie,
-Ich wodzem i pasterzem będzie zwan;
-Wtedy skruszeni, Upokorzeni,
-[:Z grzechowych cieni dadzą się wieść.:]
+3. Kto przezwycięży, kto przy Słowie stanie do końca życia, temu zawierzy Pan nad poganami, zwierzchność, panowanie,
+Ich wodzem i pasterzem będzie zwan.
+/ Wtedy skruszeni, upokorzeni z grzechowych cieni dadzą się wieść. / 2x
 
-4. Kto przezwycięży, wdzieje szaty białe,
-Pan nie wymaże go z żywota ksiąg;
-Co On zapisał, pozostanie stałe,
-I co On posiadł, już nie puści z rąk.
-U niebios tronu Pan mu koroną [:Skroń uwielbioną ozdobić chce.:]
+4. Kto przezwycięży wdzieje, szaty białe, Pan nie wymaże go z żywota ksiąg; Co On zapisał, pozostanie stałe, i co On posiadł już nie puści z rąk.
+/ U niebios tronu Pan mu koroną, skroń uwielbioną ozdobić chce. / 2x
 
-5. Kto przezwycięży, stanie się filarem,
-W Bożym kościele stojąc nocą, dniem.
-Będzie nań imię Boga napisane,
-Imię nowego też Jeruzalem.
-Pana też imię Nowe on przyjmie [:W górnej krainie od Niego tam.:]
+5. Kto przezwycięży, stanie się filarem, w Bożym kościele stojąc nocą, dniem. Będzie nań imię Boga napisane, Imię nowego też Jeruzalem.
+/Pana też Imię nowe on przyjmie, w górnej krainie od Niego tam. / 2x
 
-6. Ach, pomóż,
-Panie, pomóż do zwycięstwa,
-Przyjdź rychło z mocą, rozpędź wrogów rój!
-Tu szatan, ciało, świat i wrogie księstwa — Przewyższa siły me ten straszny bój.
-Mój duch Ci w górze W niebieskim chórze [:Zwycięstwa, chwały zanuci psalm.:]
+6. Ach, pomóż Panie, pomóż do zwycięstwa, przyjdź rychło z mocą, rozpędź wrogów rój! Tu szatan, ciało, świat i wrogie księstwa – przewyższa siły me ten straszny bój.
+/ Mój duch Ci w górze w niebieskim chórze zwycięstwa, chwały zanuci psalm / 2x
+
+                                                                                    F. B Sinold
 `},
 { numer: "SP522", tytul: "Ludu Pański, czuwaj", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Ludu Pański, czuwaj, bądź gotowy,
@@ -17676,7 +17629,7 @@ Więc niech lampa twa się lśni!
 Zbliża się weselny dzień,
 Wnet powita cię już zbór niebiański Wśród radosnych śpiewu brzmień.
 `},
-{ numer: "SP523", tytul: "Mała łódka drży na grzbiecie", zrodlo: 'pielgrzym', rox: "187", werset: "Mk 4,39", tekst: `
+{ numer: "SP523", tytul: "Mała łódka drży na grzbiecie", zrodlo: 'pielgrzym', rel: ["187"], werset: "Mk 4,39", tekst: `
 Mała łódka drży na grzbiecie rozszalałych fal.           e C D e
 Wiatr nią pędzi jak szalony, pędzi łódkę w dal.          e C D e
 Drży załoga trwogą zdjęta pozbawiona sił,                e C D e
@@ -17692,88 +17645,73 @@ dniem i nocą czuwa Zbawca, czuwa wierny Stróż.
 Jezus przyszedł nas ratować z wszystkich naszych bied.
 Z nim bezpiecznie dobijemy do przystani wnet
 `},
-{ numer: "SP524", tytul: "Mnie do Nieba dążyć trzeba", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Mnie do nieba dążyć trzeba,
-Bym zbawiony był.
-Chcę bojować, nie żałować Nawet resztek sił.
-Nikt przeszkodzić nie śmie mi,
-Kiedy słabnę, hasło brzmi:
-Dalej bojuj!
-Nie szczędź znoju,
-By osiągnąć cel!
+{ numer: "SP524", tytul: "Mnie do Nieba dążyć trzeba", zrodlo: 'pielgrzym', rel: ["G138"], tekst: `
+a                         e        a            d             e          a       e
+Mnie do nieba dążyć trzeba, bym zbawiony był.
+a                         e        a          d          e           a
+Chcę bojować ,nie żałować nawet resztek sił.
+C                               G                   d                      a
+Nikt przeszkodzić nie śmie mi. Kiedy słabnę ,hasło brzmi;
+C                    G                              d       e         a       e
+Dalej bojuj, nie szczędź  znoju,By osiągnąć cel.
 
-2. Jam wybrany, powołany Przed Baranka tron.
-Śpieszyć muszę, bo mą duszę Zbawia tylko On.
-Kto leniwo kona bieg,
-Jakby się korony zrzekł;
-Co minęło, koniec wzięło,
-To zarzucam w tył.
+     Jam wybrany, powołany przed Baranka tron.
+     Śpieszyć muszę, bo mą duszę zbawia tylko On.
+     Kto leniwo kona bieg, jakby się korony zrzekł;
+     Co minęło, koniec wzięło, to zarzucam w tył.
 
-3. Wskazuj,
-Panie, nieustannie Cel niebieski mój;
-Choćby siły opuściły,
-W Tobie sił mam zdrój.
-Ostrzeż mnię, gdy grozi wróg,
-Gdy świat zwieść chce z Twoich dróg;
-Racz zachować mnie i prowadź Prostą drogą Swą.
+Wskazuj Panie, nieustannie cel niebieski mój;
+Choćby siły opuściły, w Tobie sił mam zdrój.
+Ostrzeż mnie gdy grozi wróg, gdy świat zwieść chce z Twoich dróg;
+Racz zachować mnie i prowadź prostą drogą Swą.
 
-4. Pomóż,
-Panie, jam nie w stanie Swej słabości zmóc;
-Dusza czuje braki swoje,
-Lecz Ty dajesz moc.
-Swoim słowem wesprzyj mnie,
-A ja złemu oprę się.
-Raz brzmieć będzie w świętych rzędzie:
-Pan to sprawił Sam!
+     Pomóż Panie ,jam nie w stanie swej słabości zmóc;
+     Dusza czuje braki swoje, lecz Ty dajesz moc.
+     Swoim słowem wesprzyj mnie, a ja złemu oprę się.
+     Raz brzmieć będzie w świętych rzędzie: Pan to sprawił Sam!
 `},
-{ numer: "SP525", tytul: "O, wstań już! Twa senność niech zniknie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, wstań już!
-Twa senność niech zniknie,
-Uchodzi i znika już noc;
-O, wstań już! Patrz,
-Król nasz jest blisko,
-Już zorzy porannej lśni moc;
-O, wstań już i spojrzyj na drogę,
-Po której tu Pan wiedzie nas,
-Wszak stać się zwycięzcą tak błogo;
-Król idzie wprzód, pójdź z nami wraz!
+{ numer: "SP525", tytul: "O, wstań już! Twa senność niech zniknie", zrodlo: 'pielgrzym', rel: ["G206"], tekst: `
+     a                                                                                          E
+O, wstań już!Twa senność niech zniknie, uchodzi i znika już noc;
+                                                                                                        a
+O, wstań już!Patrz, Król nasz jest blisko, już zorzy porannej lśni moc;
+                                                                                            d
+O, wstań już i spojrzyj na drogę, po której tu Pan wiedzie nas,
+                                                a                  E                                          a
+Wszak stać się zwycięzcą tak błogo; Król idzie wprzód, pójdź z nami wraz!
 
-2. Do Swego nas dzieła powołał,
-Więc wszystkie swe siły Mu złóż!
-Lecz czuwaj, byś w ręku miecz trzymał,
-Bo wieczny nasz wróg stoi tuż!
-Ocućmy się, stańmy do boju,
-Niech własny nie zwodzi zysk nas.
-Podnieśmy swe czoła w pokoju,
-Wnet olśni królewski nas blask.
+Do Swego nas dzieła powołał, więc wszystkie swe siły Mu złóż!
+Lecz czuwaj, byś w ręku miecz trzymał, bo wieczny nasz wróg stoi tuż!
+Ocućmy się stańmy do boju, niech własny nie zwodzi zysk nas,
+Podnieśmy swe czoła w pokoju, wnet olśni królewski nas blask.
 
-3. O, wstań już!
-Niech świat cię nie łudzi,
-Co on czyni, jest zgubą twą.
-Więc czuwaj wciąż, bo chce zwieść ciebie,
-Wszak cel twój nad ziemią jest tą.
-Zapragnij wieść życie z Jezusem,
-Z radością je złóż Mu pod krzyż,
-I serce twe oddaj skalane,
-A On Sam powiedzie Cię wzwyż.
+O, wstań już!Niech świat cię nie łudzi, co on czyni jest zgubą twą,
+Więc czuwajwciąż, bo chce zwieść ciebie, wszak cel twój nad ziemią jest tą.
+Zapragnij wieść życie z Jezusem, z radością je złóż mu pod krzyż,
+I serce twe oddaj skalane, a On powiedzie cię wzwyż.
 `},
-{ numer: "SP526", tytul: "Na krzyż kieruj wzrok", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Na krzyż kieruj wzrok, duszo, w czasie burz — Pójdź do Mnie! — Zbawca woła cię.
+{ numer: "SP526", tytul: "Na krzyż kieruj wzrok", zrodlo: 'pielgrzym', rel: ["G103"], tekst: `
+      d                                            a
+Na krzyż kieruj wzrok ,duszo w czasie burz-
+  d                                                  a
+-Pójdź do Mnie!-Zbawca woła cię
+d                                          a
 Tam kończy się wszelki smutek już.
-O, pójdź, życia dać Jemu nie bój się!
-
-Ref.: Tylko spójrz w tej łaski cud,
-Co twych grzechów zmywa brud;
-Zniknie noc, zabłyśnie dzień Wiecznych chwał, radosnych pień.
-
-2. Na krzyż kieruj ty w każdej chwili wzrok;
+  F                                           E
+O pójdź, życia dać Jemu nie bój się!
+                a                            d
+     Tylko spójrz w tej łaski cud,
+                      F                             G
+     Co twych grzechów zmywa brud;
+                 C                          d
+     Zniknie noc, zabłyśnie dzień
+                         a              E              a
+     Wiecznych chwał, radosnych pień.
+Na krzyż kieruj ty w każdej chwili wzrok;
 Ufaj Mu wiernie w dzień i w noc;
 On kocha cię, zwierz Mu każdy krok!
 O, pójdź, ujrzysz tam dziwnej łaski moc.
-
-3. Gdy zaś w pośród róż i niebieskich palm Pana ujrzymy twarzą w twarz,
-Nowy Mu wtedy zanucim psalm.
-O, pójdź z nami tam, gdzie syjońska straż.
+      Tylko spójrz…
 `},
 { numer: "SP527", tytul: "O Jezu, zostań z nami", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O Jezu, zostań z nami,
@@ -17791,34 +17729,33 @@ Więc wszelkie utrapienie Na wiernych zsyła Twych.
 
 5. O Panie, zostań z nami I w niepokoje te Pod Swymi kryj skrzydłami Strwożone dziatki Twe!
 `},
-{ numer: "SP528", tytul: "O, niech cię nie zwodzi", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. O, niech cię nie zwodzi Ten kuszący głos;
-Grzech kłamie i łudzi,
-Za ciosem śle cios,
-Bądź, bracie, więc silnym,
-Chroń się grzechu szpon,
-Patrz wciąż na Jezusa,
-Wierz: zbawił cię On.
+{ numer: "SP528", tytul: "O, niech cię nie zwodzi", zrodlo: 'pielgrzym', rel: ["G9"], tekst: `
+    E
+ O, niech Cię nie zwodzi Ten kuszący głos;
+ Grzech kłamie i łudzi, Za ciosem śle cios,
+ Bądź bracie, więc silnym, Chroń się z grzechu szpon,
+ Patrz wciąż na Jezusa, Wierz: Zbawił cię On
+   H7                                    A
+ref.: Prośby twe wysłuchuje, Wzmocni i poratuje
+E		                           H7
+Życie wieczne daruje.
 
-Ref.: Prośby twe wysłuchuje,
-Wzmocni i poratuje,
-Życie wieczne daruje,
-Gdy się tylko zdasz Nań.
+2. Unikaj bezbożnych Gdy zostać chcesz zdrów,
+ Nieczystych i próżnych wystrzegaj się słów;
+ Co czyste wybieraj, co z prawdy, w tym trwaj;
+ Na Pana spozieraj, w Nim błogości raj.
 
-2. Unikaj bezbożnych,
-Gdy zostać chcesz zdrów,
-Nieczystych i próżnych Wystrzegaj się słów;
-Co czyste, wybieraj,
-Co z prawdy, w tym trwaj;
-Na Pana spozieraj,
-W Nim błogość i raj.
+ref.: Prośby twe wysłuchuje, Wzmocni i poratuje
+		Życie wieczne daruje.
 
-3. Kto tu się ostoi,
-Tam uczci go Bóg.
-Do niebios podwoi Nie dotrze już wróg.
-Twą będzie wygrana I pęknie moc zła;
-Patrz tylko na Pana,
-Zwycięstwo ci da!
+3. Kto tu się ostoi, Tam uczci go Bóg.
+ Do niebios podwoi Nie dotrze już wróg.
+ Twą będzie wygrana, I pęknie moc zła;
+ Patrz tylko na Pana, Zwycięstwo ci da.
+
+ref.: Prośby twe wysłuchuje, Wzmocni i poratuje
+		Życie wieczne daruje.
+                                                              H. R. Palmer
 `},
 { numer: "SP529", tytul: "O, wstań, o, wstań dla Pana", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O, wstań, o, wstań dla Pana, kto niesiesz Pański krzyż;
@@ -18273,7 +18210,7 @@ Wypełniajmy to, co Pismo mówi nam,
 Byśmy mogli prosić: „Przyjdź wnet, jam gotowym sługą Twym!”,
 A gdy Swoich Pan zawoła, będę tam.
 `},
-{ numer: "SP547", tytul: "Na chyżych skrzydłach leci czas", zrodlo: 'pielgrzym', rox: "136", werset: "Ap 22,20", tekst: `
+{ numer: "SP547", tytul: "Na chyżych skrzydłach leci czas", zrodlo: 'pielgrzym', rel: ["136"], werset: "Ap 22,20", tekst: `
 1. Na chyżych skrzydłach leci czas,	a C G a
 Do celu wszystko śpieszy tu,	F G a E
 Westchnienia tęskne budząc w nas	a C G a
@@ -18423,62 +18360,63 @@ Stąd weźmie On Oblubienicę Swą przed Swój tron;
 Na wieki się połączy już z nią, — Czujcie,
 Pan przyjdzie wnet!
 `},
-{ numer: "SP552", tytul: "Przebudź się, duszo, ze snu ciężkiego", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Przebudź się, duszo, ze snu ciężkiego,
+{ numer: "SP552", tytul: "Przebudź się, duszo, ze snu ciężkiego", zrodlo: 'pielgrzym', rel: ["G175"], tekst: `
+Przebudź się duszo ze snu ciężkiego,          a C G
 Byś oglądała Pana swojego!
 Długa noc dobiega końca,
 Dnia nowego widać gońca;
-Niespodzianie u nas stanie Nasz Oblubieniec miły.
+Niespodzianie u nas stanie
+Nasz Oblubieniec miły.
 
-2. Sam Pan oświadcza świętymi słowy,
-Że błogo temu, kto jest gotowy;
+Sam Pan oświadcza świętymi słowy,
+Że błogo temu kto jest gotowy;
 Komu w lampie olej płonie,
 Kogo senność nie pochłonie,
-Ten pospołu z Nim do stołu W niebieskiej siądzie chwale.
+Ten pospołu z Nim do stołu
+W niebieskiej siądzie chwale.
 
-3. Zbliża się, zbliża dzień Chrystusowy,
-Znaki wołają:
-Bądźże gotowy!
+Zbliża się, zbliża dzień Chrystusowy,
+Znaki wołają: Bądźże gotowy!
 Latorośle już pękają,
-Nowe lato oznajmiają;
-Pokój trwały, doskonały Wierzącym już zakwita.
+nowe lato oznajmiają;
+pokój trwały, doskonały
+wierzącym już zakwita.
 
-4. Gdy zaś w dzień przyjścia Twojego, Panie,
+Gdy zaś w dzień przyjścia Twojego Panie,
 Dusza ma z ziemi przed Tobą stanie,
-A głos trąby archanioła Żywych i umarłych zwoła, Okaż,
-Panie, zmiłowanie,
+A głos trąby archanioła
+Żywych i umarłych zwoła,
+Okaż Panie, zmiłowanie,
 Bym stanął po prawicy!
 `},
-{ numer: "SP553", tytul: "Tak długo, Panie, czeka Cię", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Tak długo,
-Panie, czeka Cię Już Twa oblubienica;
-O, kiedyż przyjdziesz, kiedy jej Rozjaśnisz tęskne lica?
-Swą obecnością pokrzep nas!
-Ach, kiedyż przyjdzie błogi czas? — [:Przyjdź rychło,
-Panie Jezu!:]
+{ numer: "SP553", tytul: "Tak długo, Panie, czeka Cię", zrodlo: 'pielgrzym', rel: ["G226", "G278"], tekst: `
+a G
 
-2. Obecnyś wprawdzie jest i dziś,
-Codziennie między nami,
-I pokrzepienie z Twoich słów I pokój odbieramy;
-My byśmy jednak, Panie nasz,
-Oglądać Twą pragnęli twarz;
-[:Przyjdź rychło,
-Panie Jezu!:]
-
-3. Daj czujność nam i przy nas bądź,
-Abyśmy nie posnęli,
-Do naszych olej wlany lamp Niech płonie w jasnej bieli.
-Przy głosie archanielskich trąb Po Swą wybraną z nieba zstąp,
-[:Przyjdź rychło,
-Panie Jezu!:]
-
+1. Tak długo, Panie, czeka Cię
+    Już Twa oblubienica;
+    O, kiedyż przyjdziesz, kiedy jej
+    Rozjaśnisz tęskne lica?
+  {Swą obecnością pokrzep nas!
+    Ach, kiedyż przyjdzie błogi czas?} 2 x
+   [Przyjdź rychło, Panie Jezu! ]x8
+		2. Obecnyś wprawdzie jest i dziś, Codziennie między nami          I pokrzepienie z Twoich słów, I pokój odbieramy;
+		    {My byśmy jednak, Panie nasz,
+    Oglądać Twą pragnęli twarz;}2x
+    [ Przyjdź rychło, Panie Jezu! ]x8
+ 3. Daj czujność nam i przy nas bądź,
+    Abyśmy nie posnęli,
+    Do naszych olej wlany lamp
+     Niech płonie w jasnej bieli.
+    { Przy głosie archanielskich trąb
+    Po Swą wybraną z nieba zstąp} 2 x
+    [Przyjdź rychło, Panie Jezu! ] x8
 4. Więc tęsknie i radośnie drżym,
-Ubrani w szaty Twoje;
-Czekamy, aż wprowadzisz nas W weselne Swe pokoje.
-Radośnie patrzym w górę wprost,
-Wciąż głośniej się wyrywa z ust:
-[:Przyjdź rychło,
-Panie Jezu!:]
+     Ubrani w szaty Twoje;
+     Czekamy, aż wprowadzisz nas
+     W weselne Swe pokoje.
+     {Radośnie patrzym w górę wprost,
+      Wciąż głośniej się wyrywa z ust:} 2x
+     [ Przyjdź rychło, Panie Jezu! ]x8                      D. Rappard
 `},
 { numer: "SP554", tytul: "Przyjdź Twe królestwo!", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Przyjdź Twe królestwo! — Wszędzie brzmi dokoła Przez morza, ląd; już Pański słychać zew.
@@ -18554,65 +18492,98 @@ Gdzie stanąć masz przed Bogiem twarzą w twarz?
 Jakże to smutne, tu wierzyć w kłam,
 [:I nie śmieć nigdy do światła wznieść się tam!:]
 `},
-{ numer: "SP557", tytul: "Ja przyjdę wnet!", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Ja przyjdę wnet!
-To głos Bożego Syna;
-Ja przyjdę wnet, więc trzymaj to, co masz!
-Ostatnia wnet wybije nam godzina;
-Czy w wierze ty i w gotowości trwasz? Przyjdź,
-Panie Jezu, amen, przyjdźże rychło! Przyjdź,
-Panie Jezu, i weź z Sobą mnie,
-By serce me, tęsknoty pełne, ścichło. Przyjdź,
-Panie Jezu, oczekuję Cię!
+{ numer: "SP557", tytul: "Ja przyjdę wnet!", zrodlo: 'pielgrzym', rel: ["G171"], tekst: `
+                     a                                      F
+Ja przyjdę wnet!- to głos Bożego Syna,
+                   C                                         G
+Ja przyjdę wnet, zatrzymaj więc co masz!
+                   a                               F
+Ja przyjdę wnet, ostatnia już godzina,
+                    C                                       G
+Ja przyjdę wnet, czy w gotowości trwasz?
+                               a                                     F
+     Przyjdź, Panie Jezu, amen, przyjdźże rychło
+                            C                                 G
+     I weź mnie z sobą do ojczystych stron!
+                              a                                F
+     Przyjdź Panie Jezu, by me serce ścichło,
+                                C                                  G
+      Przyjdź ,Panie Jezu, zbuduj chwały tron!
 
-2. Ja przyjdę wnet do Swej oblubienicy,
-Na ziemi wkrótce Swój osiągnę cel.
-Pląsajcie, wierni, drżyjcie, przeciwnicy!
-Czyś ty już w jasną jest ubrany biel? Przyjdź,
-Panie Jezu, grzechów gładzicielu, Przyjdź,
-Panie Jezu, w mocy Twojej krwi!
-Uzbrój, przygotuj jeszcze sług Twych wielu, Przyjdź,
-Panie Jezu, serca płoną Ci!
+Ja przyjdę wnet, lecz tylko dla zwycięzców!
+Ja przyjdę wnet, ucisków skończę znój!;
+Ja przyjdę wnet, na postrach dla ciemiężców,
+Ja przyjdę wnet, czy masz weselny strój?
+     Przyjdź Panie Jezu, grzechów zgładzicielu,
+     Przyjdź, Panie Jezu, chwała Twojej krwi!
+     Przyjdź, Panie Jezu ,wszyscy się weselą,
+     Przyjdź, Panie Jezu, serca płoną Ci!
 
-3. Ja przyjdę wnet, oczekuj mnie w cichości,
+Ja przyjdę wnet, oczekuj mnie w cichości!
 Ja przyjdę wnet, ty zawsze gotów bądź!
-Ja przyjdę wnet, o, wytrwaj w gotowości,
-Ja przyjdę wnet, by złote kłosy zżąć! Przyjdź,
-Panie Jezu, chętnie czekać będę, Przyjdź,
-Panie Jezu, ciemna noc jest tuż! Przyjdź,
-Panie Jezu, niechaj z Tobą siędę; Przyjdź,
-Panie Jezu, amen, przyjdźże już!
+Ja przyjdę wnet, o, wytrwaj w gotowości;
+Ja przyjdę wnet, by złote kłosy zżąć!
+     Przyjdź, Panie Jezu, chętnie czekać będę!
+     Przyjdź, Panie Jezu, pełno wszędzie bied!
+     Przyjdź, Panie Jezu, niechaj z Tobą siędę;
+     Przyjdź, Panie Jezu, amen, przyjdź już wnet!
+                                                                                                            Traubówna z Chin.
+
+O ,Jezu! Wszak to sprawa Twa
+
+a(DGD)a(DGD)
+      a                          D                          G                   a
+O ,Jezu! Wszak to sprawa Twa, coś ją powierzył nam,
+        a                      D                        G                     a
+A że Twa sprawa wiecznie trwa, oręduj za nas Sam.
+       a                        D                            G                     a
+Jak ziarnu przeznaczyłeś skon, nim wyda swój obfity plon ,
+         a                         D                              G                      a
+Tak każ dla świętej łaski Twej naturze naszej umrzeć złej,
+               C
+Naturze złej,
+D                         a
+I każdej chęci złej!
+
+Tyś Panie szedł przez krwawy znój w niebiańską chwałę Swą,
+Niechajże w ślad wstępują Twój, co zmartwychwstania chcą.
+Daj mężnie przetrwać ciężkie dni i w radość zmień pokuty łzy.
+Ach, prowadź nas, by każdy miał w Twym krzyżu i w królestwie dział.
+W Twym krzyżu dział
+I w Twym królestwie dział!
+
+Tyś umarł Sam i zasiał grób nadzieją przyszłych żniw.
+To samo, Panie, z nami zrób, by zmarły powstał żyw.
+Umierać musi ,co ma żyć, a więc przed hufcem Swoim idź;
+Przez bramę śmierci prowadź nas, żebyśmy żyli z Tobą wraz.
+Ach, z Tobą wraz,
+Na wieki z Tobą wraz!
+                                                       1-2 Samuel Preiswerk, 3 Felicjan Zaremba
 `},
-{ numer: "SP558", tytul: "Tak, wkrótce, wkrótce przyjdzie dzień", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Tak, wkrótce, wkrótce przyjdzie dzień chwał pełen i radosnych pień.
-Ten, który był za Zbawcę dan,
-Wnet przyjdzie jako Pan.
+{ numer: "SP558", tytul: "Tak, wkrótce, wkrótce przyjdzie dzień", zrodlo: 'pielgrzym', rel: ["G209"], tekst: `
+a                                                                  G                      a
+Tak, wkrótce, wkrótce przyjdzie dzień chwał pełen i radosnych pień.
+                                                     G                              a
+Ten który był za Zbawcę dan, wnet przyjdzie jako Pan.
+    Czuwajcie ,wszyscy wierni wciąż i stańcie wraz jak jeden mąż!
+     By w bratniej wciąz miłości trwać i odpór diabłu dać.
+Gdy Boża miłość będzie w nas, zwycięsko przejdziem w każdy czas,
+ I witać Pana możem iść, Choć przyszedłby już dziś.
+C                           G                      d                               a
+On przyjdzie jako królów Król, wnet zniknie wszelki trud i ból,
+C                 G                               d             E       a
+O, alleluja!-śpiew mój brzmi, bo blisko są te dni.
 
-Ref.: On przyjdzie jako królów Król,
-Wnet zniknie wszelki trud i ból.
-O, alleluja! — śpiew mój brzmi,
-Bo blisko są te dni.
+Kto zło zwycięży i wśród mąk, koronę przyjmie z Pańskich rąk.
+Królować będzie  z Panem on i wielbić łaski tron.
+     O ,ludu Pański, w wierze stój, by przejść zwycięsko poprzez bój;
+     W moc Bożą całkiem uzbrój się, by móc pieśń śpiewać tę:
 
-2. Czuwajcie, wszyscy wierni, wciąż I stańcie wraz, jak jeden mąż!
-By w bratniej wciąż miłości trwać I odpór diabłu dać.
+Cześć, chwała Barankowi wciąż, że w Jego krwi zbawienie dusz,
+To Laska,która chwałą lśni,-o, blisko są te dni!
 
-3. Gdy Boża miłość będzie w nas,
-Zwycięsko przejdziem w każdy czas,
-I witać Pana możem iść,
-Choć przyszedłby już dziś.
-
-4. Kto zło zwycięży i wśród mąk,
-Koronę przyjmie z Pańskich rąk,
-Królować będzie z Panem On I wielbić łaski tron.
-
-Ref.: Cześć, chwała Barankowi wciąż,
-Że w Jego krwi zbawienie dusz;
-To łaska, która chwałą lśni. — O, blisko są te dni!
-
-5. O, ludu Pański, w wierze stój,
-By przejść zwycięsko poprzez bój;
-W moc Bożą całkiem uzbrój się,
-By móc pieśń śpiewać tę:
+On przyjdzie jako królów Król, wnet zniknie wszelki trud i ból,
+O, alleluja!-śpiew mój brzmi, bo blisko są te dni.
 `},
 { numer: "SP559", tytul: "W górę serca, ludu Boży", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. W górę serca, ludu Boży,
@@ -18674,59 +18645,61 @@ Tam w niebian gronie otaczamy Wzniosły Twój i święty tron.
 Czyż zgłębi rozum mój Majestat Boży Twój? O radości!
 Więc rzesza Twa Hymn wieczny gra Na Twoją cześć, alleluja!
 `},
-{ numer: "SP561", tytul: "Zostaje jeszcze odpocznienie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Zostaje jeszcze odpocznienie,
-Spoglądaj tam do jasnych gór!
+{ numer: "SP561", tytul: "Zostaje jeszcze odpocznienie", zrodlo: 'pielgrzym', rel: ["G155"], tekst: `
+a G
+Zostaje jeszcze odpoczniecie, spoglądaj tam do jasnych gór!
 Tu opłakujesz swe więzienie, że nie rozprasza słońce chmur.
-Patrz na Baranka, na zielonych Postawi paszach odkupionych;
-Swe brzemię rzuć i śpiesznie idź!
-Już wkrótce skończy się bój krwawy.
-Do rajskiej wkrótce wejdziesz sławy,
-By odpocznienie wieczne mieć.
+Patrz na Baranka, na zielonych postawi paszach odkupionych;
+Swe brzemię rzuć i śpiesznie idź! Już wkrótce skończy się bój krwawy.
+Do rajskiej wkrótce wejdziesz sławy, by odpoczniecie wieczne mieć.
 
-2. To odpocznienie Bóg zgotował,
-Ten pokój, który wiecznie trwa;
-Przed wieki On nas umiłował,
-Przez Syna teraz niebo da.
-Baranek życie Swe darował,
-By nam ten pokój ofiarował;
-On wabi, woła wszystek świat:
-O, pójdźcież, dusze spracowane,
-Pociechy są wam zgotowane,
-Tu wdzięcznie kwitnie życia kwiat!
+To odpoczniecie Bóg zgotował, ten pokój który wiecznie trwa;
+Przed wieki  On nas umiłował, przez Syna teraz niebo da.
+Baranek życie Swe darował, by nam ten pokój ofiarował;
+On wabi, woła wszystek świat: O, pójdźcie dusze spracowane,
+Pociechy są wam zgotowane, tu wiecznie kwitnie życia kwiat.
 
-3. Z wykrzykiwaniem mamy skosić Obfity plon niebieskich niw,
-Z radością snopy mamy znosić W on dzień radosnych Pańskich żniw.
-Wzdychanie, żałość przeminęły,
-Choroba, śmierć już koniec wzięły,
-W Swej czci ukaże się nasz Król!
-Zdziwią się oczy, zdumią uszy,
-Gdy wszystkie łzy nasz Pan osuszy,
-Łaskawie nasz ukoi ból.
+Z wykrzykiwaniem mamy skosić obfity plon niebieskich niw,
+Z radością snopy mamy znosić w on dzień radosnych Pańskich żniw.
+Wzdychanie ,żałość przeminęły, choroba, śmierć już koniec wzięły,
+W Swej czci ukaże się nasz Król! Zdziwią się oczy , zdumią uszy,
+Gdy wszystkie łzy nasz Pan osuszy, łaskawie nasz ukoi ból.
+                                                                                                                                                        J. S. Knuth
 `},
-{ numer: "SP562", tytul: "Będziem tu nad brzegiem czekać", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Będziem tu nad brzegiem czekać I nadzieje ciche snuć,
-Aż do brzegów, do niebieskich Szczęśnie nas przewiezie łódź.
+{ numer: "SP562", tytul: "Będziem tu nad brzegiem czekać", zrodlo: 'pielgrzym', rel: ["G255"], tekst: `
+d                                           C         G
+Będziemy tu nad brzegiem czekać
+d                        C       G
+I nadzieje ciche snuć,
+d                            C           G
+Aż dobije z nami wreszcie
+d                              C       G
+Do ojczyzny nasza łódź!
 
-Ref.: W blasku słońca, w Bożej chwale Promienieje wieczny gród;
+W blaskach słońca,w Bożej chwale
+Promienieje wieczny gród;
 O, porzućcie gorzkie żale,
-Wnet ojczysty ujrzym ląd!
+Wnet ojczysty ujrzymy ląd!
 
-2. Miłych braci już tak wielu Przeszło na ojczysty łan,
-I my wkrótce dopłyniemy W obiecany Kanaan.
+Miłych braci już tak wielu
+Przeszło na ojczysty łan
+I my wkrótce dopłyniemy
+W obiecany Kanaan.
 
-3. Wprawdzie ciemność już dokoła,
+Wprawdzie ciemność jest dokoła,
 Wiara nasza jeszcze mdła,
 Ale oto Zbawca woła,
 Aby za Nim rzesza szła.
 
-4. Gdy nas Jego trzyma ramię,
-Wejdziem śmiało w śmierci dół,
-Potem ujrzym kraj ojczysty,
+Gdy nas Jego trzyma ramię,
+Wejdźmy śmiało w śmierci dół,
+Potem ujrzeć kraj ojczysty,
 Gdzie Bóg skazę wszelką zdjął.
 
-5. Będziem czekać więc nad brzegiem I nadzieje ciche snuć,
-Aż do brzegów, do niebieskich Szczęśnie nas przewiezie łódź.
+Będziemy czekać więc nad brzegiem
+I nadzieje ciche snuć,
+Aż do brzegów, do niebieskich
+Już dobija nasza łódź.
 `},
 { numer: "SP563", tytul: "Jeszcze niewiele tylko cierpień, łez", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Jeszcze niewiele tylko cierpień, łez,
@@ -18742,33 +18715,42 @@ Wiecznego Króla wieczną wsławię czcią.
 Do domu mnie Jezusa ciągnie dłoń,
 To będzie święto, gdy powrócę Doń!
 `},
-{ numer: "SP564", tytul: "Brzmi radosna ta wieść", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Brzmi radosna ta wieść,
+{ numer: "SP564", tytul: "Brzmi radosna ta wieść", zrodlo: 'pielgrzym', rel: ["G198"], tekst: `
+                a
+Brzmi radosna ta wieść,
+         d                 a
 Że cudowny kraj jest,
+      G                              a
 Opisany przez Biblię tu nam.
+             a
 W kraju tym nie ma łez,
+              d               a
 W kraju tym złego kres,
+   G                                 a
 A każdy szczęśliwy jest tam.
-
-Ref.: Tam, gdzie cudny ten kraj,
+                 C
+Tam gdzie cudny ten kraj,
+               d                 a
 Wiecznie kwitnie tam maj,
+  F                                 G
 A burzy nie dojdzie tam huk.
+   a
 Ulice tam są,
+       d            a
 Od złota się lśnią;
+              G                            a
 Słońcem jego Sam wieczny Bóg.
 
-2. Tam nie więdnie liść drzew,
-Miły wiatru tchnie wiew,
-Złoty owoc uśmiecha się nam;
-Cudne harfy dla nas W ziemi pełnej tych kras,
-A każdy szczęśliwy jest tam.
+Tam nie więdnie liść drzew,Miły wiatru tchnie wiew,
+Złoty owoc uśmiecha się nam;Cudne harfy dla nas
+W ziemi pełnej tych kras,A każdy szczęśliwy jest tam
+    Tam gdzie cudny ten kraj...
 
-3. Tam ojcowski nasz dom,
-Boże dzieci w nim są,
-Jezus życiem, radością jest Sam.
-Wiecznej wiosny tu wiew.
-Uwielbiania brzmi śpiew,
-A każdy szczęśliwy jest tam.
+Tam ojcowski nasz dom,Boże dzieci w nim są,
+Jezus życiem, radością jest Sam.Wiecznej wiosny tu wiew.
+Uwielbienia brzmi śpiew,A każdy szczęśliwy jest tam.
+    Tam gdzie cudny ten kraj...
+                                                                                                             F.A.F. White
 `},
 { numer: "SP565", tytul: "Czy się zejdziem tam u rzeki", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Czy się zejdziem tam u rzeki,
@@ -18847,7 +18829,7 @@ Cierpliwie czekać będę,
 Aż błogość tę posiądę,
 Aż mnie zawołać chcesz: „Tam, tam do nieba śpiesz!”
 `},
-{ numer: "SP568", tytul: "Gdy się zakończą cierpienia i łzy", zrodlo: 'pielgrzym', rox: "134", werset: "Ap 21,4", tekst: `
+{ numer: "SP568", tytul: "Gdy się zakończą cierpienia i łzy", zrodlo: 'pielgrzym', rel: ["134", "G215"], werset: "Ap 21,4", tekst: `
 1. Gdy się zakończą cierpienia i łzy,	a E
 gdy Pan niebieskie otworzy mi drzwi,	E a
 wtedy Zbawiciel i On tylko Sam
@@ -18866,39 +18848,58 @@ miłych przyjaciół uścisnę ja dłoń
 A jednak Jezus i On tylko Sam
 będzie kochaniem najmilszym mi tam.
 `},
-{ numer: "SP569", tytul: "Jak będzie nam", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Jak będzie nam, gdy po skończonym boju,
-Ciężkim, ostatnim przewalczonym już,
+{ numer: "SP569", tytul: "Jak będzie nam", zrodlo: 'pielgrzym', rel: ["G35"], tekst: `
+ a                                           C
+Jak będzie nam, gdy po skończonym boju,
+G                                           a             G
+Ciężkim ,ostatnim przewalczonym już,
+                    a                                C
 Z obczyzny się przeniesiem do pokoju,
-Przez bramę wieczną do Ojczyzny dusz!
+         G                                      a          G
+Przez bramę wieczną ,do Ojczyzny dusz!
 Gdy resztę z naszych nóg strząśniemy pyłu,
 Z oblicza zetrzem pot ostatni raz,
-Gdy ujrzym to, co nieraz nas krzepiło I nową mocą napełniło nas.
-
-2. Jak będzie nam, gdy staniem tam oblani Jasnością wieczną niegasnących zórz,
-Gdzie, o rozkoszy, nic nas już nie zrani,
-I grzech i krzyż przestaną nękać już.
-Gdy Pan skinieniem wezwie nas prawicy,
-A my spokojni, nie znający trwóg,
-Staniemy przed Nim jako domownicy,
-I gdy nas jak Swe dzieci przyjmie Bóg.
-
-3. Jak będzie nam, gdy dusza wyzwolona W skrzydła uderzy, aby lecieć tam,
-Skąd Bóg wyciąga do niej Swe ramiona I chce ją wieść do Swego raju bram.
+Gdy ujrzym to, co nieraz nas krzepiło
+I nową mocą napełniło nas.
+   Jak będzie nam, gdy staniem tam oblani
+   Jasnością wieczną niegasnących zórz,
+   Gdzie ,o rozkoszy, nic nas już nie zrani,
+   I grzech ,i krzyż przestaną nękać już.
+   Gdy Pan skinieniem wezwie nas prawicy,
+   A my spokojni, nie znający trwóg,
+   Staniemy przed Nim jako domownicy,
+   I gdy nas jak Swe dzieci przyjmie Bóg.
+                  F                                       C
+Jak będzie nam, gdy dusza wyzwolona
+      G                                  a        G
+W skrzydła uderzy, aby lecieć tam,
+                     F                                  C
+Skąd Bóg wyciąga do niej Swe ramiona
+   G                                       E
+I chce ją wieść do Swego raju bram.
+                    a                                          C
 Gdy z ócz zasłona wszelka wreszcie spadnie,
+       G                                     a              G
 Jak przed blaskami słońca pierzcha zmrok;
-Kiedy widzenia zachwyt nas ogarnie I Boży tron olśniony ujrzy wzrok.
-
-4. Jak będzie nam, gdy głos usłyszym Pana: „Błogosławieni, pójdźcie, pójdźcie wraz!” I błyśnie ku nam Zbawcy twarz świetlana,
-Co kiedyś pełna była krwawych zmaz!
-Gdy w oczy spojrzym, niegdyś zapłakane Przez zatwardziałość serc, przez mnóstwo win;
-Gdy rany ujrzym, ach, dla nas zadane,
-Przez które nas odkupił Boży Syn!
-
-5. Jak będzie nam, — o, nie widziały oczy I nie słyszały uszy, jakich łask Wspaniałość wieczna w niebie nas otoczy,
+               a                                    C
+Kiedy widzenia zachwyt nas ogarnie
+   G                               E
+I Boży tron olśniony ujrzy wzrok.
+   Jak będzie nam, gdy głos usłyszym Pana:
+   „Błogosławieni, pójdźcie, pójdźcie wraz!”
+   I błyśnie ku nam Zbawcy twarz świetlana,
+   Co kiedyś pełna była krwawych zmaz!
+   Gdy w oczy spojrzym, niegdyś zapłakane
+   Przez zatwardziałość serc, przez mnóstwo win;
+   Gdy rany ujrzym, ach, dla nas zadane,
+   Przez które nas odkupił Boży Syn!
+Jak będzie nam ,-o nie widziały oczy
+I nie słyszały uszy, jakich łask
+Wspaniałość wieczna w niebie nas otoczy,
 Gdy wzgórz Syjonu cudny ujrzym blask.
-Więc w górę pnijmy się po stromej drodze I niech nie zraża nas pielgrzymki trud; Daj,
-Panie, stanąć utrudzonej nodze U jasnych, triumfalnych raju wrót!
+Więc w górę pnijmy się po stromej drodze I niech nie zraża nas pielgrzymki trud;
+Daj, Panie, stanąć utrudzonej nodze U jasnych, tryumfalnych raju wrót!
+                                                                                                                               K. J. F. Spitta
 `},
 { numer: "SP570", tytul: "Jam stęskniony", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Jam stęskniony, jam stęskniony,
@@ -18950,7 +18951,7 @@ O, jak słodka to nadzieja O wieczności w sercu tli;
 Dla mnie niebo się otwiera,
 Szata i korona lśni.
 `},
-{ numer: "SP572", tytul: "Już brzeg Jordanu w blasku zórz", zrodlo: 'pielgrzym', rox: "181", werset: "Iz 25,8", tekst: `
+{ numer: "SP572", tytul: "Już brzeg Jordanu w blasku zórz", zrodlo: 'pielgrzym', rel: ["181"], werset: "Iz 25,8", tekst: `
 Już brzeg Jordanu w blasku zórz jaśnieje z dala mi;      aCGFCG
 Szczęśliwa tam ojczyzna ma swą wspaniałością lśni.       aCGFCG
 
@@ -18967,7 +18968,7 @@ Gdzie wieczna wiosna, wieczny maj; tam myśli swoje ślę.
 Niedługo i ja będę mógł wejść tam gdzie nie ma łez,
 Na zawsze gdzie położył Pan cierpieniom wszelki kres.
 `},
-{ numer: "SP573", tytul: "Już jaśnieje z daleka nam kraj", zrodlo: 'pielgrzym', rox: "042", werset: "J 14,3", tekst: `
+{ numer: "SP573", tytul: "Już jaśnieje z daleka nam kraj", zrodlo: 'pielgrzym', rel: ["042"], werset: "J 14,3", tekst: `
 Już jaśnieje z daleka nam kraj;	C F
 Okiem wiary widzimy go tu,	C G
 Jezus wnet nam otworzy ten raj;	C F
@@ -19214,66 +19215,59 @@ Należeć doń — o jaki cud!
 I wspólnie iść padołem łez,
 Aż ziemskich bied nadejdzie kres.
 `},
-{ numer: "SP582", tytul: "Poznałem mieszkanie pokoju", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Poznałem mieszkanie pokoju,
-Błogości, miłości i chwał:
-Tam duszę przyjęto już moją,
-Gdy w słowie Zbawiciel mię zwał.
-
-2. O, wstąpże na drogę w te włości,
-Grzesznika z radością tam zwą,
-Tam przyjmie cię Książę miłości,
-Królewską obdarzy cię czcią.
-
-3. Poznałem mieszkanie pokoju,
-Niedola tam skończy się wnet,
-Tam nie masz upału, ni znoju,
-Ni burzy, ni bólu, ni bied.
-
-4. Poznałem mieszkanie pokoju,
-Tam nieprzeliczony jest lud,
-A wszyscy z wieńcami tam stoją,
-Nie słychać żałosnych tam nut.
-
-5. Poznałem mieszkanie pokoju;
-Tam Łazarz po trudach mógł dojść.
-Co w ciężkim skołatan był znoju,
-Jak zacny przychodzi tam gość.
-
-6. Poznałem mieszkanie pokoju,
-Tam niknie ból wszelki i trud;
-Choć droga tam wiedzie wśród boju,
-Z radością pośpieszę ja stąd.
+{ numer: "SP582", tytul: "Poznałem mieszkanie pokoju", zrodlo: 'pielgrzym', rel: ["G148"], tekst: `
+      E                                               A                             E
+Poznałem mieszkanie pokoju, błogości, miłości i chwał;
+         Fis                                        H
+Tam duszę przyjęto już moją, gdy w słowie Zbawiciel mnie zwał.
+     O, wstąpże na drogę w te włości, grzesznika z radością tam zwą.
+     Tam przyjmie  cię Książę miłości, królewską obdarzy cię czcią.
+Poznałem mieszkanie pokoju, niedola tam skończy się wnet,
+Tam nie masz upału, ni znoju, ni burzy , ni bólu, ni bied.
+      O, wstąpże na drogę…
+Poznałem mieszkanie pokoju, tam nieprzeliczony jest lud,
+A wszyscy z wieńcami tam stoją, nie słychać żałosnych tam nut.
+     O, wstąpże na drogę…
+Poznałem mieszkanie pokoju, tam Łazarz po trudach mógł dojść.
+Co w ciężkim skołatan był znoju, jak zacny przychodzi tam gość.
+     O, wstąpże na drogę….
+Poznałem mieszkanie pokoju, tam niknie ból, wszelki i trud;
+Choć droga tam wiedzie wśród boju, z radością pośpieszę ja stąd.
+     O, wstąpże na drogę….
 `},
-{ numer: "SP583", tytul: "Przychodźcie do Mnie! - woła Pan", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Przychodźcie do Mnie! — woła Pan — Ja ujmę waszą dłoń,
-Choć przyjdzie iść przez cierpień łan Stąd na niebieską błoń.
-Synowie ludzcy, pójdźcie wraz!
-Do odpocznienia wiodę was,
-Tam pląsa wybawionych zbór,
-Zwycięski śpiewa chór.
+{ numer: "SP583", tytul: "Przychodźcie do Mnie! - woła Pan", zrodlo: 'pielgrzym', rel: ["G149"], tekst: `
+a D  a D
 
-Ref.: O jak kosztowny los,
-Cudny los, szczęsny los,
-O jak kosztowny los W Jezusie spotkał nas!
+a                        D            a          D      F            G         a         E
+Przychodźcie do Mnie!- woła Pan- ja ujmę waszą dłoń,
+a                         D a                         D    F                   G          a       E
+Choć przyjdzie iść przez cierpień łan stąd na niebieską błoń.
+Synowie ludzcy, pójdźcie wraz! Do odpocznienia  wiodę was,
+Tam pląsa wybawionych zbór, zwycięski śpiewa chór.
 
-2. Posłuchaj, jak brzmi śpiewu ton Niebieskich, świętych dusz,
-Gdy grzesznik się przed Pana tron W pokucie zbliża już.
-Jezusa krew tam wielbią wciąż,
-Co czyni cuda wszerz i wzdłuż,
-I tę cudowną Bożą moc,
-Co spędza grzechu noc.
+             a                          G              F                          E
+     O, jak kosztowny los, cudny los, szczęsny los,
+                                      a     D a D
+     W Jezusie spotkał nas!
 
-3. Gdy Pan zawezwie mile Swych W tym ostatecznym dniu:
-O, pójdźcie do przybytków Mych,
-By żyć na wieki tu! — To będą usta pełne czci,
-A całe niebo chwałą brzmi,
-Że dziwne rzeczy Pan Bóg Sam Uczynił wszystkim nam.
-O jak kosztowny los,
-Cudny los, szczęsny los,
-O jak kosztowny los W Jezusie spotkał nas!
-Tam rzesze wybawionych dusz Do wiecznych gód zasiadły już,
-A z ust ich „alleluja” brzmi — Hymn dla Baranka czci.
+Posłuchaj jak brzmi śpiewu ton niebieskich świętych dusz,
+Gdy grzesznik się przed Pana tron w pokucie zbliża już
+Jezusa krew tam wielbią wciąż, co czyni cuda wszerz i wzdłuż,
+ I tę cudowną Bożą moc , co spędza grzechu noc.
+
+     O, jak kosztowny los…
+
+Gdy Pan zawezwie mile swych w tym ostatecznym dniu:
+O pójdźcie do przybytków Mych ,wyżyć na wieki tu!-
+-to będą usta pełne czci, a całe niebo chwałą brzmi,
+Że dziwne rzeczy Pan Bóg Sam uczynił wszystkim nam.
+
+     O, jak kosztowny los…
+
+Tam rzesze wybawionych dusz
+Do wiecznych gód zasiadły już
+A z ust ich alleluja brzmi-
+-hymn dla Baranka czci.
 `},
 { numer: "SP584", tytul: "Ujrzałem już w oddali", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Ujrzałem już w oddali Przecudnie lśniącą błoń,
@@ -19305,26 +19299,30 @@ W dzień sławny wyzwolenia W światłości staniem tam,
 Zanucim Panu pienia;
 [:Jak błogo będzie nam!:]
 `},
-{ numer: "SP585", tytul: "Wracamy w dom", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Wracamy w dom, w Ojcowski dom,
-Dziś może dojdziem jeszcze,
-Przeminą łzy, grzechowe sny,
-Cierpienia, bólu dreszcze.
+{ numer: "SP585", tytul: "Wracamy w dom", zrodlo: 'pielgrzym', rel: ["G152"], tekst: `
+a                                                                                               G
+Wracamy w dom, ojczysty dom, dziś może dojdziemy jeszcze,
+                                                      E                            a
+Przeminą łzy, grzechowe sny, cierpienia, bólu dreszcze.
 
-Ref.: Wracamy w dom,
-Dziś może dojdziem jeszcze,
-Tam nie ma łez,
-Minęły bólu dreszcze.
+     C                                                                    G
+     Wracamy w dom, dziś może dojdziemy jeszcze.
+     E                                                  a
+     Tam nie ma łez, minęły bólu dreszcze.
 
-2. U jasnych tam perłowych bram Przez błonia te słoneczne Popłynie śpiew, cudowny wiew I uwielbianie wieczne.
+U jasnych tam perłowych bram przez błonia te słoneczne
+Popłynie śpiew, cudowny wiew i uwielbienie wieczne.
 
-3. Tam bojów, łez i cierpień kres Na Boże czeka dzieci.
-W ojczysty gród do wiecznych gód Stęskniona dusza wzleci.
+     Wracamy w dom, dziś może….
 
-4. O bramo łask,
-Jak cudny blask!
-Ojczyzno ty wspaniała!
-Nadziejo dusz, na wieki już Złamana wroga strzała!
+Tam bojów ,łez i cierpień kres na Boże czeka dzieci.
+W ojczysty gród do wiecznych gód stęskniona dusza wzleci.
+     Wracamy w dom, dziś może…
+
+O bramo łask, jak cudny blask! Ojczyzno ty wspaniała!
+Nadziejo dusz, na wieki już złamana wroga strzała!
+
+     Wracamy w dom, dziś może…
 `},
 { numer: "SP586", tytul: "Wielem słyszał o mieście", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Wielem słyszał o mieście Salemie,
@@ -19409,22 +19407,32 @@ Gdy rzeczywistość tam zobaczę raz,
 Gdy będę mógł stać w odkupionych rzędzie,
 Gdzie Królem Chrystus jest po wszystek czas.
 `},
-{ numer: "SP589", tytul: "Za ojczyzną zatęskniła", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Za ojczyzną zatęskniła Spracowana dusza ma;
-Tam mnie czeka cisza miła,
-Radość tam bez końca trwa.
+{ numer: "SP589", tytul: "Za ojczyzną zatęskniła", zrodlo: 'pielgrzym', rel: ["G222"], tekst: `
+ Za ojczyzną zatęskniła,                   e a
+ Spracowana dusza ma.                    e H7
+		 Tam mnie czeka cisza miła,            e a
+ Radość tam bez końca trwa.            e H7 e
 
-Ref.: Z obcych krajów do ojczystych,
-Do ojczyzny śpieszyć chcę,
-Gdzie w promieniach gwiazd złocistych Bramy niebios błyszczą się.
+ref.: Z obcych krajów do ojczystych
+    Do ojczyzny spieszyć chcę
+    Gdzie w promieniach gwiazd złocistych
+    Bramy niebios błyszcza się
 
-2. W mej ojczyźnie pokój wieczny,
-Pokój, którym gardzi świat,
-Nawet Seraf go słoneczny W hymnach swoich wielbi rad.
+2. W mej ojczyźnie, pokój wieczny,
+ Pokój którym gardzi świat.
+ Nawet Seraf go słoneczny,
+ W hymnach swoich wielbi rad.
 
-3. W tej ojczyźnie radość czysta,
-Nikt nie może zgłębić jej,
-Bez cierpienia, wiekuista — Tak, jak wieczny Dawca jej.
+ref.: Z obcych krajów do ojczystych…
+
+3. W tej ojczyźnie, radość czysta,
+ Nikt nie może zgłębić jej.
+ Bez cierpienia, wiekuista
+ Tak jak wieczny dawca jej.
+
+ref.: Z obcych krajów do ojczystych…
+
+                                                                                  R. F. Magenau
 `},
 { numer: "SP590", tytul: "O Ojcze, Synu, Duchu Święty", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O Ojcze, Synu,
@@ -19509,45 +19517,43 @@ Bym nie poniósł szkody z tego,
 Niech przez tę pamiątkę Twoją Zgłębię Twej miłości zdroje,
 Bym u Twego stołu w niebie Moje miejsce miał przez Ciebie!
 `},
-{ numer: "SP593", tytul: "Owieczką jam Jezusa", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Owieczką jam Jezusa,
-On dobry Pasterz mój.
-Uwielbia Go ma dusza,
-Bo dał mi żywot Swój.
-On za mnie niósł cierpienie,
-Na krzyżu srogą śmierć.
+{ numer: "SP593", tytul: "Owieczką jam Jezusa", zrodlo: 'pielgrzym', rel: ["G207"], tekst: `
+E                     A           H                   E
+Owieczką jam Jezusa, On dobry pasterz mój,
+                         A              H                 E
+uwielbia Go ma dusza, bo dał mi żywot Swój,
+                                  A              H                  E
+On za mnie niósł cierpienie, na krzyżu srogą śmierć,
+                                   A
 Swej przelał krwi strumienie,
-[:By dług mych grzechów znieść.:]
+    H                             E
+By dług mych grzechów znieść  ,
+    A               H             E
+by dług mych grzechów znieść.
 
-2. Owieczką jam Jezusa,
-On dobry Pasterz mój.
-Moc grzechu mnie nie trwoży,
-Bo w Nim mam życia zdrój.
-Oczyścił mnie z wszystkiego Przez moc Swej świętej krwi,
-Bym wolny tu od złego [:Otworzył prawdzie drzwi.:]
+Owieczką jam Jezusa, On dobry pasterz mój,
+ moc grzechu mnie nie trwoży, bo w Nim mam życia zdrój.
+Oczyścił mię z wszystkiego przez moc Swej świętej krwi,
+Bym wolny tu od złego,
+Otworzył prawdzie drzwi:/
 
-3. Owieczką jam Jezusa,
-On dobry Pasterz mój.
-Na znak przymierza Swego,
-Nim śmierci poniósł znój,
-Chleb, wino błogosławił,
-Wziął je i uczniom dał.
-Tak śmierć im Swą objawił,
-[:Że w niej ich życia dział.:]
+Owieczką jam Jezusa, On dobry pasterz mój,
+Na znak przymierza Swego, nim śmierci poniósł znój,
+Chleb , wino błogosławił, wziął je i uczniom dał,
+Tak śmierć im Swą obiawił,
+Że w niej ich życia dział:/
 
-4. Owieczką jam Jezusa,
-On dobry Pasterz mój.
-W Nim dusza, choć strwożona,
-Ma odpoczynek swój.
+Owieczką jam Jezusa, On dobry pasterz mój,
+W Nim dusza choć strwożona, ma odpoczynek swój.
 On duszę mą napawa Miłości winem Swym,
-Chleb żywy jej podawa [:I wiedzie w świecie złym.:]
+Chleb żywy jej podawa
+I wiedzie w świecie złym:/
 
-5. Owieczką jam Jezusa,
-On dobry Pasterz mój.
-W Nim mam ja pokrzepienie I żywej wody zdrój.
-Na pasze wciąż zielone,
-Na żyzne błonia Sam Prowadzi moją duszę,
-[:Da wieczny pokój tam.:]
+Owieczką jam Jezusa, On dobry pasterz mój,
+W Nim mam ja pokrzepienie i żywej wody zdrój.
+Na pasze wciąż zielone, na żyzne błonia Sam
+Prowadzi moją duszę,
+Da wieczny pokój tam:/
 `},
 { numer: "SP594", tytul: "O Jezu, oto bracia Twoi", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O Jezu, oto bracia Twoi,
@@ -19566,43 +19572,42 @@ Ty prowadź je na żyzne pasze,
 Swym chlebem je i winem syć,
 By nasze z Tobą się przymierze Wzmocniło, bym urośli w wierze!
 `},
-{ numer: "SP595", tytul: "Serce pójdź w cierpieniu Pana", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Serce, pójdź, w cierpieniu Pana Jest dla ciebie studnia dana;
-Tu uśmierzysz głód, pragnienie,
-We krwi Jego twe zbawienie.
-Że posiadam Zbawiciela,
-Który dziś mi się udziela Z Swą zasługą i z Swym strojem,
-To radością duszy mojej.
+{ numer: "SP595", tytul: "Serce pójdź w cierpieniu Pana", zrodlo: 'pielgrzym', rel: ["G74"], tekst: `
+Serce pójdź, w cierpieniu Pana jest dla ciebie studnia dana;               a   e a
+Tu uśmierzysz głód,  pragnienie, we krwi Jego twe zbawienie.          a   e a
+Że posiadam Zbawiciela, który dziś mi się udziela                             e a e a
+Z Swą zasługą i Swym strojem, to radością duszy mojej.                   e a e a
+     On naprawdę co dzień moim jest, gdy pod krwią Jego stoję,
+     On w pielgrzymce mej do nieba daje co dzień duszy chleba.
+     Ja posiadam Zbawiciela; źródłem mego On wesela
+     I nic więcej nie chcę wiedzieć, tylko u stóp Jego siedzieć.
+Pragnę z głębi serca mego łamać chleb u stołu Jego,
+Tu Go dusza spożyć może, tu w pamięci swej to złożę,
+Że posiadam Zbawiciela, duszy Oswobodziciela;
+Jego krzyż i zmartwychwstanie mą własnością pozostanie.
+     Błogosławiona Miłości, żeś Ty w Swojej mię wierności
+     Z wszelkich zwątpień uwolniła, kiedy ciemność mię okryła;
+     Ja posiadam Zbawiciela który w śmierci się udziela
+     I w najgłębszą otchłań nocy wszedł, mię wyrwać z grzechu mocy.
+Gdyby mię coś trwożyć chciało, gdyby czegoś brakowało,
+Czy w pokusie, czy w chorobie, chcę to uświadomić sobie
+Że mam Zbawiciela z sobą od kołyski aż do grobu,
+Aż do tronu Jego chwały, gdzie brzmi wiecznie hymn wspaniały.
+                                                                                                                                                        E. G. Woltersdorf
 
-2. On naprawdę co dzień moim Jest, gdy pod krwią Jego stoję,
-On w pielgrzymce mej do nieba Daje codzień duszy chleba.
-Ja posiadam Zbawiciela;
-Źródłem mego On wesela,
-I nic więcej nie chcę wiedzieć,
-Tylko u stóp Jego siedzieć.
-
-3. Pragnę z głębi serca mego Łamać chleb u stołu Jego,
-Tu Go dusza spożyć może,
-Tu w pamięci swej to złożę,
-Że posiadam Zbawiciela,
-Duszy Oswobodziciela;
-Jego krzyż i zmartwychwstanie Mą własnością pozostanie.
-
-4. Błogosławiona Miłości,
-Żeś Ty w Swojej mię wierności Z wszelkich zwątpień uwolniła,
-Kiedy ciemność mię okryła;
-Ja posiadam Zbawiciela,
-Który w śmierci się udziela I w najgłębszą otchłań nocy Wszedł, mię wyrwać z grzechu mocy.
-
-5. Gdyby mię coś trwożyć chciało,
-Gdyby czegoś brakowało,
-Czy w pokusie, czy w chorobie,
-Chcę to uświadomić sobie,
-Że mam Zbawiciela z sobą Od kołyski aż do grobu,
-Aż do tronu Jego chwały,
-Gdzie brzmi wiecznie hymn wspaniały.
+Słuchajcie
+Pójdźcie, o bracia i słów słuchajcie, których treść pokrzepi was,       e  H7
+Na świat cały je rozgłaszajcie: Jezus ma moc zbawić nas!                  e  a  e H7  e
+     Choć jako szkarłat są grzechy wasze, chociaż w was jest pełno skaz
+     Niechaj piekło zbyt was nie straszy: Jezus ma moc zbawić nas!
+Kiedy świat zdradny  was mamić będzie, i pokusy przyjdzie czas
+Pamiętajcie zawsze i wszędzie: Jezus ma moc zbawić nas!
+     W smutku godzinie i w serc żałobie krwawe łzy otrzecie wraz,
+     Kiedy prawdę wspomnicie sobie: Jezus ma moc zbawić nas!
+Także w ostatniej żywota chwili, nim was skryje grobu głaz,
+Pewność z góry, niech was posili, Jezus ma moc zbawić nas!                      nn
 `},
-{ numer: "SP596", tytul: "Baranku nasz!", zrodlo: 'pielgrzym', rox: "122", werset: "Ap 5,9", tekst: `
+{ numer: "SP596", tytul: "Baranku nasz!", zrodlo: 'pielgrzym', rel: ["122", "G274"], werset: "Ap 5,9", tekst: `
 Baranku nasz !                					                          a
 Twe rzesze wielbią ciebie wraz, czy w dzień czy w noc        CdEa
 W miłości twej                                               a
@@ -19717,7 +19722,7 @@ Krwią Jezusa zmyci, bielsi ponad śnieg.
 Tą ufnością mocni, nućmy wdzięczny śpiew:
 Zbawia nas Chrystusa droga, święta krew.
 `},
-{ numer: "SP600", tytul: "Czyś słyszał, że Kościół jest żywy", zrodlo: 'pielgrzym', rox: "191", werset: "1P 2,5", tekst: `
+{ numer: "SP600", tytul: "Czyś słyszał, że Kościół jest żywy", zrodlo: 'pielgrzym', rel: ["191"], werset: "1P 2,5", tekst: `
        G                    D D7              G G7
 Czyś słyszał, że Kościół jest żywy, gdzie Chrystus kapłanem jest sam,
        G             C  G G7              D D7
@@ -19737,7 +19742,7 @@ gdzie dary Swe w sposób cudowny, Bóg Święty wybranym swym da?
 Czyś słyszał, że Kościół jest żywy, że miłość zasadą jest tam,
 gdzie ludzie to bracia prawdziwi, a głową i ojcem - Bóg sam?
 `},
-{ numer: "SP601", tytul: "Jako pasterz dobry, Panie", zrodlo: 'pielgrzym', rox: "172", werset: "Ps 23,1-2", tekst: `
+{ numer: "SP601", tytul: "Jako pasterz dobry, Panie", zrodlo: 'pielgrzym', rel: ["172", "G36"], werset: "Ps 23,1-2", tekst: `
 1. Jako pasterz dobry, Panie, zawitałeś pośród nas.              DGAD
 W radość hojny, w zmiłowanie, będziesz trzodę Swoją pasł.        DGAD
 
@@ -19831,7 +19836,7 @@ Racz nas z nich wybawić!
 Żyć w Twej społeczności,
 Za Tobą iść pragniemy I służyć w miłości.
 `},
-{ numer: "SP606", tytul: "Jaśnieje wewnętrzne wszech chrześcijan życie", zrodlo: 'pielgrzym', rox: "165", werset: "Kol 3,4", tekst: `
+{ numer: "SP606", tytul: "Jaśnieje wewnętrzne wszech chrześcijan życie", zrodlo: 'pielgrzym', rel: ["165"], werset: "Kol 3,4", tekst: `
 1. Jaśnieje wewnętrzne wszech chrześcijan życie,    DGAD
 Choć słońca na zewnątrz opalił ich żar;       		    ADGDAD
 Czym Władca niebieski obdarzył ich skrycie, 		      DGAD
@@ -20040,7 +20045,7 @@ Pod Chrystusa krzyż nas wiedź!
 Jezus Chrystus Panem!
 Cześć i chwałę niechaj ma On, co był i wiecznie trwa!
 `},
-{ numer: "SP615", tytul: "Pan Bóg jest obecny!", zrodlo: 'pielgrzym', rox: "012", werset: "Iz 6,3", tekst: `
+{ numer: "SP615", tytul: "Pan Bóg jest obecny!", zrodlo: 'pielgrzym', rel: ["012"], werset: "Iz 6,3", tekst: `
 Pan Bóg jest obecny! Pokłon Mu oddajmy, 		         G D e H7
 kornie Jego wysławiajmy!				         C G D7 G (D)
 Wpośród nas Wszechświęty, serca zamilknijcie,		         G D e H7
@@ -20077,32 +20082,22 @@ mieszkanie! Racz się Sam uwielbić we mnie święty Boże! Do stóp Twoich się
 położę. Wszędzie gdzie znajdę się, niech spostrzegam Ciebie, Boże, Ojcze w
 niebie!
 `},
-{ numer: "SP616", tytul: "Tu miejsca dość", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Tu miejsca dość!
-Niepełny jeszcze dom,
-Nieobsadzony stół,
-Otwarte drzwi!
-Spraszajcie nędznych tłum,
-Spraszajcie z miast i siół!
-Zbierajcie chromych, opuszczonych,
-Brzemieniem grzechu obciążonych!
-[:Tu miejsca dość!:]
+{ numer: "SP616", tytul: "Tu miejsca dość", zrodlo: 'pielgrzym', rel: ["G276"], tekst: `
+      e          G         a                         e
+Tu miejsca dość ! Niepełny jeszcze dom,
+              G                 a          H7
+Nieobsadzony stół, Otwarte drzwi!
+        e                      G             a                        e
+Spraszajcie nędzny tłum, Spraszajcie z miast i siół
+                   G                  a
+Zbierajcie chromych opuszczonych,
+       C                            D                        e                         H7
+Brzemieniem grzechu obciążonych [: Tu miejsca dość:] x 4
 
-2. Jest jeszcze czas!
-Miłości pełna wieść Pod twój przychodzi dach, Więc wstań!
-Więc wstań I śpiesz swe życie nieść W ten wybawienia gmach,
-Boć jeszcze nie zamknięte wrota,
-Nie minął jeszcze czas żywota.
-[:Jest jeszcze czas!:]
+    Jest jeszcze czas! Miłości pełna wieść pod twój przychodzi dach, Więc wstań ! więc wstań i spiesz swe życie nieść, w ten wybawienia gmach, Boć jeszcze nie zamknięte wrota. Nie minął jeszcze czas żywota. [Jest jeszcze czas!] x4
 
-3. Najwyższy czas!
-Godziny prędko mkną,
-Już północ bije z wież!
-A z tamtych stron Weselne blaski lśnią!
-Drużyno, lampy bierz!
-Już Oblubieńca widać z dali;
-Niech każda lampę swą zapali!
-[:Najwyższy czas!:]
+     Najwyższy czas! Godziny prędko mkną, Już północ bije z wież ! A z tamtych stron, weselne blaski lśnią! Drużyno lampy bierz !Już Oblubieńca widać z dali, niech każda lampę swą zapali. [:Najwyższy czas!:] x4
+                                                                                                                              E. G. Woltersdorf
 `},
 { numer: "SP617", tytul: "Przyjdżże do nas, blasku chwały", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Przyjdżże do nas, blasku chwały,
@@ -20149,54 +20144,40 @@ Nie podmyje skały tej Wściekłych mórz głębina.
 Kiedy cierpień przyjdzie cień,
 Wtedy wieczność jasny dzień [:W nas niech rozpoczyna.:]
 `},
-{ numer: "SP619", tytul: "Serca razem połączone", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Serca razem połączone Jezus spaja Duchem Swym;
-Niech miłością rozpalone Modłów Go ogarną tchem.
-Jezus głową, my członkami,
-Słońcem On, odblaskiem my;
-Jezus mistrzem, my sługami,
-Jego miłość w nas się tli.
-
-2. Pójdźcie, pójdźcie, łaski dzieci,
-Wzmocnić swą społeczność znów!
-Niech to święty zapał nieci Do pełnienia Wodza słów.
-Gdy zaś łańcuch się rozrywa,
-Gdy nam brak miłości sił,
-Niechaj ufnie każdy wzywa,
-Aby znów spojony był.
-
-3. O głębokie łaski morze!
-My możemy wejrzeć doń,
-Wejrzeć w święte serce Boże,
-W tę miłości czystą toń. Bóg,
-Stworzyciel wszego ducha,
-Niezgłębionych cudów cud,
-Modłów naszych chętnie słucha,
-Bośmy Jego święty lud.
-
-4. Połącz silnie, Jezu miły,
-Rzesze poświęcone Ci,
-By tak szczerze Ci służyły,
-Jakeś Ojcu służył Ty.
-Jak Ty się spoiłeś z nimi,
-Tak je razem silnie zwiąż,
-By świadczyły dary swymi Wierną miłość sobie wciąż.
-
-5. Tyś,
-Miłości, przykazała,
-Że miłością mamy żyć,
-Niech więc dusza ogniem pała,
-Zawsze życiem Swym ją syć!
-Zapal naszych serc świątynię,
-Żeby każdy poznać mógł,
-Że prawdziwa miłość płynie Z Twej miłości żywych strug.
-
-6. Jakoś z Ojcem złączon, Panie,
-Ty nas wybawionych spój!
-Niechaj z dala nie zostanie Ani jeden członek Twój;
-Niech jedynie Twą miłością Serca nasze świecić chcą!
-Tak rozpozna świat z łatwością,
-Żeśmy są drużyną Twą.
+{ numer: "SP619", tytul: "Serca razem połączone", zrodlo: 'pielgrzym', rel: ["G109"], tekst: `
+            a                 C                          d                     a
+Serca razem połączone w Bogu pokój znaleźć chcą;
+              a                        C                           d                         a
+Miłość swą, rozpłomienione, niech ku Zbawcy w górę ślą.
+           C                    G                              d                                 a
+Jezus głową, my członkami, światłem On, w nas odblask lśni;
+              C                            G                        d                      a
+On jest Mistrzem ,my uczniami, On jest nasz ,a Jego- my.
+     Pójdźcie dzieci łaski, pójdźcie, którzyście w przybytku tym.
+     Wierną miłość Mu ślubujcie, wznówcie swe przymierze z Nim.
+     Gdy miłości łańcuch słaby, gdy wam brak stałości, sił,
+     Proście Mistrza o to , aby przezeń znów wzmocniony był.
+Dokładajcie więc starania, by miłować braci swych;
+Niechaj nikt się z was nie wzbrania, by swe życie dać za nich.
+Tak nas Pan miłował wiernie, przelewając Swoją krew;
+Jakże boli Go niezmiernie, gdy was, braci, dzieli gniew.
+     Alleluja jak głęboka i jak wielka łaska ta;
+     Nieudolne nasze okop w serce Boże spojrzeć ma!
+     Wszystkich duchów Ojciec prawy, niezgłębionych cudów cud,
+     Niewidzialny Mistrz łaskawy zszedł, by Go wyczuwał lud.
+Zjednocz, Przyjacielu miły, Tych, co się Twoimi zwą;
+Niech się łączą bratnie siły, aby pełnić wolę Twą.
+Niech nas szczera prawda spoi. Tyś nią jest w istocie Swej;
+Świętą jaśnią chwały Swojej życie nam rozświetlić chciej.
+     Tyś, Miłości ,przykazała miłość pełniąc w wierze trwać.
+     Dusza jednak tak ospała; Chciej w nas nowe życie wlać.
+      Zapal wszystkich serc płomienie, aby świat ten widział wciąż,
+     Żeśmy jedno pokolenie, zgodne jako jeden mąż.
+Jak Ty z Ojcem zjednoczony, tak i nas zjednoczyć chciej,
+By się nie czuł zagubiony nikt, kto jest z owczarni Twej.
+Niech jedynie Twą miłością serca nasze świecić chcą;
+Wtedy pozna świat z łatwością, żeśmy uczniów rzeszą Twą.
+                                                                                                                N.L. Zinzendorf
 `},
 { numer: "SP620", tytul: "Toruj Jezu", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Toruj, Jezu,
@@ -20768,7 +20749,7 @@ By miłość ich nie stygła [:Do Ciebie, strzeż!:]
 3. Ich każdą życia drogę Błogosław Sam,
 Po wąskiej ścieżce nogę [:Zaprowadź tam,:] Gdzie pokój wieczny płynie Po trudach już I wszelka trwoga zginie [:Wśród rajskich zórz!:]
 `},
-{ numer: "SP648", tytul: "Dość mam, dosyć tego świata", zrodlo: 'pielgrzym', akordy: false, tekst: `
+{ numer: "SP648", tytul: "Dość mam, dosyć tego świata", zrodlo: 'pielgrzym', rel: ["G4"], akordy: false, tekst: `
 1. Dość mam, dosyć tego świata,
 Chcę u Boga wiecznie być;
 Tam spokojne będą lata,
@@ -20860,35 +20841,20 @@ A gdy nadejdzie me skonanie,
 Już bojaźni nie uczuję,
 Bo mi w niebie da byt błogi Ten mój żywy Jezus drogi.
 `},
-{ numer: "SP651", tytul: "Gdzie duszy ojczyzna, jej pokój, jej raj?", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Gdzie duszy ojczyzna, jej pokój, jej raj?
-Gdzie życzeń, nadziei spełnionych jest kraj?
-Nie może przytułku pewnego dać świat,
-Boć pełno w nim grzechów i pokus i zdrad.
-Nie, nie, nie, nie!
-To żaden kłam:
-Mej duszy ojczyzna w niebiesiech jest tam!
-
-2. Więc opuść tę ziemię, do nieba się wzbij,
-Do cudnej ojczyzny już serce swe ślij!
-Twej duszy ojczyzna, gdzie Boski jest tron,
-Jeruzalem wieczne, nadziemskich tych stron!
-Tam jest, tam jest Niebieski kraj,
-Co sercu i duszy da spokój i raj!
-
-3. Jak błogo w pokoju u Pana tam być,
-Gdzie śmierci, łez nie ma, jak błogo z Nim żyć!
-Tam harfy aniołów niebieskich w głos brzmią,
-Przywitać cię, duszo, gotowe już są.
-Błogi, błogi Pokój jest tam,
-Na łonie Twym, Zbawco,
-Ty dajesz go Sam!
-
-4. Przy wszystkim zamęcie, wśród skargi i łez Mój Zbawco, tak dobrze mi z Tobą tu jest,
-Lecz choć jako w domu wśród Twych czuję się,
-To jednak wraz z nimi w Twój dom ciągnie mię.
-Ach, tam, ach, tam Do domu, tam!
-Więc przyjdź, o mój Zbawco, i zabierz mię Sam!
+{ numer: "SP651", tytul: "Gdzie duszy ojczyzna, jej pokój, jej raj?", zrodlo: 'pielgrzym', rel: ["G63"], tekst: `
+F  B  C
+Gdzie duszy ojczyzna, jej pokój, jej raj? Gdzie życzeń, nadziei spełnionych jest kraj?
+Nie może przytułku pewnego dać świat, Boć pełno w nim grzechów i pokus zdrad.
+     Nie, nie! To żaden kłam: Mej duszy ojczyzna w niebiesiech jest tam!! /2
+Więc opuść tę ziemię, do nieba się wzbij, do cudnej ojczyzny już serce swe ślij!
+Twej duszy ojczyzna, gdzie Boski jest tron, Jeruzalem wieczne, nadziemskich tych stron!
+     Tam jest, tam jest Niebieski kraj, co sercu i duszy da pokój i raj! /2
+Jak błogo w pokoju u Pana tam być, gdzie śmierci, łez nie ma, jak błogo z Nim żyć!
+Tam harfy aniołów niebieskich w głos brzmią, przywitać cię, duszo gotowe już są.
+       Błogi, błogi pokój jest tam, na łonie Twym Zbawco Ty dajesz Go sam!
+Przy wszystkim zamęcie, wśród skargi i łez, mój Zbawco, tak dobrze mi z Tobą tu jest,
+Lecz choć jako w domu wśród Twych czuję się, to jednak wraz z nimi w Twój dom ciągnie mnie.
+        Ach, tam, ach, tam do domu, tam! Więc przyjdź, o mój Zbawco, i zabierz mię Sam!
 `},
 { numer: "SP652", tytul: "O, ja wiem w kogo wierzę", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O, wiem ja, w kogo wierzę,
@@ -20930,51 +20896,63 @@ Wielkie uciski, gorycz i krzyż Niosą koronę z niebieskich wyż.
 Powrót z wygnania do Ojca rąk.
 Po śmierci życie, życie wśród chwał, — To odkupionych wspaniały dział.
 `},
-{ numer: "SP654", tytul: "W górze, powyżej gwiazd", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. W górze, powyżej gwiazd Miasto prześliczne znam,
-[:Błogie mieszkanie:] Jezus gotuje tam.
+{ numer: "SP654", tytul: "W górze, powyżej gwiazd", zrodlo: 'pielgrzym', rel: ["G46"], tekst: `
+ a                  d          a         G                                a
+W górze powyżej gwiazd miasto prześliczne znam,
+ C                             G                                d                 a
+ /Błogie mieszkanie, błogie mieszkanie Jezus gotuje tam/x2
 
-2. Pierzchła ponura noc,
-Jasnym spłoszona dniem,
-[:Grzech nie zamąci:] Pląsów radosnych w nim.
-
-3. Ustał tam płacz i jęk,
-Nie ma bolesnych łkań,
-[:Tam odpoczynek,:] Śmierci spłacona dań.
-
-4. Miłych nie zrani serc Tam rozłączenia ból,
-[:Bo żyją wiecznie:] Wśród błogich, rajskich pól.
-
-5. Kto mnie zawiedzie, kto,
-W ten przeradosny świat,
-[:Gdzie nieprawości:] Już nie znasz, ani wad?
-
-6. Kto zaprowadzi mnie Do tych perłowych bram?
-[:Może to tylko:] Jezus uczynić Sam.
+ Pierzchła ponura noc, jasnym spłoszona dniem;
+      Grzech nie zamąci , grzech nie zamąci
+      Pląsów radosnych w nim.
+Ustał tam płacz i jęk, nie ma bolesnych łkań,
+    Tam odpoczynek, tam odpoczynek
+    Śmierci spłacona dań.
+Miłych nie zrani serc tam rozłączenia ból,
+     Bo żyją wiecznie, bo żyją wiecznie
+     Wśród błogich rajskich pól.
+Kto mnie zawiedzie kto,  w ten przeradosny świat,
+    Gdzie nieprawości,  gdzie nieprawości
+    Już nie masz, ani wad?
+ Kto zaprowadzi mnie do tych perłowych bram?
+      Może to tylko, może to tylko
+     Jezus uczynić Sam.
 `},
-{ numer: "SP655", tytul: "Raz skończy się dźwięk zwykłych pień", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Raz skończy się dźwięk zwykłych pień I struny pękną, przyjdzie noc;
-Lecz błogo mi — za krótki dzień Mnie wzbudzi Króla wieczna moc.
+{ numer: "SP655", tytul: "Raz skończy się dźwięk zwykłych pień", zrodlo: 'pielgrzym', rel: ["G47"], tekst: `
+C                         G                            C
+ Raz skończy się dźwięk zwykłych pień
+    C            F          D               G
+    I struny pękną, przyjdzie noc;
+    C                        G              C
+    Lecz błogo mi- za krotki dzień
+     C                      F       G             C
+    Mnie wzbudzi Króla wieczna moc.
 
-Ref.: [:Tam zabrzmi psalm:
-Spełniło się!
-Jedynie łaska zbawia mię!:]
+              C                                                 G
+    Ref.  Tam zabrzmi psalm: Spełniło się!
+     G                                   C
+     Jedynie łaska zbawia mię!
+     C                                                 G
+     Tam zabrzmi psalm: Spełniło się!
+     G           F         G          C
+     Jedynie łaska zbawia mię!
 
-2. Raz schyli się me ciało w proch — Ja nie wiem gdzie, i nie wiem dnia,
-Lecz pewnym jest, że Jezus — Bóg Dla mnie tam w górze miejsce ma.
-
-3. Raz — może tak u schyłku dnia I mnie doleci Pański zew: „Chodź, pracę skończ, dziecino ma,
-By spocząć już wśród rajskich drzew!”
-
-4. Raz i mnie Pan otworzy drzwi, — Tej chwili cicho czekać chcę;
-Ma lampa płonie, radość lśni, że dusza z Nim połączy się!
-
-5. Raz przyjdzie koniec i twych dni. — Czy myślisz nań?
-O, pilnie bacz!
-Czy światłość świecić będzie ci?
-Czy łaskę masz — czy czeka płacz?
-[:Więc szukaj Pana w dzień i w noc;
-On Zbawca twój i wierny Wódz.:]
+Raz schyli się me ciało proch-
+    Ja nie wiem gdzie, i nie wiem dnia,
+    Lecz pewnym jest, że Jezus –Bóg
+    Dla mnie tam w górze miejsce ma.
+      Ref.  Tam zabrzmi …
+ Raz –może tak u schyłku dnia
+    I mnie doleci Pański zew:
+    Chodź, pracę skończ, dziecino ma,
+    By spocząć już wśród rajskich drzew!
+Ref.  Tam zabrzmi ...
+Raz i mnie Pan otworzy drzwi,
+    Tej chwili cicho czekać chcę;
+    Ma lampa płonie, radość lśni,
+    Że dusza z Nim połączy się!
+ Ref.  Tam zabrzmi ...
+                                                                                    F. J. Crosby
 `},
 { numer: "SP656", tytul: "Spoczniesz sobie po pielgrzymce", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Spoczniesz sobie po pielgrzymce,
@@ -21049,27 +21027,27 @@ Tam w szaty białe wierni przybrani Do wiecznej chwały będą wezwani.
 Stój tylko w wierze i bojuj stale,
 Bóg ci koronę da w Swojej chwale.
 `},
-{ numer: "SP659", tytul: "Już słoneczko jasne pola ozłociło", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Już słoneczko jasne pola ozłociło,
+{ numer: "SP659", tytul: "Już słoneczko jasne pola ozłociło", zrodlo: 'pielgrzym', rel: ["G40"], tekst: `
+a                        E             a E a
+Już słoneczko jasne pola ozłociło,
+            C                           G                  C G C
 Lecz jaśniejsze w sercu słońce zagościło.
+          G                                                        a E a
 Na zielonych łąkach błyszczy w słońcu rosa;
-Gdy mam Ciebie,
-Jezu, w sercu lśnią niebiosa.
-
-2. Za Tobą spoziera tęsknie moje oko,
-Grzechy mię bez Ciebie wtrącą w noc głęboką.
-Kwiatek do kwiateczka chciwie się nachyla,
-W Twojej społeczności piękna każda chwila.
-
-3. Już ogarnia pola święta, ranna cisza;
+                  a                        E                      a E a
+Gdy mam Ciebie, Jezu w sercu lśnią niebiosa.
+     Za Tobą spoziera tęsknie moje oko,
+     Grzechy mię bez Ciebie wtrącą w noc głęboką.
+     Kwiatek do kwiateczka chciwie się nachyla;
+     W Twojej społeczności piękna każda chwila.
+Już ogarnia pola święta ,ranna cisza;
 Pokój, który dajesz, wszelką myśl przewyższa.
 Pędzą już pasterze na pastwiska stada;
 Z Tobą, mój Pasterzu, dusza pójdzie rada.
-
-4. Nieraz w gęstych chmurach słońca blaski gasną;
-O, niech Twe promienie wciąż mi świecą jasno.
-Przebudź, me słoneczko, duszę mą zaspaną,
-By mnie obudziło w niebie wieczne rano.
+     Nieraz w gęstych chmurach słońca blaski gasną;
+     O ,niech Twe promienie wciąż mi świecą jasno,
+     Przebodź, me słoneczko, duszę mą zaspaną,
+     By mnie obudziło w niebie wieczne rano
 `},
 { numer: "SP660", tytul: "Kiedy ranne wstają zorze", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Kiedy ranne wstają zorze,
@@ -21168,23 +21146,41 @@ Składamy Tobie serca nasze złe, — W pokorze szczerej otwieramy Ci Podwoje du
 Lecz gdy przechodzisz, słyszym cichy głos,
 A wtedy głowy swe schylamy w proch.
 `},
-{ numer: "SP664", tytul: "Gdy wieczorem gwiazdki płoną", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Gdy wieczorem gwiazdki płoną Na wysokim niebios tle,
-Zda się, że aniołów grono Duszę mą do nieba zwie.
+{ numer: "SP664", tytul: "Gdy wieczorem gwiazdki płoną", zrodlo: 'pielgrzym', rel: ["G273"], tekst: `
+               d                         g
+ Gdy wieczorem gwiazdy płoną
+            A                    d
+ Na wysokim niebios tle,
+  d                               g
+ Zda się, że aniołów grono
+            A
+ Duszę mą do nieba zwie.
+             F                     C
 Tęskne wtedy z serca płyną,
+             g                        d
 Tęskne myśli w niebios tło,
+d                                     g
 Gdzie w ojczyźnie bóle giną,
+         A                       d
 Łzy tęsknoty prędko schną.
 
-2. Wprawdzie jeszcze moje ciało Mieszka w ciemnym dole łez,
-Lecz me oko już dojrzało Kraj, gdzie smutku, żalu kres.
-W tym promiennym wiary kraju Nie ma cieni, nie ma nędz,
-Tam pielgrzymi już mieszkają W szacie z lśniąco białych przędz.
+     Wprawdzie jeszcze moje ciało
+ Mieszka w ciemnym dole łez,
+ Lecz me oko już dojrzało
+ Kraj, gdzie smutku, żalu kres.
+ W tym promiennym wiary kraju
+ Nie ma cieni, nie ma nędz,
+ Tam pielgrzymi już mieszkają
+ W szacie z lśniąco białych przędz.
 
-3. Gwiazdy złote, jasno lśnijcie Wszystkim biednym w ziemski kraj,
-Smutnych synów ludzkich zwijcie Wznosić serca w jasny raj!
-By w nadziei, żywej wierze Mogli się w niebiosa wzbić,
-Całym sercem swym i szczerze Boga pieśnią chwały Czcić!
+      Gwiazdy złote, jasno lśnijcie
+ Wszystkim biednym w ziemski kraj,
+ Smutnych synów ludzkich zwijcie
+ Wznosić serca w jasny raj!
+ By w nadziei, żywej wierze
+ Mogli się w niebiosa wzbić,
+ Całym sercem swym i szczerze
+ Boga pieśnią chwały czcić
 `},
 { numer: "SP665", tytul: "O Panie, zostań ze mną!", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O Panie, zostań ze mną!
@@ -21211,22 +21207,18 @@ Ni grzech, ni śmierć, ni wróg;
 Choć ciemno dookoła,
 Jest ze mną Pan, mój Bóg.
 `},
-{ numer: "SP666", tytul: "Przeminął dnia jasnego i gwar, i znój", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Przeminął dnia jasnego I gwar, i znój,
-I cicho pragnę usnąć, O Boże mój,
-Więc myśli w nocnej ciszy W przestworza mkną,
-O pokój Twój Cię proszę,
-O łaskę Twą.
-
-2. Ach, wspieraj słabe siły Wśród życia dróg,
-Tyś przecie łaskawości,
-Miłości Bóg.
-I niech mi serce czyste Twa łaska da,
-Niech ono w szczęściu, smutku W Twej służbie trwa.
-
-3. Tak, jako Ty mnie kochasz,
-Ja kochać chcę I braciom mym przebaczać Tak, jak Ty mnie.
-Spokojnie usnę wtedy W tę ciemną noc,
+{ numer: "SP666", tytul: "Przeminął dnia jasnego i gwar, i znój", zrodlo: 'pielgrzym', rel: ["G73"], tekst: `
+Przeminął dnia jasnego i gwar, i znój                          d  Cd C d
+I cicho pragnę usnąć, o Boże mój,                                d Cd C d
+Więc myśli w nocnej ciszy w przestworza mkną,        C d B F
+O pokój Twój Cię proszę, o łaskę Twą                          C d B A d
+     Ach, wspieraj słabe siły wśród życia dróg,
+     Tyś przecie łaskawości, miłości Bóg
+     I niech mi serce czyste Twa łaska da,
+     Niech ono w szczęściu, smutku w Twej służbie trwa.
+Tak jako Ty mnie kochasz, ja kochać chcę,
+I braciom mym przebaczać tak, jak Ty mnie.
+Spokojnie usnę wtedy w tę ciemną noc
 I sen mi słodki ześle Twa Boska moc.
 `},
 { numer: "SP667", tytul: "Spoczęły lasy, sioła", zrodlo: 'pielgrzym', akordy: false, tekst: `
@@ -21475,7 +21467,7 @@ Wszak Ciebie,
 Boże, zawsze czcić pragniemy,
 A Ty rządź nami, jako dziećmi Twymi.
 `},
-{ numer: "SP678", tytul: "Wszechmocny, błogi Ojcze nasz", zrodlo: 'pielgrzym', rox: "128", werset: "Mt 6,9", tekst: `
+{ numer: "SP678", tytul: "Wszechmocny, błogi Ojcze nasz", zrodlo: 'pielgrzym', rel: ["128"], werset: "Mt 6,9", tekst: `
 1. Wszechmocny, błogi Ojcze nasz,	d A 
 Wysłuchaj głos modlitwy mej!  A d 
 /:Ze źródeł Twoich dar mi dasz - wysławiam imię chwały Twej:/ F A d A d
@@ -21960,36 +21952,43 @@ Gdy ich Duch Święty zechciał wieść.
 Byśmy Twym śladem śpieszyć tam Za Tobą mogli, Panie nasz,
 Aż Cię ujrzymy twarzą w twarz.
 `},
-{ numer: "SP695", tytul: "Panie, zsyłasz święte deszcze", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Panie, zsyłasz święte deszcze Ducha Swego na Swój lud,
+{ numer: "SP695", tytul: "Panie, zsyłasz święte deszcze", zrodlo: 'pielgrzym', rel: ["G242"], tekst: `
+         F                     C
+Panie zsyłasz łaski deszcze,
+            G               a
+Budzisz serca tu i tam,
 Lecz mnie nie zrosiły jeszcze,
-W moim sercu grzechu brud.
-Zroś i mnie, zroś i mnie!
-Łaski Swojej okaż cud!
+Choć w pragnieniu biedny łkam.
+     Zroś i mnie! Zroś i mnie!
+     Obmyj grzechów brud i kłam!
 
-2. Ojcze, czy mnie chcesz pominąć,
-Skoro grzech w mym sercu tli?
-Usłysz modły, nie daj zginąć,
-Panie, nie daj zginąć mi!
-Otwórz mi, otwórz mi Łaski Swojej jasne drzwi!
+Ojcze czy mnie chcesz pominąć,
+Kiedy w nędzy grzechu schnę?
+Słysz me prośby, nie daj zginąć,
+Z łaski Swej nie puszczaj mnie!
+     Nie puszczaj mnie, nie puszczaj mnie!
+     Z łaski Swej nie puszczaj mnie!
 
-3. Jezu, czy się nie zmiłujesz Nad strwożoną duszą mą? O, ja wiem,
-Ty wyratujesz,
-Wyrwiesz i oczyścisz ją!
-Oczyść mnie, oczyść mnie,
-Czystą, żywą wodą Twą!
+Jezu czy się nie zmiłujesz
+Nad zgubioną duszą mą?
+O, ja wiem, Ty poratujesz,
+wyrwiesz i oczyścisz ją!
+     Oczyść mnie! Oczyść mnie!
+     Czystą, żywą wodą Swą!
 
-4. Duchu Święty, chciej zaradzić Wielkiej ospałości mej,
-Racz do nieba mnie prowadzić,
+Duchu, czyli nie zaradzisz
+Wielkiej ospałości mej?
+W niebo tylko Ty prowadzisz,
 Swoją siłę we mnie wlej!
-Posil mnie, posil mnie,
-Zaradź ospałości mej!
+     Posil mnie! Posil mnie!
+     Zaradź ospałości mej!
 
-5. Ty rad błogosławisz, Panie,
-Ty mnie z Sobą mocno zwiąż!
-Okaż mi Swe zmiłowanie,
-Bym Twą drogą chodził wciąż!
-Daj i mnie, daj i mnie Zdroje łask, i z Sobą zwiąż!
+Panie, Ty rad błogosławisz,
+I mnie z Sobą mocno spój;
+Ty w narodach się rozsławisz,
+Błogosław mnie ,bom ja Twój!
+     Daj i mnie! Daj i mnie!
+     Swoich łask, bym został Twój!
 `},
 { numer: "SP696", tytul: "Przyjdź, Duchu Boży, w potędze Swej", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Przyjdź,
@@ -22368,7 +22367,7 @@ Zbawienie w Chrystusie — to Boży jest dar.
 Miłuje tak Jezus grzeszników bez miar.
 Oddajmy Mu hołd!
 `},
-{ numer: "SP713", tytul: "Ostatni zew jeszcze, rozlega się wciąż", zrodlo: 'pielgrzym', rox: "084", werset: "Ap 3,20", tekst: `
+{ numer: "SP713", tytul: "Ostatni zew jeszcze, rozlega się wciąż", zrodlo: 'pielgrzym', rel: ["084"], werset: "Ap 3,20", tekst: `
 1. Ostatni zew jeszcze, rozlega się wciąż: 		           ada
          Grzeszniku nie zwlekaj, do Zbawcy wnet dąż.    a E7
 O, pośpiesz, dopóki ten łaski czas trwa,			             ada
@@ -22688,7 +22687,7 @@ O Twą opiekę teraz błagamy.
 Wysłuchaj dzieci Twoich wołanie,
 [:Królu nasz, Panie!:]
 `},
-{ numer: "SP728", tytul: "O, cudowny jest mój Zbawiciel", zrodlo: 'pielgrzym', rox: "044", werset: "Ef 1,7", tekst: `
+{ numer: "SP728", tytul: "O, cudowny jest mój Zbawiciel", zrodlo: 'pielgrzym', rel: ["044"], werset: "Ef 1,7", tekst: `
 1. O, cudowny jest mój Zbawiciel,	E fis
 Który za mnie na krzyżu zmarł.	H7 E H7
 Za mnie przelał Swa krew, dał życie,	E fis
@@ -23014,31 +23013,25 @@ Rękę wyciągnął — tak, dźwignął mię wzwyż,
 Golgoty sławny Krzyż.
 [:Golgoty sławny Krzyż:] Tak — spłacił dług mój i wolność mi dał Golgoty sławny Krzyż!
 `},
-{ numer: "SP744", tytul: "Zaśpiewaj Bogu serce me", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Zaśpiewaj Bogu serce me Pieśń uwielbienia, czci:
-O Jego łasce świadczyć śmiem,
-Pan grzech przebaczył mi!
-
-Ref.: [:Jezusa krew oczyszcza mnie,:] Jezusa krew oczyszcza mnie,
-Odnawia życie me.
-Nowym już, nowym już!
-Jezusa krew oczyszcza mnie,
-Odnawia życie me.
-
+{ numer: "SP744", tytul: "Zaśpiewaj Bogu serce me", zrodlo: 'pielgrzym', rel: ["G227"], tekst: `
+Zaśpiewaj Bogu serce me                      e a
+Pieśń uwielbienia, czci:                         H7 e
+O Jego łasce świadczyć śmiem,             a e
+Pan grzech przebaczył mi!                     H7
+Ref. Jezusa krew oczyszcza mnie 2x      e H7…..
+      Odnawia życie me.                           a Gis G
+      Nowym już, nowym już!                   Fis H7
 2. Jak smutną była dusza ma,
-Gdy grzech obciążał ją,
-A teraz pieśń w mym sercu gra:
-Obmyty jestem krwią!
+    Gdy grzech obciążał ją,
+    A teraz pieśń w mym sercu gra:
+    Obmyty jestem krwią!
+Ref. Jezusa krew oczyszcza mnie…
 
 3. Tak bardzo miłowałem świat:
-Dostojność, sławę, cześć;
-Dziś kroczę już za Zbawcą w ślad,
-Chcę życie święte wieść.
-
-4. Śmierć napełniała trwogą mię;
-Na myśl o sądzie — strach!
-Dziś śmierci już nie lękam się,
-Gdyż idę w Ojca gmach.
+    Dostojność, sławę, cześć;
+    Dziś kroczę już za zbawcą w ślad,
+    Chcę życie święte wieść.
+Ref. Jezusa krew oczyszcza mnie
 `},
 { numer: "SP745", tytul: "Ten świat swym urokiem nie wabi mnie już", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Ten świat swym urokiem nie wabi mię już,
@@ -23106,7 +23099,7 @@ Otoczył pokojem mię Swym.
 Jak cudnie zaś będzie tam w niebie,
 Gdy wiecznie zostanę już z Nim.
 `},
-{ numer: "SP748", tytul: "Jam uczniem Zbawiciela", zrodlo: 'pielgrzym', rox: "155", werset: "Hi 19,25", tekst: `
+{ numer: "SP748", tytul: "Jam uczniem Zbawiciela", zrodlo: 'pielgrzym', rel: ["155"], werset: "Hi 19,25", tekst: `
 1. Jam uczniem Zbawiciela, On życie za mnie dał,  		          e G D
 Choć wielu temu przeczy, to wiem, On zmartwychwstał,		        D H7 e
 Dłoń Jego mnie prowadzi: głos Jego w sercu brzmi,
@@ -23172,7 +23165,7 @@ Nasz Panie Jezu, przyjdź! O,
 Alleluja Tobie,
 Po Swą wybraną znijdź!
 `},
-{ numer: "SP750", tytul: "Niebiańską radość w sercu mym", zrodlo: 'pielgrzym', rox: "098", werset: "Hbr 13,14", tekst: `
+{ numer: "SP750", tytul: "Niebiańską radość w sercu mym", zrodlo: 'pielgrzym', rel: ["098"], werset: "Hbr 13,14", tekst: `
 1. Niebiańską radość w sercu mym Przeżywać Daje Pan,	e H7 e D7 G
 Wyrywa z bied, uśmierza ból, do nieba wiedzie Sam!	C G a e H7 e
 
@@ -23345,57 +23338,69 @@ Abym w falach wód Jordanu Nie zatonął, lecz mógł żyć.
 W dniu radosnym zmartwychwstania, Otwierając, Boże, raj,
 Pozwól w nowym dniu spotkania Ujrzeć Ciebie, łaskę daj.
 `},
-{ numer: "SP757", tytul: "Cudnego mi Zbawcę w Jezusie Bóg dał", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Cudnego mi Zbawcę w Jezusie Bóg dał,
-On dobrym Pasterzem jest mi,
-On kryje mą duszę w zaciszu wśród skał,
-Tam słońce przez chmury mi lśni.
+{ numer: "SP757", tytul: "Cudnego mi Zbawcę w Jezusie Bóg dał", zrodlo: 'pielgrzym', rel: ["G231"], tekst: `
+ Cudne mi Zbawcę w Jezusie Bóg dał,            e
+ On dobrym pasterzem jest mi,                        a H7 e
+ On kryje mą duszę w zaciszu wśród skał,      e
+		 Tam słońce przez chmury mi lśni.                  A H7 e
 
-Ref.: On kryje mą duszę w zaciszu wśród skał,
-Tam w upał cień chłodzi mą skroń,
-On kryje me życie w miłości bez miar,
-I chroni mnie wciąż Jego dłoń,
-I chroni mnie wciąż Jego dłoń.
+    ref.: On kryje mą duszę w zaciszu wśród skał    e
+        Tam w upał cień chłodzi mą skroń.             a e
+        On kryje me życie w miłości bez miar        a e
+            I chroni mnie wciąż Jego dłoń                H7 e
+           I chroni mnie wciąż Jego dłoń                 a H7 e  (H7)
 
 2. Cudnego mi Zbawcę w Jezusie Bóg dał,
-On nieść mi pomaga mój krzyż,
-On radość i pokój do serca mi wlał,
+    On nieść mi pomaga mój krzyż.
+		On radość i pokój do serca mi wlał,
 Sił daje w wędrówce mej wzwyż.
 
-3. Dzień w dzień błogosławi mnie hojnie mój Pan Miłością otacza mnie Swą,
-I kiedyś do Siebie zabierze, hen, tam,
-Gdzie gwiazdy u stóp Jego lśnią.
+    ref.: On kryje mą duszę w zaciszu wśród skał…
+
+3. Dzień w dzień błogosławi mnie hojnie mój Pan,
+ Miłością otacza mnie swą
+ I kiedyś do siebie zabierze hen tam,
+ Gdzie gwiazdy u stóp Jego lśnią
+
+    ref.: On kryje mą duszę w zaciszu wśród skał…
 `},
-{ numer: "SP758", tytul: "Gdzież serce, gdzie ojczyzna twa?", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Gdzież serce, gdzie ojczyzna twa?
-Tam, kędy wiosna wiecznie trwa,
-Gdzie więcej nikt nie tonie w łzach,
+{ numer: "SP758", tytul: "Gdzież serce, gdzie ojczyzna twa?", zrodlo: 'pielgrzym', rel: ["G241"], tekst: `
+G                                 a
+Gdzież serce, gdzie ojczyzna twa?
+C                                    G    C     G
+Tam, tam gdzie wiosna wiecznie trwa,
+Gdzie gwiazdy już nie stoją w łzach,
 Umilkły skargi, minął strach.
 
-2. Gdzie z piersi pierzchnął żal i ból,
-Jak łzawa rosa z rannych pól,
-Gdzie z ziemi już jest zdjęty lęk,
-I w radość się zamienił jęk.
+Gdzie z piersi pierzchnął żal i ból
+Jak łzawa rosa z rannych pól;
+Gdzie z ziemi już jest zdjęty lęk
+i w radość się zamienił jęk.
 
-3. Ach, kiedyż ujrzę luby próg,
-Gdzie kres zasłanych cierniem dróg?
-Gdzie promienieje wieczny blask,
-Gdzie zdrój obfity Bożych łask?
+Ach, kiedy ujrzę luby próg,
+Gdzież kres zasłanych cierniem dróg,
+Gdzie wieczny promienieje blask,
+Gdzie zdrój bezdennych Bożych łask?
 
-4. Tam w niebie, tam ojczyzna ma.
-Tam wiosna już bez przerwy trwa;
+Tam w niebie, tam ojczyzna ma!
+Tam tchnienie wiosny wiecznie trwa,
 Tam luby mój ojczysty kraj,
-Wszak tam jest upragniony raj.
+Tam, tam jest upragniony raj!
 
-5. Promiennym słońcem Jezus tam,
-Chrystusa Ojciec — Ojcem nam,
-Rodziną — niebian święty zbór,
-Przybytkiem — szczyt Syjońskich gór.
+Zaprawdę, tam wskroś gór i rzek
+Ojczyzny drogiej widzę brzeg,
+Już skroń orzeźwia drzew jej cień,
+Już słyszę chóry słodkich pień.
 
-6. Tam wiecznym blaskiem gwiazdy lśnią,
+Promiennym słońcem Jezus tam,
+Chrystusa Ojciec-Ojcem nam,
+Rodziną niebian święty zbór,
+Przybytkiem- szczyt Syjońskich gór.
+
+Tam wiecznym blaskiem gwiazdy lśnią,
 Weselne pienia wiecznie brzmią.
-Już na myśl o tym wdzięcznie drga,
-Znękana bólem dusza ma.
+Na widok ten z radości drga
+Stargana walką dusza ma.              R.Gundlach
 `},
 { numer: "SP759", tytul: "Kto w tym burzliwym życiu", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Kto w tym burzliwym życiu, nam może pokój dać?
@@ -23410,7 +23415,7 @@ Ach, kto mnie poprowadzi, wśród krętych życia dróg?
 Szatana lękam się,
 Któż zdoła mnie obronić, od zguby zbawić mnie?
 `},
-{ numer: "SP760", tytul: "Naucz modlić się Boże do Ciebie", zrodlo: 'pielgrzym', rox: "160", werset: "Łk 11,1", tekst: `
+{ numer: "SP760", tytul: "Naucz modlić się Boże do Ciebie", zrodlo: 'pielgrzym', rel: ["160"], werset: "Łk 11,1", tekst: `
 1. Naucz modlić się, Boże, do Ciebie.         (Fis7) h Fis7 h Fis7
 Całą duszą i sercem Cię czcić.			             Fis7 h
 W poświęceniu, zaparciu się siebie            A7 D
@@ -23441,7 +23446,7 @@ W woli Twojej odnaleźć swój cel.
 A gdy przyjmiesz mnie w końcu do siebie
 /przyobleczesz w najświętszą mię biel/ x2
 `},
-{ numer: "SP761", tytul: "Nie w wymowie słów modlitwy mej", zrodlo: 'pielgrzym', rox: "074", werset: "Iz 12,3", tekst: `
+{ numer: "SP761", tytul: "Nie w wymowie słów modlitwy mej", zrodlo: 'pielgrzym', rel: ["074"], werset: "Iz 12,3", tekst: `
 1. Nie w wymowie słów modlitwy mej,	a d a
 ani w pieśniach życia duszy cnej,	a d a
 skryjesz Panie pod opieką Swą	F C d a
@@ -23990,7 +23995,7 @@ Grzesznikom przez Boga jest dan.
 Gdzie on się znajduje, czy wiecie?
 Gdzie skonał na krzyżu nasz Pan.
 `},
-{ numer: "SP785", tytul: "Usuń Boże me zwątpienia", zrodlo: 'pielgrzym', rox: "086", werset: "Mk 9,24", tekst: `
+{ numer: "SP785", tytul: "Usuń Boże me zwątpienia", zrodlo: 'pielgrzym', rel: ["086"], werset: "Mk 9,24", tekst: `
 Usuń Boże me zwątpienia, bądź Ty ze mną w doli złej	d A
 Takim słabym ja czasami, miej Ty mię w opiece Swej	g A d
 Nie chcę wątpić ni na chwilę, żeś Ty dobry Ojciec Bóg	d A d
@@ -24359,24 +24364,39 @@ Znaki wołają o tym już,
 O ludu Boży, porzuć sny swoje,
 Bo Oblubieniec u drzwi tuż.
 `},
-{ numer: "SP802", tytul: "Kraj przecudny w górze znam", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Kraj przecudny w górze znam,
+{ numer: "SP802", tytul: "Kraj przecudny w górze znam", zrodlo: 'pielgrzym', rel: ["G239"], tekst: `
+d                                         g
+Kraj przecudny w górze znam,
+C                                   d
 Jawny tęsknym moim snom;
-Na złocistych brzegach tam Ojciec mi zgotował dom.
+d                                     g
+Na złocistych brzegach tam
+C                              d
+Ojciec mi zgotował dom.
 
-Ref.: Do domu fale szumiące mnie niosą,
-Do domu mię niebian rzesze wiodą,
-Do domu, do cudnych brzegów ojczystych Rzesze aniołów wiodą mię.
+                 C                             d
+Do domu fale szumiące  mnie niosą,
+                 C                             d
+Do domu niebian rzesze mnie wiodą,
+                 C                                d
+Do domu, do cudnych brzegów ojczystych
+            g             C        d
+Rzesze aniołów wiodą mnie.
 
-2. Tu w tym boju pełnym zmian Częstom w duszy pytał się,
-Czyli zechce święty Pan Przyjąć mię w przybytki Swe.
+Tu w tym boju pełnym zmian
+Często duszy pytam się,
+Czyli zechce święty Pan
+Przyjąć mnie w przybytki Swe.
 
-3. I mnie dano będzie wejść w obiecany błogi świat,
-Jeślim dbał o Pańską cześć I strzegł wiernie Jego rad.
+I mnie dane będzie wejść
+W obiecany, błogi świat,
+Jeślim dbał o Pańską cześć
+I strzegł wiernie Jego rad.
 
-4. Stawię się przed jasny tron,
-Gdzie kupionych Pańską krwią,
-Wieńcem, chwałą darzy On — Pewnie mnie ozdobi nią!
+Pójdę tam przed jasny tron,
+Gdzie kupieni Pańską krwią,
+Wieńcem chwały będę czczon,
+Umęczony da mi go.
 `},
 { numer: "SP803", tytul: "O, miasto cudne, miasto cne", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. O, miasto cudne, miasto cne,
@@ -24483,30 +24503,33 @@ Ten bieg zakończył swój.
 Serca chcą śpiewać wtór,
 Gdy się odezwie wspaniale Dziękczynnych pieśni chór.
 `},
-{ numer: "SP808", tytul: "Znam kraj, gdzie radość wiecznie trwa", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Znam kraj, gdzie radość wiecznie trwa,
-Gdzie jest nieznany ból i łza,
-Gdzie wiecznie lśni Chrystusa moc Jak jasny dzień — tam mija noc.
+{ numer: "SP808", tytul: "Znam kraj, gdzie radość wiecznie trwa", zrodlo: 'pielgrzym', rel: ["G218", "G279"], tekst: `
+  Znam kraj gdzie radość wiecznie trwa         a E
+  Gdzie jest nieznany ból i łza                        E a
+  Gdzie wiecznie lśni Chrystusa moc             a E
+		  Jak jasny dzień - tam mija noc.                    E a
 
-Ref.: O kraju mój,
-O kraju mój,
-Wnet skończę ziemski życia bój;
-O kraju szczęścia, złotych zórz,
-Ja tęsknię tak za tobą już! O,
-Jezu drogi, przyjmij mię I pozwól wiecznie wielbić Cię!
+   ref.: O kraju mój, o kraju mój                     d a
+   	    Wnet skończę ziemski życia bój          E  a
+  	    O kraju szczęścia złotych zórz            d  a
+   	    Ja tęsknię już, ja tęsknię już               E  a
 
-2. Tam mię wprowadzi Zbawca Sam,
-Do kryształowych wiecznych bram.
-Pokaże mi wszechświata krąg,
-To wielkie dzieło Swoich rąk.
+		2.  Tam mnie wprowadzi Zbawca Sam
+ Do kryształowych wiecznych bram,
+ Pokaże mi wszechświata krąg
+ To wielkie dzieło Swoich rąk
 
-3. Tam kwiaty sieją balsam swój,
-Wesoło dzwoni ptasząt rój;
-Tam płynie wieczny życia zdrój — Za tobą tęsknię kraju mój.
+		3.  Tam kwiaty sieją balsam swój
+ wesoło dzwoni ptasząt rój
+ Tam płynie wieczny życia zdrój
+ Za tobą tęsknię kraju mój
 
-4. Radosne hymny wokół brzmią,
-Oblicza wiernych szczęściem lśnią.
-A chór aniołów śpiewa pieśń na chwałę Zbawcy, Jego cześć!
+		4.  Radosne hymny wokół brzmią
+ Oblicza wiernych szczęściem lśnią
+ A chór aniołów śpiewa pieśń
+ Na chwałę Zbawcy Jego cześć
+
+                                    Edgar Page
 `},
 { numer: "SP809", tytul: "U Ciebie, Święty, wieczny Boże", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. U Ciebie,
@@ -24629,7 +24652,7 @@ Do cudownych życia wód Wiedzie rzesze Swoich sług.
 Tobie cześć Tu docześnie chcemy nieść;
 Tam na wieki będziem Cię Wielbić, sławić Imię Twe.
 `},
-{ numer: "SP815", tytul: "O, jakże kocham Twój", zrodlo: 'pielgrzym', rox: "047", werset: "1 Kor 12,27", tekst: `
+{ numer: "SP815", tytul: "O, jakże kocham Twój", zrodlo: 'pielgrzym', rel: ["047"], werset: "1 Kor 12,27", tekst: `
 1. O, jakże kocham Twój, Najświętszy Boży Dom.	e H7 e H7 e (E7)
 /:Ten żywy Kościół z ludzkich dusz,	a e
 zbawionych Twoją krwią:/ x2	H7 e (E7)
@@ -24991,33 +25014,19 @@ Prowadź mię w życiu Ducha pokojem.
 Módl się do Boga,
 Gdy w twoim życiu Spotka cię trwoga.
 `},
-{ numer: "SP833", tytul: "Mój Jezus kocha mnie", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. Mój Jezus kocha mnie,
-Jak słodka pewność ta,
-Więc z Nim weselę się,
-Nadzieję serce ma.
-Jak złote gwiazdy lśnią na niebie blaskiem swym,
-Tak w duszy mojej brzmi pokoju cudny hymn.
-
-Ref.: Brzmi w mej duszy pokoju hymn,
-Radości hymn, zbawienia hymn.
-Od Jezusa pokoju hymn,
-Niebiański pokoju hymn.
-
-2. Mój Jezus kocha mnie,
-Cóż mógłbym więcej chcieć,
-Wszak Jezus to mój skarb,
-Ma dusza, moja cześć.
-A w drodze w rajski gród Moc łaski kryje mnie,
-Więc śmiało idę w przód I w Nim weselę się.
-
-3. Mój Jezus kocha mnie,
-Oto radosna wieść,
-Na własność kupił mnie,
-Więc chwały śpiewam pieśń.
-Gdy kiedyś wejdę tam,
-Gdzie zorza jasna lśni,
-Gdzie wśród niebieskich bram Pokoju hymn już brzmi.
+{ numer: "SP833", tytul: "Mój Jezus kocha mnie", zrodlo: 'pielgrzym', rel: ["G87"], tekst: `
+Mój Jezus kocha mnie! Jak błoga pewność ta,           dAd     FCF
+W Nim jest wesele me, pociechę serce ma.                FC   dAd
+Jak złote gwiazdy skrzą wśród nocy blaskiem swym,
+Tak w duszy mojej brzmi cudny pokoju hymn.
+         Mój Jezus kocha mnie! Więc choćby ciemny mrok
+        Ścieżkę ocienił mą, ku Niemu zwracam wzrok.
+        Z niebios przyjaciel mój srogość uciszy burz,
+        Dążę w pokoju więc w gród pełny cudnych róż.
+Mój Jezus kocha mnie! Cóż mógłbym więcej chcieć,
+Wszak Jezus to mój skarb, ma radość, moja cześć.
+A drodze w rajski gród moc łaski kryje mnie,
+W błogim pokoju trwam i Zeń raduję się.
 `},
 { numer: "SP834", tytul: "Niech moim sercem Pan Jezus wciąż włada", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Niech moim sercem Pan Jezus wciąż włada.
@@ -25221,28 +25230,35 @@ A jak gwiazdki będą lśnić,
 By Cię wiecznie,
 Boże, czcić!
 `},
-{ numer: "SP843", tytul: "W drodze już jesteśmy", zrodlo: 'pielgrzym', akordy: false, tekst: `
-1. W drodze już jesteśmy Do niebieskich stron.
-Poprzez ciemność burzy Lśni nam Ojca tron.
-Tam w tym kraju światła Nie ma cierpień, łez;
-Wszelkiej nieprawości Położony kres!
+{ numer: "SP843", tytul: "W drodze już jesteśmy", zrodlo: 'pielgrzym', rel: ["G233"], tekst: `
+  1.W drodze już jesteśmy        a
+     Do niebieskich stron.           E
+    Poprzez ciemność burzy      E
+    Lśni nam Ojca tron.              a
+    Tam w tym kraju światła      a
+     Nie ma cierpień, łez;           E
+    Wszelkiej nieprawości         E
+     Położony kres!                     a
+Ref. Panu i Bogu                      d
+ wznieś chwałę i cześć,             a
+  Wznieś chwałę i cześć,           E
+ wznieś chwałę i cześć,            a
+       Panu i Bogu                     d
+ wznieś chwałę i cześć,            a
+        On wszystkim Swą pomoc chce nieść.       E a
+2. Jezus na nas czeka, z pereł brama lśni,
+    Tam nikt nie narzeka, pieśń aniołów brzmi.
+      Lśniąca Zbawiciela uśmiechnięta twarz
+     Serce rozwesela, wszyscy nucą wraz.
 
-Ref.: Panu i Bogu [:Wznieś chwałę i cześć,:] Wznieś chwałę i cześć,
-Panu i Bogu wznieś chwałę i cześć,
-On chętnie Swą pomoc chce nieść.
+Ref. Panu i Bogu wznieś chwałę i cześć,
 
-2. Jezus na nas czeka,
-Z pereł brama lśni,
-Tam nikt nie narzeka,
-Pieśń aniołów brzmi.
-Lśniąca Zbawiciela uśmiechnięta twarz Serce rozwesela,
-Wszyscy nucą wraz.
+3. Jeszcze pielgrzymuję przez ten ciemny świat,
+    W sercu radość czuję, Zbawcy śpiewam rad.
+    Wszystkim dzisiaj głoszę o tym grodzie łask,
+    Chwałę Panu wznoszę za przyszłości blask.
 
-3. Jeszcze pielgrzymuję Przez ten ciemny świat,
-W sercu radość czuję,
-Zbawcy śpiewa rad.
-Wszystkim dzisiaj głoszę O tym grodzie łask,
-Chwałę Panu wznoszę Za przyszłości blask.
+Ref. Panu i Bogu wznieś chwałę i cześć,
 `},
 { numer: "SP844", tytul: "Wiernie w ślad za Jezusem", zrodlo: 'pielgrzym', akordy: false, tekst: `
 1. Wiernie w ślad za Jezusem przejdziemy życia znój,
@@ -25613,5 +25629,8481 @@ Z Chrystusem szczęście, pokój — tam!
 [:Ach patrz, jak życie twe jest grzeszne,
 Więc zawróć!
 Śpiesz do niebios bram!:]
+`},
+{ numer: "G1", tytul: "Bez zasług mych", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP223"], autor: "nn", tekst: `
+E
+ Bez zasług mych ukochał mię
+                      G A  E
+ Przed wieki Boży Syn.
+
+ Na krzyżu ofiarował Się,
+                 G    A   E
+By mnie oczyścić z win.
+
+2. Przez przenajświętszą Swoją krew
+ I Swój męczeński zgon
+ Bóg — Syn przebłagał Ojca gniew,
+ Przed Boski wwiódł mnie tron.
+
+3.  Pokładam w Zbawcy ufność swą,
+ On w ręku ma mój los,
+ On mnie prawicą broni Swą,
+ Odpiera każdy cios.
+
+4.  Gdy tak w przymierzu z Bogiem trwam,
+ Czyż mnie pokona kto?
+ Chrystusa dziś z dobrodziejstw znam,
+ Lecz w niebie ujrzę Go.
+`},
+{ numer: "G2", tytul: "Bóg obietnice Swe spełni", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP370"], autor: "L. Pethrus", tekst: `
+E              D     A     E     DA
+ Bóg obietnice swe spełni,
+ Wieczne i pewne są. EEDAEEDA
+ Jezus potwierdził je w pełni EEDAEEDA
+ Świętą, niewinną krwią.EEDAEEDA
+
+ref.:  Wszystko tu runąć może, DDAAEEEE
+   		Góry upadną w morze, DDAAEEEE
+   		Lecz obietnice Boże DDAACCDD
+   		Wieczne i pewne są!H7
+
+3. Wierz i jak Abraham szczerze
+ W niebo wzrok podnieś swój,
+ Rośniesz w nadziei i wierze,
+ Kiedy gwiazd liczysz rój.
+      ref.: Wszystko tu runąć może…
+
+4. Wierz, choć ciemności nastały,
+ Słońca nie wygasł blask!
+ Błyśnie za chwilkę wspaniały
+ Świata wiecznego brzask!
+       ref.: Wszystko tu runąć może…
+
+5. Wierz, i choć do ognistego
+ Pieca świat wrzuci Cię.
+ Postać tam Syna Bożego
+ Przy Tobie zjawi się.
+ref.: Wszystko tu runąć może…
+`},
+{ numer: "G3", tytul: "Nie mogę pojąć", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP237"], autor: "F. Abedrnethy", tekst: `
+      e
+Nie mogę pojąć, jak Tyś — święty Bóg
+                                                  H7
+Swą świętą krwią me grzechy zgładzić mógł.
+                     e                  a
+Wiem tylko, że się cud miłości stał,
+e                    H7      e
+Żeś za mnie życie dał.
+
+ref.: Do Ciebie, Panie, ja uciekam się,
+Bez zasług mych o łaskę proszę Cię.
+Wszak Zbawicielem moim Tyś się stał,
+Gdyś za mnie życie dał.
+
+ref.: Do Ciebie, Panie…
+
+2. Jam życie puste i nikczemne wiódł,
+Goryczy pełen, pełen świeckich złud.
+Lecz Tyś nade mną wielką litość miał,
+Boś za mnie życie dał.
+
+ref.: Do Ciebie, Panie…
+
+3. Głębokość niezmierzoną łaski tej
+Objawił Jezus mi w miłości Swej,
+Że mię wybawić z wszelkiej nędzy chciał
+I za mnie życie dał
+
+ref.: Do Ciebie, Panie…
+`},
+{ numer: "G4", tytul: "Dość mam", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP648"], autor: "nn", akordy: false, tekst: `
+Dość mam, dosyć tego świata, Chcę u Boga wiecznie być
+Tam szczęśliwe będą lata, Dusza będzie błogo żyć.
+Świecie, w tobie marność, bój, Nędza niebezpieczeństw rój.
+
+ref.: W niebie zaś jest pocieszenie,
+  Pokój, radość i zbawienie.
+
+2. Gdy tam kiedyś się dostanę Na Twe łono, Boże mój,
+Tam boleści czuć przestanę, Troski, ciężar złożę swój.
+W świecie pełno bied i trwóg, Żalu, niebezpiecznych dróg;
+
+ref.: W niebie zaś jest pocieszenie,
+  Pokój, radość i zbawienie.
+
+3. Cóż jest rozkosz świata tego? Mgła i dym-znikomy świat
+Kto dziś wesół z szczęścia swego,
+Jutro w nędzę śmierci wpadł.
+Świecie, w tobie marność, bój, Nędza niebezpieczeństw rój.
+
+ref.: W niebie zaś jest pocieszenie,
+  Pokój, radość i zbawienie.
+
+4. Aniołowie i zbawieni wyśpiewują Bożą cześć,
+Ludzie grzechem omamieni Nie chcą Bogu chwały nieść.
+Pełen błędów, pokus, zdrad, Nieprawości jest ten świat;
+
+ref.: W niebie zaś jest pocieszenie,
+  Pokój, radość i zbawienie.
+
+5. Przetoż w górę myśli moje, Tam do nieba wznoście się;
+Duszo obierz cnoty stroje, Grzechy, odstępujcie mnie!
+Świecie tobie odpór dam, Bo ja w tej ufności trwam,
+
+    		    Że jest w niebie pocieszenie
+				  Pokój, radość i zbawienie.
+`},
+{ numer: "G5", tytul: "Gdzie drogi mej kres… ( )", zrodlo: 'goldy', album: "Bez zasług mych", tekst: `
+         e
+Gdzie drogi mej kres,
+     a           e
+Ty Jezu to wiesz
+e                                          H7
+Ty tylko znasz odpowiedź Panie.
+e
+Chodź w oczach mych łzy,
+    a                    e
+A w duszy mej jęk
+          a              H7       e             H7
+To w Tobie ma ufność zostanie.
+`},
+{ numer: "G6", tytul: "Tak trudno mi pojąć,", zrodlo: 'goldy', album: "Bez zasług mych", autor: "O. Golda", akordy: false, tekst: `
+Tak trudno zrozumieć,
+Nie mogę pogodzić się w myślach.
+I serce mi krwawi
+Gdy brat mnie zostawi,
+Samotnie na drodze bez wyjścia.
+
+Wiem, że to Ty,
+Obetrzesz me łzy
+Podniesiesz, postawisz na skale.
+Usłyszę Twój zew,
+Zaśpiewam Ci pieśń
+Chodź teraz nie czuję tak wcale.
+`},
+{ numer: "G7", tytul: "Moim Panem", zrodlo: 'goldy', album: "Bez zasług mych", autor: "K. Golda", akordy: false, tekst: `
+Moim Panem Jezus Chrystus, On uwolnił mnie z ucisków.
+Moim Panem, Bóg Wszechmocny
+Który wyrwał z diabła mocy mnie.
+
+Wiec śpiewam Mu:  Alleluja, Alleluja, Alleluja,
+		Alleluja, Alleluja, Alleluja, Alleluja , Amen.
+
+2. Moim Panem, Bóg Henocha, Który pierwszy mnie ukochał.
+Moim Panem, Bóg Noego Który z grobu dnia trzeciego powstał
+
+Wiec śpiewam Mu:  Alleluja…
+
+3. Moim Panem, Bóg Mojżesza Który, Krwią Swą mnie rozgrzesza.
+
+Moim Panem, Bóg Aarona, Co na krzyżu za mnie skonał On
+
+Wiec śpiewam Mu:  Alleluja…
+
+4.Moim Panem, Bóg Dawida, Który za mnie Syna wydał.
+   Moim Panem, Bóg Daniela, Bóg jedyny – Izraela Pan.
+
+Wiec śpiewam Mu:  Alleluja…
+
+5. Moim Panem, Bóg Eliasza, Słowem Swoim noc rozprasza.
+Panem Bóg Elizeusza, Który w smutku, me osusza łzy.
+
+Wiec śpiewam Mu:  Alleluja…
+
+6. Gedeona Bóg,  to mój Pan, Mam zwycięstwo z Jego ran
+Jozuego Pan, mym Bogiem, On zwyciężył za mnie z wrogiem swoją krwią
+
+Wiec śpiewam Mu:  Alleluja…
+`},
+{ numer: "G8", tytul: "O szczęście… (G.W 316)", zrodlo: 'goldy', album: "Bez zasług mych", autor: "E. Gebhardt", akordy: false, tekst: `
+ O szczęście, zbawionym być Tą Panie krwią,
+ Więc chętnie zanurzam w Niej nieczystość swą
+ A stanie się dusza ma bielsza nad śnieg,
+ Chodź brudny i ciemny był życia mój bieg.
+
+ref.:  /  O wielką jest, miłość Twa,
+ wielką jest miłość Twa  / x4
+
+2. O szczęście zbawionym być Twą, Panie krwią!
+ Przed sądem i karą mię zasłaniasz nią.
+ Z otuchą podnoszą wzrok tam na Twój krzyż
+ 	 I śmiało kieruję krok do Ojca wzwyż.
+
+ref.:  /  O wielką jest, miłość Twa,
+
+ 3. O szczęście zbawionym być Twą, Panie, krwią!                                                                                      Uzdrawiasz niemoce me cudownie nią.                                                                                                    I troska zamienia się w radości zdrój.                                                                                                                        Gdy wspomnę, że ze mną jest Zbawiciel mój.
+
+ref.:  /  O wielką jest, miłość Twa,
+
+4. Jezusie, ja śpiewam Ci Pieśń chwały w głos,
+ Żeś w duszę znękaną mi Wesele wniósł.
+ Kajdany już w sercu mym ręka Twa rwie.
+ 	 Zbawienie mam w słowie tym. „Spełniło się.”
+
+ref.:  /  O wielką jest, miłość Twa,
+`},
+{ numer: "G9", tytul: "O niech cię nie zwodzi", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP528"], tekst: `
+    E
+ O, niech Cię nie zwodzi Ten kuszący głos;
+ Grzech kłamie i łudzi, Za ciosem śle cios,
+ Bądź bracie, więc silnym, Chroń się z grzechu szpon,
+ Patrz wciąż na Jezusa, Wierz: Zbawił cię On
+   H7                                    A
+ref.: Prośby twe wysłuchuje, Wzmocni i poratuje
+E		                           H7
+Życie wieczne daruje.
+
+2. Unikaj bezbożnych Gdy zostać chcesz zdrów,
+ Nieczystych i próżnych wystrzegaj się słów;
+ Co czyste wybieraj, co z prawdy, w tym trwaj;
+ Na Pana spozieraj, w Nim błogości raj.
+
+ref.: Prośby twe wysłuchuje, Wzmocni i poratuje
+		Życie wieczne daruje.
+
+3. Kto tu się ostoi, Tam uczci go Bóg.
+ Do niebios podwoi Nie dotrze już wróg.
+ Twą będzie wygrana, I pęknie moc zła;
+ Patrz tylko na Pana, Zwycięstwo ci da.
+
+ref.: Prośby twe wysłuchuje, Wzmocni i poratuje
+		Życie wieczne daruje.
+                                                              H. R. Palmer
+`},
+{ numer: "G10", tytul: "Patrz, kto stoi u twych drzwi!", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP165"], tekst: `
+E                                   G      A  E                        G A
+Patrz, kto stoi u twych drzwi!    Wpuść Go dziś!
+E                                 G  A      H7
+Słodko woła: Otwórz mi!     Wpuść Go w serce dziś!
+          E                  A                  E                    A
+Jezus stoi u twych drzwi, Łaskę chce darować ci;
+                   E                    A                 H7
+Wpuść Go, nim przeminą dni! Wpuść Go  w serce dziś!
+
+2. Czy ty słyszysz Jego głos? Wpuść Go dziś!
+Szczęsny ci zgotuje los, Wpuść Go dziś!
+Radość niesie taki Gość, Chce do stołu z tobą siąść;
+Gdy masz Jego, to masz dość. Wpuść Go w serce dziś!
+
+3. Dawno stoi smutny tam. Wpuść Go dziś!
+To Syn Boży, Jezus Sam. Wpuść Go dziś!
+Jakim zacnym gościem Pan! On oczyści z grzechu plam, Da ci wieczną radość tam. Wpuść Go w serce dziś!
+
+4. Patrz, On stoi jeszcze wciąż, Wpuść Go dziś!
+Póki blisko, Z Nim się zwiąż! Wpuść Go dziś!
+Chętnie tobie pomóc chce, Lecz gdy ty Mu powiesz: nie,    Słowo to osądzi cię. Wpuść Go w serce dziś!
+
+                                                                          J. B. Atchinson
+`},
+{ numer: "G11", tytul: "Chodź w życiu tym", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP373"], akordy: false, tekst: `
+Chodź w życiu tym nie pojmiesz już, Dlaczegoś nieraz
+z bólu łkał, W krainie pełnej słońca, zórz, Zrozumiesz raz,
+jak Pan to chciał
+
+ref.: Więc Bogu wierz i wytrwać chciej, Chodź szlak twój
+Ciemny by się zdał; Wszak jego kres w Ojczyźnie twej;
+Zrozumiesz tam, jak Pan to chciał.
+
+2. Co dzielił świat, tam złączy Bóg, Zjednoczy się, co czas
+Tu rwał. Co zgłębić nikt, ni pojąć mógł – Zrozumiesz tam,
+Jak Pan to chciał.
+
+ref.: Więc Bogu wierz i wytrwać chciej…
+
+3. Chodź Bóg ci w twego życia bieg, Tak mało blasków
+Szczęścia słał, Chodź ciemny mrok nad tobą legł
+Zrozumiesz tam, jak Pan to chciał.
+
+ref.: Więc Bogu wierz i wytrwać chciej…
+
+4. A chociaż serca sen za snem, Życzenia twe wiatr
+Życia rwał, Chodź zmiótł nadzieje swoim tchem,
+Zrozumiesz raz, jak Pan to chciał.
+
+ref.: Więc Bogu wierz i wytrwać chciej…
+
+5. O, nie skarż się, nie pytaj wciąż; Pan zawsze wiernie
+Z tobą trwał. Zna cel i drogę – Za Nim dąż!
+Zrozumiesz raz, jak Pan to chciał.
+
+ref.: Więc Bogu wierz i wytrwać chciej…
+                                                M. N. Cornelius
+`},
+{ numer: "G12", tytul: "Z Panem pragnę", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP430"], autor: "nn", tekst: `
+    E                                A
+Z Panem pragnę w wierze chodzić,
+E                       H7
+Lecz uczucia zwodzą mnie,
+E                        A
+Bo raz wierząc, a raz wątpiąc,
+E                        H7
+Celu nie osiągnę ,nie
+                      E                      A
+              ref.: Pokój błogi już ja mam,
+         E                       H7
+Pan go z łaski dał mi Sam;
+	              Pokój słodki w sercu mym,
+Odkąd Jemu ufać śmiem
+
+2. On pociągnął mnie ku Sobie
+Na swą pierś przygarnął mnie;
+W Nim znalazłem całe niebo,
+O jak z tego cieszę się.
+
+ref.: Pokój błogi już ja mam…
+
+3. Więc chcę tylko Jemu ufać
+Zawsze się na Niego zdać,
+Jezus niesie i przez ciernie,
+Nic mi się nie może stać.
+
+ref.: Pokój błogi już ja mam…
+`},
+{ numer: "G13", tytul: "Znalazłem grunt", zrodlo: 'goldy', album: "Bez zasług mych", rel: ["SP233"], autor: "nn", tekst: `
+E                                                         GAE
+Znalazłem grunt, gdzie ma kotwica
+E                                                          GAE
+Na wieki niewzruszona tkwi:
+E                                                           GAE
+Jest nim Jezusa ran krynica,
+E                                                          GAE
+Stąd zdrój wytryska świętej krwi.
+
+E                                         H7
+Ten grunt na wieki będzie trwał,
+A                                        E          H7
+Choć i ten świat się będzie chwiał.
+
+2. Przepaści, w tobie utonęły
+Przez śmierć Chrystusa grzechy me.
+Tam sądu nie masz, zagoiły
+Wszelkie bolesne rany się.
+
+Pan za mnie przelał świętą krew
+I załagodził Boży gniew
+
+3. Dopóki mieszkam na tej ziemi,
+Na gruncie tym ja będę stać;
+Za wszelką cenę wraz z wiernymi
+Przy Zbawcy swoim pragnę trwać.
+
+Rozbrzmiewać śpiew mój wiecznie ma:
+Miłości Boża, tyś bez dna!
+`},
+{ numer: "G14", tytul: "Chrześcijaninie", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "J. Scheffeler, 1624-1677(Angelus Silesius)", tekst: `
+                              a                                                                             E
+O, powstań chrześcijaninie, wstań. Do boju, do zwycięstwa! Pan
+                                                              a
+ godzien byś się podjął dlań, hańby i męczeństwa.
+                                                                                   E
+Kto nie chce pójść za Panem w bój, ten skalał odrodzenia strój.
+                                                            a
+Więc bojuj, walcz, bojuj, walcz, zwyciężaj!         a E a E a
+
+Usidlić pragnie ciebie czart, rozkoszą cię przynęcić, A przecież nie jest tego wart, by duszę mu poświęcić.
+Więc w mężnym boju wroga zmórz. Bez walki pokonanyś już! Więc bojuj, walcz, bojuj, walcz, zwyciężaj!    a E a E a
+                 C                                            G
+Pamiętaj, żeś przysięgał raz, na krzyż, chorągiew Pana; a że
+E                                                             a
+chorągiew ta bez zmaz, nie może być skalana.
+            C                                                         G
+Jeżeli nie wytężysz sił, nie mniemaj byś zwycięzcą był. Więc
+           E                                     a
+bojuj, walcz, bojuj, walcz, zwyciężaj!    C G E a C G E a
+
+Zwycięzców przyodzieje Bóg w błyszczące szaty lniane, ich imię do żywota ksiąg na wieki jest wpisane.
+Przed Ojcem Chrystus wyzna je, zwycięskie, wierne sługi swe. Więc bojuj, walcz, bojuj, walcz, zwyciężaj!   a E a E a
+
+Zwycięzcy w niebie będą żyć i wieniec tam posiędą, i jako słońce będą lśnić, gdy w rzędzie świętych siędą, imieniem  Ojca śmią się zwać i przed obliczem Jego stać. Więc bojuj, walcz, bojuj, walcz, zwyciężaj!    a E a E a
+
+Więc śmiało walcz, statecznym bądź, zwycięskie staczaj boje, byś mógł koronę w niebie wziąć i wejść w dziedzictwo swoje. Gdy walki tej uniknąć chcesz, nie wejdziesz do niebieskich rzesz! Więc bojuj, walcz, bojuj, walcz, zwyciężaj!  CGEaCGEa
+`},
+{ numer: "G15", tytul: "Czy zbawienny strumień", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "A. Smyk", tekst: `
+Czy zbawienny strumień ci znan,
+Święty strumień Jezusa krwi? Z Jezusowych spływa on ran! Czy i w twoim sercu on lśni?        d G a  4x
+
+REF. Chociaż w sercu mym grzechu noc, chociaż wina ciężka jak głaz, w krwi Jezusa jest wielka moc: Ona leczy mnie z grzechu skaz!                C G a 4x
+
+Jam tułaczem był w świecie tym, i w niewoli grzechu wciąż trwał. Jezus zbawił mnie w krzyżu Swym; życie wieczne z łaski mi dał!
+
+REF. Chociaż w sercu mym
+
+Jam do ciebie przyszedł, tyś mój! Życiu memu Ty dajesz ton. Jezu mego życia Tyś zdrój, Ciebie pragnę czcić aż po zgon!
+
+REF. Chociaż w sercu mym
+
+Ze strumienia tych zbawczych wód czerpię siły ducha co dnia. I podziwiam łaski tej cud, czy i Twoje serce Go zna?
+
+REF. Chociaż w sercu mym
+`},
+{ numer: "G16", tytul: "Ja wiem, że Zbawca żyje", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "nn", tekst: `
+Ja wiem, że Zbawca żyje mój i w niebie miejsce chce mi dać, gdy tylko skończę ziemski bój z Nim w chwale wiecznie będę trwać.           e D a e 2x
+
+REF. Gdy więc mnie wabi świat ten zły i serce me z tęsknoty drży, wiem, że gdy miną krótkie dnie, do domu Swego wezwie mnie!               G D a e 2x
+
+O Zbawcy wciąż me serce śni, wszak On oczyścił z grzechu mnie! Ja czekam wciąż aż powie mi: Chodź dziecię, Pan już woła cię!
+
+REF. Gdy więc mnie wabi świat ...
+
+O jak wspaniały Jego czyn! W zdumieniu patrzę na ten cud! Mój Jezus mnie uwolnił z win i cierpiał tyle za swój lud!
+
+REF. Gdy więc mnie wabi świat ...
+
+Wiem też, że Jezus przyjdzie wnet, nadchodzi szybko chwila ta, gdy uwolniony z ziemskich bied pieśń wzniosę tam gdzie jest mój Bóg!
+
+REF. Gdy więc mnie wabi świat ...
+`},
+{ numer: "G17", tytul: "Jezus krzepi mnie", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["SP378"], tekst: `
+Gdy się wiara moja chwieje, Jezus pomoc śle. W Nim jedynie mam nadzieję, że pokrzepi mnie.             E H7 E H7 E
+
+REF. Jezus krzepi mnie, pomoc Swoją śle, On rozprasza zwątpień noc, Jezus krzepi mnie, pomoc Swoją śle, w serce wlewa moc.                H7 E H7 A H7 E (H7)
+
+Nigdy bym się nie ostała, lecz On pomoc da; swym pokusom nie sprostała - On ostoja ma .
+
+REF. Jezus krzepi mnie...
+
+Jak źrenicy oka swego strzec mnie zawsze rad, On zachowa mnie od złego, od szatańskich zdrad.
+
+REF. Jezus krzepi mnie...
+
+Duszę moją On oczyści, zetrze grzech i bród, i mnie grzesznej kiedyś ziści zmartwychwstania cud.
+
+REF. Jezus krzepi mnie...
+
+                                                                       A. R. Habershon
+`},
+{ numer: "G18", tytul: "Jezus moim hasłem", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["SP316"], tekst: `
+  dFg BCAd
+d                                F                  g
+Jezus moim hasłem, odtąd będzie Sam;
+B                     C       A                        d
+Nie opuszczę Jego, On mój Zbawca, Pan!
+On dał mi dziedzictwo, w łasce przyjął mię.
+Co za radość, szczęście, że w to wierzyć śmiem!
+Na pewno miłuje, On gorąco mię.
+Błogie, słodkie życie, odkąd o tym wiem.
+Kiedy o tym myślę, w płaczu korzę się,
+Że On w Swej dobroci, Sam nawiedził mię.
+Chociaż mnie nędznemu, tu wszystkiego brak,
+On mnie jednak wybrał, błogosławił tak.
+Tego, co Mu sprawił ciężki serca ból,
+Z wiecznej zguby wyrwał Zbawca — Jezus, Król.
+Pojąć ja nie mogę,, jak się stał ten cud,
+Ze mój drogi Jezus, podjął taki trud.
+To uczynił dla mnie, On z miłości Sam;
+Wiedzie w wieczne życie,, do niebieskich bram.
+„Abba" mogę wołać,,w  Nim radować się
+I w objęciach Zbawcy, odpoczywać śmiem.
+Jezus pozostanie, zawsze Panem mym;
+Amen, alleluja! Wiecznie będę z Nim!
+                                                                                                                                       J. D. Feddersen
+`},
+{ numer: "G19", tytul: "Jezusa sprawiedliwość", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["171"], tekst: `
+C d F C
+Jezusa sprawiedliwość, krew szatą ozdobną moją jest; w niej się ostoję ja w dzień on, gdy wezwą mnie przed Boży tron!
+
+Święty Baranek za mnie zmarł, złożył na krzyżu życia dar, więc świadczę wszędzie śmiało ja, to jest mój Król, najdroższy Pan.
+
+I choćby czystość lilii miał i życie swe za innych dał, to będę tu jak grzesznik stał, co w krwi Jezusa ma swój dział.
+
+Głosić dlatego zawsze chcę: Jezusa krew obmyła mnie, w krwi Jezusowej taka moc, że pierzcha szatan, grzechu noc.
+
+                                                                       Mikołaj Ludwik Zinzendorf (1700 – 1760)
+`},
+{ numer: "G20", tytul: "Miłości Ty się ku mnie skłoń", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["154"], tekst: `
+e  C G D
+Miłości, Ty Się ku mnie skłoń, ja z Tobą wiecznie pragnę być; Ty wiedziesz mnie na cichą błoń, więc serce nurzam w Twoją toń, by lepiej zdołać żyć!
+
+O, światło mego życia dróg, daj mej pochodni jasno lśnić, by ciemnej nocy nie znać trwóg, by w blaskach serce nurzać móc, promiennym życiem żyć!
+
+Radości, niech Twa iskra tli! Nie mogę ciebie w sercu skryć, lecz wśród deszczowych smutnych dni nadziei tęczą mówisz mi, że będę szczęściem żyć!
+
+Ku Tobie krzyżu wznoszę wzrok! Jak bluszcz przy Tobie chcę się wić, do Ciebie więc, kieruję krok, bo choć mnie skryje śmierci mrok, przez Ciebie będę żyć!                                                          George Matheson (1842 – 1909)
+`},
+{ numer: "G21", tytul: "Mój Boże wiem", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "nn", tekst: `
+d  C A d
+Mój Boże, wiem, że czyha śmierć, że przychodzi życia nagły kres; lecz choćby dzień ten nadejść miał, życie weź i drugie daj.
+
+Mój Boże, wiem, że czyha wróg, że wciąż czeka tuż u moich wrót; lecz wiem, żeś Ty u drzwi też był, więc otworzę i będę żyć!
+
+Mój Boże, wiem, że czyha strach, że zagląda do mych okien lęk; lecz choćbym cała tonęła w łzach, doczekam nowego dnia!
+`},
+{ numer: "G22", tytul: "Mów do mnie Panie", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "R. Chalupka", tekst: `
+G D ee  C D G D
+
+Mów do mnie, Panie, by i ja mógł stać się echem Twoich słów, i tych, co smutni błądzą gdzieś, bym tak, jak Ty, też szukać mógł.
+
+O, prowadź mnie, bym też i ja prowadzić innych umiał sam, i abym tak, jak karmisz mnie, nakarmił innych tym co mam.
+
+O, wzmocnij mnie, bym pewnie stał przy Tobie, boś Ty skałą mi, bym ręki Twej się trzymać chciał i życie wiódł ku Twojej czci.
+`},
+{ numer: "G23", tytul: "O, nie błądź dłużej", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "A. Adlof", akordy: false, tekst: `
+e aH7e(H7)
+O, nie błądź dłużej w świecie już i wszystkie troski ziemskie złóż, pójdź z nami w Ojca dom; On czeka tam na dzieci swe On nam przebaczyć winy chce, tam będzie koniec łzom.
+O, synu marnotrawny słysz: wzrok zawstydzony skieruj wzwyż, o, wróć do domu, wróć! Wygląda ciebie Ojciec twój, o, pośpiesz więc, twe kroki zdwój, tęsknotę swoją skróć.
+
+O, pójdź, o, pójdź, o, pójdź,! Niedoli naszej minie czas, o, pójdź, o, pójdź, o, pójdź, Bóg czeka już i woła nas!
+O, pójdź, o, pójdź, o, pójdź,! Choć powrót tak się trudnym zda. O, pójdź, o, pójdź, o, pójdź,! Bóg znowu łaskę swą ci da.
+
+Pójdź z nami, pójdź, i nie błądź sam, my wieczne szczęście znajdziemy tam, gdzie Ojca tron się lśni; powiedzie cię Zbawiciel Twój, On szczęścia ci ukaże zdrój, On raj otworzy ci.
+Pójdź z nami, pójdź, gdzie wieczny blask, gdzie bije źródło Bożych łask, ze światem zerwij złym, swojemu Zbawcy podaj dłoń, na Jego piersi złóż swą skroń, On będzie wodzem twym.
+
+O, pójdź, o, pójdź, o, pójdź,! Tam wszelki ciężar złożysz swój, O, pójdź, o, pójdź, o, pójdź,! Tam skończy się twój ból i znój.
+O, pójdź, o, pójdź, o, pójdź,! Do Zbawiciela pośpiesz wraz, O, pójdź, o, pójdź, o, pójdź,! Nim miłosierdzia minie czas!
+`},
+{ numer: "G24", tytul: "On tylko mnie ocalić mógł", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", tekst: `
+e                                            A             H7                           e
+On tylko mnie ocalić mógł, swą łaską sięgną w grzechów gąszcz,
+e                                                A                 H7                   e
+a teraz On mnie trzyma wciąż, bezpieczna każda z moich dróg. eAHe
+                                                 D    H7                             e
+REF. Cudowna Twoja miłość jest, a łaska darem, który mam.
+                                             D       H7                              e
+Chcę wielbić Ciebie życiem swym na ziemi tu i w niebie tam. DHe
+
+Nie zmieni nikt miłości tej, to przez nią Pan przebaczył mi, jak dziecię wykupione wziął i z sobą me pojednał dni.
+REF. Cudowna Twoja miłość jest...
+
+Pan sercem zbudził serce me, bym rzucił grzech i pyszne ja. Niech szukam w Panu nowych sił, by w cnocie żyć każdego dnia.
+
+REF. Cudowna Twoja miłość jest...
+
+Miłości Jego świeży liść na ziemię spadł z niebiańskich sfer. Mam żagiel i bezpieczny ster w błogosławieństwie żyję dziś.
+
+REF. Cudowna Twoja miłość jest...
+
+                                                                                                                                              E. A. Hoffman
+`},
+{ numer: "G25", tytul: "Podziwiam", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["153", "SP97"], tekst: `
+ a E E a
+Podziwiam, podziwiam niezmiernej miłości czyn, zdumiewa mnie łaska, co tyle zgładziła win. Przejmuje mnie trwoga, gdy pomnę, jak Jezus zmarł, jak za mnie, grzesznika wycierpiał okropność kar.
+
+REF. O, wielki jest to cud, że Jezus kocha mnie, że w świecie dla mnie żył i życie oddał swe ( 2x ) Wielki jest to cud.  CGdE (2x ) a
+
+Podziwiam, że Jezus wspaniały odłożył strój, że ujął się za mną i upór pokonał mój. O, widzę wyraźnie, tej wielkiej miłości ślad, wybawia mnie z grzechu, ozdabia pięknością szat.
+
+REF.  O, wielki jest to cud...
+
+Podziwiam te dłonie zbroczone najświętszą krwią! Na wieki już obraz ten wryty jest w duszę mą. On tylko mą chlubą i w życiu mym będzie lśnił, aż ujrzę Go w chwale i wiecznie z Nim będę żył.
+
+REF.  O, wielki jest to cud...
+
+                                                                                                                            Ch. H. Gabriel (1856 – 1932)
+`},
+{ numer: "G26", tytul: "Za rękę weź mnie Panie", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["SP368"], autor: "J. Haussmann 1825- 1901)", tekst: `
+                           D                                A     Fis                     h      G                   D
+Za rękę weź mnie, Panie, i prowadź sam, aż serce bić przestanie
+A                             D
+u niebios bram.
+Bez Ciebie ani kroku nie zrobię, nie! Stań Ty u mego boku i prowadź mnie. D A Fis h G D A D
+
+Do serca miłosiernie, me serce tul, by zniosło wszystko wiernie i krzyż i ból, niech dziecię Twe przybieży, do Twoich nóg, niech w miłość Twą uwierzy, boś Ty mój Bóg.
+
+Niech ufam Twojej mocy w najgorszy czas: Ty wiedziesz i wśród nocy do celu nas. Za rękę weź mnie Panie, i prowadź sam, aż dusza moja stanie u niebios bram.
+`},
+{ numer: "G27", tytul: "Zawładnij Panie mną", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", rel: ["SP292"], tekst: `
+ e G D e 4x (D)
+Zawładnij  Panie, mną, Bo w Tobie wolność ma,
+Oręża pozbaw rękę mą; Twa moc zwycięstwo da.
+Ja w boju muszę lec, gdy walczę w sile swej;
+Gdy ramię Twe mnie będzie strzec, zwyciężę w mocy Twej.
+
+Omdlałe serce me, brak sił mi w drodze wzwyż
+I chwiejny krok mój, burze złe miotają wzdłuż i wszerz.
+Me pęta mocą Swą, na czas i wieczność skrusz;
+Pojmany tu przez miłość Twą, zwycięsko przejdę już.
+
+Daremne trudy me, bez Ciebie zawsze są
+Swym ogniem przeto rozpal mnie i ożyw mocą Swą.
+Świat Twych nie pozna sług, gdy całym życiem ich
+Nie będzie Duch Twój rządzić mógł, Twej chwały zjawić w nich.
+
+Czystości woli brak, nim Ty posiędziesz ją;
+Do tronu tylko wiedzie szlak przez własną nicość mą.
+Ten mocno będzie stał i przetrwa każdy ból,
+Kto w sercu Twym schronienie miał, tam znalazł życia zdrój.
+                                                                                                             George Matheson (1842 -1906)
+`},
+{ numer: "G28", tytul: "Zbawco prowadź", zrodlo: 'goldy', album: "Bojuj , walcz, zwyciężąj", autor: "nn", tekst: `
+D                                                                             A          G                                                                 D
+Zbawco prowadź zawsze mnie, trudna bowiem ścieżka ma,
+ D                                                                  A         G                                 A                                   D
+chroń od pokus dziecię swe, niech mnie strzeże łaska Twa. W życiu pełno trosk i łez, ja do Ciebie zwracam się; chwyć mą dłoń i wiedź po kres, gdzie wieczności świecą dnie.  DAGD DAGAD
+
+                         A                       D     G
+REF. Dzień po dniu, i w każdy czas, prowadź mnie wśród życia
+D                                          A      G           A                     D
+dróg; łaską Swoją Ty mnie darz, daj przestąpić niebios próg!  ADGD DAGAD
+
+Jam tak chwiejny w wierze mej, często ronię gorzkie łzy, lecz pomocy wzywam Twej: wzmocnij wiarę moją Ty! Obdarz siła, poświęć mnie, ucz przestrzegać Twoich słów, bym gdy skończę życie swe, Ciebie w chwale ujrzeć mógł.
+
+REF. Dzień po dniu...
+
+Chcę o swe zbawienie dbać coraz więcej w każdy dzień; racz mi Swego Ducha dać, by odrodzić serce me. A gdy przyjdziesz w chwale Swej po swój wierny, drogi lud, daj zbawienie duszy mej i w niebieski zabierz gród.
+
+REF. Dzień po dniu...
+`},
+{ numer: "G29", tytul: "Chcę Ci Panie podziękować", zrodlo: 'goldy', album: "Drogi kres", autor: "Karol Golda", tekst: `
+D                      A                      G                        D
+Chcę Ci Panie podziękować za ogrom Twojej miłości,
+D                      A                     G                        D
+Że skłoniłeś się nade mną i wywiodłeś mnie z ciemności.
+   W lustrze widzę Twą przypowieść o synu co ojca porzucił,
+   By w głupocie tracić życie; ojciec czekał by syn wrócił.
+Już myślałem że bez wyjścia jest to marne życie moje,
+I czytając Księgę Wyjścia zobaczyłem wyjście Twoje.
+   Jak Ty z egipskiej niewoli lud swój wiedziesz ukochany,
+   Chociaż Cię prawie nie znali, zrywasz jarzma ich kajdany.
+Jak wypuszczasz ich na wolność z rąk potężnego tyrana,
+Krwią Swą znaczysz że są Twoi; celem Ziemia Obiecana.
+   Ta historia serce moje dziwną wiarą napełniła,
+   Że Ty wiesz  ,którzy są Twoi i że w Tobie moja siła.
+
+Serce moje dziś raduje obraz mężów Twoich Boże,
+Nie ma wśród nich supermenów, każdy z nich to zwykły człowiek.
+   Nie masz względu na osobę, czy to Żyd, Grek, czy Saracen.
+   Nie potrzebujesz kościołów, nie potrzebne Ci pałace
+Ręką ludzką zbudowane, całe w swej okazałości.
+Ty czekasz na człowieka , chcesz jego szczerej miłości.
+
+Mogę tylko dziś zapłakać nad wielką moją marnością,
+Że podłego tak robaka kryjesz Swą sprawiedliwością.
+   W swojej nędzy chcę zawołać ,że Ty siłą jesteś moją!
+   Chociaż obok padnie wielu, Ty doprowadzisz do celu.
+`},
+{ numer: "G30", tytul: "Czeka od wielu lat", zrodlo: 'goldy', album: "Drogi kres", autor: "Karol Golda", tekst: `
+a                         C  Ga                              C   G
+Czeka od wielu lat; Ukochany ma przyjść.
+Wyśmiewana przez świat, jednak pragnie z Nim być.
+Wtulić się w piersi Mu i zapomnieć że już,
+Minął rozłąki ból, a kochany jest tuż.
+   Co dzień bada czy czas ten nastąpić dziś ma.
+   Spotkać się twarzą w twarz, pobiec z Nim w wieczną dal.
+   Kiedy przyjdzie ten dzień, tak gotową być chce…
+   Lampa w dłoni a w niej : ogień tęsknoty jej.
+Tak już pragnie tam być, tak się cieszy już tym
+Że tam miliony lat… a najbardziej że z Nim!
+`},
+{ numer: "G31", tytul: "O czy widzisz świat znękany?", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP493"], tekst: `
+ a                                                   d                     a
+O czy widzisz świat znękany? Tylko miłość ma tę moc,
+    d                   G                     a             E             a
+By zagoić jego rany, światło zlać w tę ciemną noc.
+Szczęścia wcale nie zna świat, choć go kwieciem darzy maj,
+Nic w nim oprócz złud i zdrad. Tylko miłość jemu daj!
+   Ref: Miłość tak jak słońca żar koi serca ciepłem swym,
+           Choć to trudno nieść ten dar w Bożej mocy w świecie złym.
+Jeśli szczere masz pragnienie nieść dla wszystkich wzdłuż i wszerz
+Pomoc ,radę, pokrzepienie, tylko miłość z sobą bierz.
+Miłość ta podniosła cię i ujęła twoją dłoń,
+Więc i ty w nią uzbrój się i do bliźnich z nią się skłoń
+      Ref: Miłość tak jak słońca żar ….
+Nieraz duszom wszystko znika ,co  radością było im,
+Ciebie miłość niech przenika, niech ją widzą w życiu twym.
+Chce jej zaznać każdy człek .Jeśli bóle leczyć chcesz
+Nie pomoże inny lek,- tylko miłość podać śpiesz!
+      Ref: Miłość tak jak słońca żar …
+Jeśli imię twe wpisane w księgi wiernych Bożych sług,
+Jest ci serce nowe dane, byś miłować wszystkich mógł.
+Tą miłością wciąż masz żyć! A to hasło sobie weź:
+„Chcesz-li użytecznym być, tylko miłość  wszędzie nieś!”       J. Paul
+`},
+{ numer: "G32", tytul: "Drogi kres", zrodlo: 'goldy', album: "Drogi kres", rel: ["185"], autor: "Karol Golda", tekst: `
+D                           G              D
+Drogi kres coraz wyraźniej, bliżej,
+D                                       A
+Mijają wieki, lata, pory i dni.
+D                    G            D
+Myśli ma leć do Pana wyżej ,
+D                                           A          D
+Wszak widzisz życie tutaj to parę chwil
+      Nie wiem jak, Pan do mnie dotarł,
+      Cieszę się bardzo że On znalazł mnie,
+      Choć zapierałem się jak ten idiota,
+      Na mnie też okazał miłosierdzie Swe.
+Gdy do mnie dotarł ze swym słodkim słowem
+Poznałem, przed Nim nie mogę się skryć,
+I jedna myśl zaprzątnęła mi głowę:
+Że ja ,bez Niego, nie chcę dłużej już żyć.
+     Przekonał mnie, o Swej wielkiej miłości,
+     Która zawiodła Go za mnie na śmierć.
+     O grzechu ,sądzie, o sprawiedliwości,
+     I że mieszkanie w niebie ma dla mnie też.
+O Panie mój ,jesteś taki cudowny!
+Niech Ciebie chwali mój każdy krok.
+Ty niewolnika czynisz swobodnym,
+głuchym słuch przywracasz, a ślepym wzrok.
+`},
+{ numer: "G33", tytul: "Gdyś się całkiem oddał Panu", zrodlo: 'goldy', album: "Drogi kres", rel: ["202", "SP260"], autor: "J. Meyer", tekst: `
+d                            C        d         C                                      d
+Gdyś się całkiem oddał Panu, wtedy z ziarna wzrasta źdźbło;
+d                        C      d         C                                     d
+Duszę, tak przygotowaną, Duch na rolę zmienia Swą.
+                 C                d               C                             d
+Lecz ,ach, ileż na tej roli widzi chwastów Pański wzrok!
+             C                          d              C                    d
+Pozwól kornie, choć to boli by ją zorał Ducha pług.
+   Chcesz-li złożyć sił dowody, z siłą się do pracy rwać,
+   Pan je złamać musi wprzódy, by mógł Swoich sił ci dać.
+   Trzeba konać, trza umierać, z Panem iść na krzyża pień.
+   By mógł spalić, by mógł ścierać w duszy twojej grzechu rdzeń
+Niech to jednak cię nie trwoży, mocno wierz i porzuć strach!
+Gdy twe siły złamie ,zburzy, nowych sił zbuduje gmach.
+Gdzie nie staje siły tobie, tam majestat stawia Swój;
+Do Swej pracy cię sposobi, w błogosławieństw zmienia zdrój.
+    Przygotuje dróg tysiące, wskaże tysiąc pięknych dzieł;
+    Twoje szaty jaśniejące da oglądać spoza mgieł.
+    Możesz wtedy rzec o sobie ,gdy cię Jego kształci wpływ:
+    Już nie żyję, jużem w grobie, Chrystus tylko we mnie żyw.
+`},
+{ numer: "G34", tytul: "Gdzie jest mój dom", zrodlo: 'goldy', album: "Drogi kres", autor: "Karol. Golda", tekst: `
+a
+Gdzie jest mój dom, gdzie jest mój zbór?
+G                              a
+Gdzie miejsce me, gdzie pokój mój?
+a
+Wędrówki cel, w górze tam lśni,
+G                              a
+Chcę dotrzeć tam, pragnę tam być.
+Choć wszystko mnie, tu ciągnie w dół,
+W Twojej Krwi wiem, że jestem Twój.
+
+Tęsknota ma, niech doda sił
+Otwarte drzwi ,w drzwiach stoisz Ty.
+Z nadzieją sercu, obok niej wstyd.
+W mych oczach łzy, nie widzę nic.
+I słyszę głos radosny Twój:
+Przynieście mu , najlepszy strój,
+Wesela czas rozpocząć już
+Bo ten co zmarł dzisiaj jest żyw!
+Muzyko graj, radość niech brzmi,
+Bo wrócił syn ,krew z mojej krwi!
+`},
+{ numer: "G35", tytul: "Jak będzie nam", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP569"], tekst: `
+ a                                           C
+Jak będzie nam, gdy po skończonym boju,
+G                                           a             G
+Ciężkim ,ostatnim przewalczonym już,
+                    a                                C
+Z obczyzny się przeniesiem do pokoju,
+         G                                      a          G
+Przez bramę wieczną ,do Ojczyzny dusz!
+Gdy resztę z naszych nóg strząśniemy pyłu,
+Z oblicza zetrzem pot ostatni raz,
+Gdy ujrzym to, co nieraz nas krzepiło
+I nową mocą napełniło nas.
+   Jak będzie nam, gdy staniem tam oblani
+   Jasnością wieczną niegasnących zórz,
+   Gdzie ,o rozkoszy, nic nas już nie zrani,
+   I grzech ,i krzyż przestaną nękać już.
+   Gdy Pan skinieniem wezwie nas prawicy,
+   A my spokojni, nie znający trwóg,
+   Staniemy przed Nim jako domownicy,
+   I gdy nas jak Swe dzieci przyjmie Bóg.
+                  F                                       C
+Jak będzie nam, gdy dusza wyzwolona
+      G                                  a        G
+W skrzydła uderzy, aby lecieć tam,
+                     F                                  C
+Skąd Bóg wyciąga do niej Swe ramiona
+   G                                       E
+I chce ją wieść do Swego raju bram.
+                    a                                          C
+Gdy z ócz zasłona wszelka wreszcie spadnie,
+       G                                     a              G
+Jak przed blaskami słońca pierzcha zmrok;
+               a                                    C
+Kiedy widzenia zachwyt nas ogarnie
+   G                               E
+I Boży tron olśniony ujrzy wzrok.
+   Jak będzie nam, gdy głos usłyszym Pana:
+   „Błogosławieni, pójdźcie, pójdźcie wraz!”
+   I błyśnie ku nam Zbawcy twarz świetlana,
+   Co kiedyś pełna była krwawych zmaz!
+   Gdy w oczy spojrzym, niegdyś zapłakane
+   Przez zatwardziałość serc, przez mnóstwo win;
+   Gdy rany ujrzym, ach, dla nas zadane,
+   Przez które nas odkupił Boży Syn!
+Jak będzie nam ,-o nie widziały oczy
+I nie słyszały uszy, jakich łask
+Wspaniałość wieczna w niebie nas otoczy,
+Gdy wzgórz Syjonu cudny ujrzym blask.
+Więc w górę pnijmy się po stromej drodze I niech nie zraża nas pielgrzymki trud;
+Daj, Panie, stanąć utrudzonej nodze U jasnych, tryumfalnych raju wrót!
+                                                                                                                               K. J. F. Spitta
+`},
+{ numer: "G36", tytul: "Jako pasterz dobry", zrodlo: 'goldy', album: "Drogi kres", rel: ["172", "SP601"], tekst: `
+D                    G                      A              D
+1. Jako pasterz dobry ,Panie, zawitałeś pośród nas.
+D                         G                          A                             D
+W radość hojny, w zmiłowanie, będziesz trzodę Swoją pasł.
+        G                     A                       D                 G
+    Ref. Wiedziesz na zielone pasze znalezione owce Swe,
+   D                            G                     A               (1A)   (2  D)
+Wiernie dbasz o dusze nasze, od upadków chronisz je.
+
+2. Któż to pojmie, któż wysłowi czym dla swoich jesteś trzód?
+Ty zaradzisz wnet brakowi, wiedziesz je do cichych wód.
+
+    Ref. Wiedziesz na zielone pasze…
+
+3. Gdy złośliwy wróg ogarnie, Ty potęgę jego zgnieć;
+Coraz większe  w Swą owczarnie, coraz większe rzesze wiedz!
+                                                                                    K. B. Garwe
+`},
+{ numer: "G37", tytul: "Jam w grzechach niegdyś martwy był", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP264"], autor: "E. Gebhardt", tekst: `
+    e                                    C
+Jam w grzechach niegdyś martwy był,
+  D                              e
+Zwątpiłem w sercu swym,
+        e                       C
+Lecz teraz Chrystusowa śmierć
+   D                    e
+I życie zyskiem mym.
+              G                              D
+     Ach, cóż za wieść; więc śmiem i ja
+          C                 D       e
+     Do Twych się uciec ran!
+         G                        D
+     O Chryste ,jam na wieki Twój,
+           C           D       e
+    Boś Ty mój Bóg i Pan.
+O wysokości ,gdzież twój szczyt,
+O toni, gdzież twe dno?
+Miłości kruszysz serca głaz,
+Uzdrawiasz duszę mą.
+     Ach, cóż za wieść…
+Niewdzięczne, zimne serce me
+Od Pana stroni wciąż.
+Zapałaj świętym ogniem ty,
+Do nieba w górę dąż!
+       Ach, cóż za wieść…
+Choć żyję ,nie żyję ja,
+W Chrystusie życie me.
+On kocha mnie po wszystek czas,
+Za mnie poświęcił się.
+`},
+{ numer: "G38", tytul: "Jezu życia mego życie", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP49"], autor: "E. Chr. Homburg", tekst: `
+C                          a          C                                     a
+Jezu życia mego życie, Jezu, śmierci śmierci   mej,
+C                                a            C                                 a
+Tyś to dla mnie tak obficie  męki znosił w duszy Swej;
+           C                     a                     C                        a
+Dałeś bić się, ukrzyżować, by od śmierci mnie zachować.
+             C                     a                      C                    a
+Za przelanie Twojej krwi, Wieczne Panie dzięki Ci!
+   Za mnie Ty znosiłeś Panie ,szyderstw i potwarzy rój,
+   Uwięzienie , razy ,plwanie, sprawiedliwy Zbawco mój;
+   Byle tylko mnie ocalić i szatańską moc obalić.
+   Za przelanie Twojej krwi niezliczone dzięki Ci!
+Ciebie bez litości bito, bym ja wolny był od mąk;
+Bluźnierstwami Cię okryto, abym ja odetchnąć mógł.
+Zawisnąłeś bez ochłody ,abym ja mógł wejść na gody.
+Za Twe rany, za Twe łzy tysiąckrotne dzięki Ci!
+   Ciebie okrył świat niesławą, Tyś cierpliwie znosił znój     Nawet śmierć poniosłeś krwawą,za mnie dałeś żywot Swój.
+   Mnie to chciałeś uratować, chwałą Swą ukoronować.
+   Póki życie we mnie tkwi, niezliczone dzięki Ci!
+Twą pokorą zapłaciłeś za wyniosłą pychę mą;
+Gorzką śmierć mi osłodziłeś, Zbawicielu , śmiercią Twą.
+Im jest większa hańba Twoja, tym zacniejsza chwała moja.
+Póki życie we mnie tkwi , niezliczone dzięki Ci!
+   Dzięki Jezu mój kochany, za zebrany w śmierci plon,
+   Za Twe męki, za Twe rany, za męczeński, gorzki zgon;
+   Za Twą trwogę, za Twe drżenie, niezliczone udręczenie,
+   Za przelanie Twojej krwi wieczne, wieczne dzięki Ci!
+`},
+{ numer: "G39", tytul: "Już bez zakonu", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP268"], tekst: `
+  e                               D
+Już bez zakonu - o, błogie życie!
+                                        e
+ Jezus wolnością darzy obficie
+                                          D
+On doskonale tu zbawia nas,
+                                H                      e
+Ma moc krew Jego po wszystek czas.
+      Wiecznie wolny! Starte już zło                   G D
+      Wiecznie wolny! Grzeszny wierz w to!      D e
+      Chrystus uwalnia zupełnie nas,                  G D
+      Ma moc krew Jego po wszystek czas.        D H e
+Nie ma w Chrystusie już potępienia !
+Wszystko co przyrzekł, w Nim się wypełnia!
+Do mnie przychodźcie! Tak woła nas,
+Ma moc to słowo po wszystek czas!
+      Wiecznie wolny! Starte już zło…
+O dzieci Boże wyście wybrane
+W szczęściu, w radości żyć tutaj w Panu;
+ Pełnię zbawienia obierzcie raz,
+ma moc śmierć Pańska po wszystek czas!
+      Wiecznie wolny! Starte już zło…                    P. P. Bliss
+`},
+{ numer: "G40", tytul: "Już słoneczko", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP659"], autor: "P. Sikora", tekst: `
+a                        E             a E a
+Już słoneczko jasne pola ozłociło,
+            C                           G                  C G C
+Lecz jaśniejsze w sercu słońce zagościło.
+          G                                                        a E a
+Na zielonych łąkach błyszczy w słońcu rosa;
+                  a                        E                      a E a
+Gdy mam Ciebie, Jezu w sercu lśnią niebiosa.
+     Za Tobą spoziera tęsknie moje oko,
+     Grzechy mię bez Ciebie wtrącą w noc głęboką.
+     Kwiatek do kwiateczka chciwie się nachyla;
+     W Twojej społeczności piękna każda chwila.
+Już ogarnia pola święta ,ranna cisza;
+Pokój, który dajesz, wszelką myśl przewyższa.
+Pędzą już pasterze na pastwiska stada;
+Z Tobą, mój Pasterzu, dusza pójdzie rada.
+     Nieraz w gęstych chmurach słońca blaski gasną;
+     O ,niech Twe promienie wciąż mi świecą jasno,
+     Przebodź, me słoneczko, duszę mą zaspaną,
+     By mnie obudziło w niebie wieczne rano
+`},
+{ numer: "G41", tytul: "Kiedy pieśń", zrodlo: 'goldy', album: "Drogi kres", autor: "nieznany", tekst: `
+Kiedy pieśń Cię nasza chwali,           e G
+niech się z naszych serc oddali          De
+Wszelki pozór, wszelki kłam;            De
+Daj nam modlić się w prostocie,       D
+czystym sercem wołać do Cię           e
+Takim jak je widzisz Sam                  Dhe /x2
+    Niechaj Duch nas Twój  oświeci,
+    Ojcze nasz ,my  Twoje dzieci,
+    Twej miłości pragniem łask
+    Niech Twa dobroć nami włada,
+    W dusze nasze niechaj pada
+    Wspaniałości Twojej blask
+O, rozpromień nasze czoła
+Swą radością i do koła
+Do tęskniących dzieci przyjdź.
+By się wiary naszej siła
+Z Tobą wiernie zespoliła,
+Z Tobą wiecznie mogła żyć.
+    Oświeć Panie łaską Swoją
+    Tych, co z nami tutaj stoją,
+    Lecz nie znają jeszcze Cię!
+    Niech ich miłość Twoja z nami
+    Złączy łaski Twej więzami,
+    By oddali Tobie się.
+O, wierzymy ,dobry Panie,
+Że nad nami zmiłowanie
+Twoje po wsze czasy trwa.
+Daj to poznać każdej duszy,
+Co się w świata błąka głuszy,  Że pasterza w Tobie ma.
+`},
+{ numer: "G42", tytul: "Niebezpieczny to stan", zrodlo: 'goldy', album: "Drogi kres", tekst: `
+ e                                     a
+Niebezpieczny to stan, gdy opuszcza Cię Pan,
+             G                              H
+Gdy cię Boży nie sięga już głos.
+              e
+Nowych wrażeń wciąż chcesz,
+                 a
+z pustym tłumem w mrok mkniesz,
+            G                H               e
+Czy to warto, czy warto tak żyć?
+                 D
+     Czyś obliczył już koszt, jeśli stracisz swój los,
+                     e
+     Choćbyś zdobył na własność ten świat?
+               D
+     Co zyskałeś ty, co, gubiąc duszę tu swą?
+                e                  H               e
+     Czy to warto, czy warto tak żyć?
+Ty nie wahasz się nie ,wieczne szczęście dać swe
+Za marności tak rwącą się nić.
+Grzechu błysk wabi cię, w zdradną toń rzucasz się,
+Czy to warto, czy warto tak żyć?
+     Czyś obliczył już koszt, jeśli stracisz swój los…
+Póki Boży głos brzmi, i otwarte są drzwi,
+Pośpiesz w Bożej miłości się skryć.
+Zlicz stracone swe dni, potem powiedz i ty:
+„O nie warto, nie warto tak żyć”
+     Czyś obliczył już koszt, jeśli stracisz swój los…
+                                                                                                                                                       A.    J. Hodge
+`},
+{ numer: "G43", tytul: "Panie, Ty Sam", zrodlo: 'goldy', album: "Drogi kres", autor: "K. Golda", tekst: `
+Panie, Ty Sam nazywasz mnie Swoim przyjacielem,      D A
+Przyznam, że jakoś dziwnie zawstydza mnie ten fakt.    A D
+Gdyż przeciwności w swoim życiu widzę  tak wiele,      DA
+Bym ja sam mógł się przyjacielem Twoim zwać.            AD
+    Panie Ty Sam nazywasz mnie Swoim przyjacielem
+   Wiadomość ta nadzieję wzbudza w sercu mym,
+   I mimo to że przeciwności  ,w swoim życiu widzę tak wiele
+   To Ty Sam nazywasz mnie przyjacielem Swym
+Ale wiem że to wszystko z zasług Twoich, Panie,      h Fis
+Do krzyża Swego Ty cyrograf win przybiłeś mój,       Fis  h
+Wykonałeś to, czego nikt wykonać nie był w stanie,  h  Fis
+Otwarłeś nieba drzwi i niezgody zburzyłeś mur.       Fis  h
+     Panie, Ty Sam nazywasz mnie Swoim przyjacielem…
+Ale wiem że to wszystko  z zasług Twoich, Panie.
+W woli Ojca Ty na hańbę wydałeś Siebie Sam.
+Przez Twoje życie, śmierć i zmartwychwstanie,
+Dzisiaj nadzieję i sprawiedliwość w Twoim dziele mam.
+     Panie, Ty Sam nazywasz mnie Swoim przyjacielem…
+Dzisiaj wiem, że żaden człowiek nie jest Tobie obojętny
+Przez wiarę każdy może w Tobie się skryć.
+Ogrom miłości Twojej jest mi wciąż niepojęty,
+Że taki ktoś jak ja dzisiaj dzieckiem Twoim może być.
+`},
+{ numer: "G44", tytul: "Pewien, jestem pewien", zrodlo: 'goldy', album: "Drogi kres", autor: "Karo Golda", tekst: `
+E                           A
+Pewien, jestem pewien
+E                                                 H
+Że Pan mnie zbawił, za mnie poszedł na śmierć,
+E                           A
+Pewien, jestem pewien
+E                                   H             E
+Że tylko przez Jezusa przelaną krew.
+Pewien ,jestem pewien
+Że darmo z łaski Pan dziś zbawia mnie.
+Pewien, tego pewien
+Że na Golgocie ,wtedy, wykonało się!
+`},
+{ numer: "G45", tytul: "Raduj się wielce", zrodlo: 'goldy', album: "Drogi kres", autor: "nieznany", tekst: `
+G                            H
+Raduj się wielce córko Syjonu,
+C                       D               G
+ oto do ciebie idzie twój Król
+G                             H
+Co niegdyś zstąpił z chwały Swej tronu,
+C                             D                   G
+ aby wziąć na się grzech twój i ból.
+G                                   e
+Pośpiesz, o pośpiesz, chwałę i cześć
+C                           D                   G
+Zbawcy Królowi swemu dziś nieść !
+     Oto łagodny, boski i cichy,
+     Do ciebie córko Pan idzie już;
+     Dajże mu serce wolne od pychy,
+     Palmy gałązki u stóp Mu złóż.
+     Pośpiesz ,pośpiesz, chwałę i cześć
+     Wraz z wiernym ludem Panu dziś nieść!
+Chwałą ,hosanna, chwałą zaiste,
+Błogosławiony Dawida Syn!
+Twoja przeczysta dusza o Chryste
+Wzięła na siebie ogrom mych win.
+Śpieszę więc, śpieszę chwałę i cześć
+Zbawcy Królowi swemu dziś nieść!
+     Raduj się wielce córko Syjonu,
+     Wszak dziś do ciebie przybył twój król;
+     Zstąpił z światłości chwały Swej tronu,
+     Grzech twój chce zmazać, koić twój ból.
+     Pośpiesz więc, pośpiesz chwałę i cześć
+     Wraz z wiernym ludem Panu dziś nieść!
+`},
+{ numer: "G46", tytul: "W górze powyżej gwiazd", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP654"], autor: "M. Roy", tekst: `
+ a                  d          a         G                                a
+W górze powyżej gwiazd miasto prześliczne znam,
+ C                             G                                d                 a
+ /Błogie mieszkanie, błogie mieszkanie Jezus gotuje tam/x2
+
+ Pierzchła ponura noc, jasnym spłoszona dniem;
+      Grzech nie zamąci , grzech nie zamąci
+      Pląsów radosnych w nim.
+Ustał tam płacz i jęk, nie ma bolesnych łkań,
+    Tam odpoczynek, tam odpoczynek
+    Śmierci spłacona dań.
+Miłych nie zrani serc tam rozłączenia ból,
+     Bo żyją wiecznie, bo żyją wiecznie
+     Wśród błogich rajskich pól.
+Kto mnie zawiedzie kto,  w ten przeradosny świat,
+    Gdzie nieprawości,  gdzie nieprawości
+    Już nie masz, ani wad?
+ Kto zaprowadzi mnie do tych perłowych bram?
+      Może to tylko, może to tylko
+     Jezus uczynić Sam.
+`},
+{ numer: "G47", tytul: "Raz skończy się", zrodlo: 'goldy', album: "Drogi kres", rel: ["SP655"], tekst: `
+C                         G                            C
+ Raz skończy się dźwięk zwykłych pień
+    C            F          D               G
+    I struny pękną, przyjdzie noc;
+    C                        G              C
+    Lecz błogo mi- za krotki dzień
+     C                      F       G             C
+    Mnie wzbudzi Króla wieczna moc.
+
+              C                                                 G
+    Ref.  Tam zabrzmi psalm: Spełniło się!
+     G                                   C
+     Jedynie łaska zbawia mię!
+     C                                                 G
+     Tam zabrzmi psalm: Spełniło się!
+     G           F         G          C
+     Jedynie łaska zbawia mię!
+
+Raz schyli się me ciało proch-
+    Ja nie wiem gdzie, i nie wiem dnia,
+    Lecz pewnym jest, że Jezus –Bóg
+    Dla mnie tam w górze miejsce ma.
+      Ref.  Tam zabrzmi …
+ Raz –może tak u schyłku dnia
+    I mnie doleci Pański zew:
+    Chodź, pracę skończ, dziecino ma,
+    By spocząć już wśród rajskich drzew!
+Ref.  Tam zabrzmi ...
+Raz i mnie Pan otworzy drzwi,
+    Tej chwili cicho czekać chcę;
+    Ma lampa płonie, radość lśni,
+    Że dusza z Nim połączy się!
+ Ref.  Tam zabrzmi ...
+                                                                                    F. J. Crosby
+`},
+{ numer: "G48", tytul: "Kiedyś z końcem dnia dotrę nad rzeki tej brzeg", zrodlo: 'goldy', album: "Hymny", autor: "muz.Chas.E.Durham; tłum. K. Golda", tekst: `
+D
+Kiedyś z końcem dnia dotrę nad rzeki tej brzeg,
+         A                              D
+Gdy ostatni owionie mnie żal,
+           D
+Ten co wskaże mi drogę będzie czekał mnie tam,
+           A                                       D
+Bym nie musiał przez Jordan iść sam.
+
+               G                                    D
+Wiem nie muszę przez Jordan iść sam,
+          A                                      D
+Jezus śmiercią Swą spłacił mój dług
+I na końcu mój Pan
+           G
+Będzie czekał mnie tam
+                A                                  D
+Bym przez Jordan nie musiał iść sam.
+
+Często ból i samotność ogarniają mnie,
+I przyjaciół wokoło wciąż mniej.
+Jedna myśl mnie pociesza ,nadzieję w niej mam;
+Że przez Jordan nie będę szedł sam.
+
+Wiem nie muszę przez Jordan iść sam,...
+
+Fale smutku, kłopotów przygnieść ciągle mnie chcą.
+O swych Zbawca się troszczy, to wiem,
+I do końca podróży duszę zachowa mą,
+I przez Jordan przeprowadzi mnie On.
+
+Wiem nie muszę przez Jordan iść sam,…
+
+i won’t have to cross Jordan alone
+tekst; Thomas Ramsey 1905-1997
+`},
+{ numer: "G49", tytul: "W Twej obecności mój Panie", zrodlo: 'goldy', album: "Hymny", autor: "tłum. K. Golda", tekst: `
+D
+W Twej obecności mój Panie
+       A                          D
+Zdumiewa mnie myśl ta;
+      G                           D
+Ty święty jak byłeś w stanie
+     A                              D
+Pokochać grzesznika jak ja.
+
+D
+Jak cudownie, jak wspaniale,
+A
+Wciąż ma pieśń tak będzie brzmieć,
+D
+Jak cudownie, jak wspaniale,
+A                     D  A  D
+Takiego Zbawiciela mieć.
+
+„Nie moja wola lecz Twoja”
+Wołałeś za mnie tam.
+Łzy potu z krwią z Twego czoła
+Wylewałeś za mnie Sam.
+
+Wpatrzeni w Ciebie anieli,
+Chcąc zmniejszyć ,Panie Twój znój,
+Tej nocy wspierać Cię chcieli
+Gdy za mnie toczyłeś bój.
+
+Ty z kajdan mnie uwolniłeś
+Na Siebie biorąc mój grzech,
+Do krzyża winy przybiłeś
+Tam cierpiąc zamiast mnie.
+
+Gdy ujrzę Ciebie już w chwale
+Tam w czystej krainie tej,
+Ma radość będzie wytrwale
+O miłości śpiewać Twej.
+
+My Savior’s Love
+tekst i muz.Charles H. Gabriel 1905
+`},
+{ numer: "G50", tytul: "Już kolejny raz przychodzimy tu", zrodlo: 'goldy', album: "Hymny", autor: "tłum. K. Golda", tekst: `
+G
+Już kolejny raz przychodzimy tu
+                                   D
+By połączyć chwały pieśń.
+       G
+Znów opowieść o Zbawicielu snuć
+                     D      G
+I w radości oddać cześć.
+
+                       C
+W Twój Dom, Panie nasz,
+         G
+Przychodzimy, Twój lud,
+                                    D
+Pewni Zbawco Twoich łask.
+           G
+Czcić będziemy Cię
+Według Biblii dróg,
+                           D          G
+Jak w ciemności światła blask.
+
+Jak w minionych dniach podpierałeś nas
+I jak strzegłeś naszych dróg.
+Wiodąc tam gdzie Twego światła blask,
+Gdzie ciemności nie ma już.
+
+Miłość bratnia niech jednoczy nas,
+Tego chcesz od dzieci Swych.
+Wola Twa w nas niech się spełnia tu
+Tak jak wśród aniołów Twych.
+
+Niech modlitwy nasze wznoszą się
+Jak kadzidła słodka woń,
+Chwałę przyjm i wdzięczność z naszych serc
+Co składają Tobie hołd.
+
+Opening Song
+Charles Wesley Naylor 1874-1950
+`},
+{ numer: "G51", tytul: "Bogu niech będzie chwała", zrodlo: 'goldy', album: "Hymny", autor: "muz.;George Washington Doane 1799-1859; tłum.. K. Golda", tekst: `
+         A                    E
+Bogu niech będzie chwała
+                             A
+Bo cud wielki się stał,
+            D          A
+Że tak Świat umiłował
+          H               E
+Syna Swego nam dał,
+        A                  E
+Który oddał Swe życie
+                             A
+W przebłaganiu za grzech,
+           D             A
+Bramę Nieba otworzył
+          E                A
+Abyś wiarą mógł wejść.
+
+         A
+Pana chwal! Pana chwal!
+                            E
+Ziemio słysz Jego głos.
+Pana chwal! Pana chwal!
+                      A
+Radości pieśń wznoś
+                        E
+Do Ojca przez Syna ,
+                   A
+Jezusa dziś przyjdź
+    D            A
+I oddaj Mu chwałę
+      E                    A
+Byś wiecznie mógł żyć.
+
+Doskonałe zbawienie
+Odkupienie we Krwi;
+Obietnica od Boga
+Dana tobie i mi.
+Najpodlejszy przestępca
+Który ufa dziś w Nim,
+Od Jezusa otrzyma
+Przebaczenie swych win.
+
+Wielkich rzeczy dokonał
+I nauczył nas ich.
+Wielką też dał nam radość
+W Jezusie już dziś.
+Stokroć większe zdziwienie
+Będzie, wierzę ja w to,
+Radość i uniesienie
+Gdy ujrzymy już Go.
+
+                            To God be the Glory
+                            tekst;Fanny Crosby 1820-1915
+`},
+{ numer: "G52", tytul: "Rozgłaszajcie wszędzie wieść", zrodlo: 'goldy', album: "Hymny", autor: "muz.William James Kirkpatrick 1838-1921; tłum.. K. Golda", tekst: `
+            G
+1. Rozgłaszajcie wszędzie wieść
+              C
+Tam gdzie tylko człowiek jest,
+              G
+Tam gdzie ludzkie serca drżą,
+               D
+Tam gdzie troski karki gną.
+           G
+Chrześcijański ludu nieś
+             C
+Wszędzie tę radosną wieść:
+        G            D            G
+Pocieszyciel przyszedł już!
+
+Ref. Pocieszyciel przyszedł już!      G
+        Pocieszyciel przyszedł już!      C
+        Duch Święty z Nieba dan,       G
+        Spełnienie Ojca Słów.             D
+        Rozsiewajcie wszędzie wieść    G
+        Tam gdzie tylko człowiek jest;    C
+        Pocieszyciel przyszedł już!    GDG
+
+2. Długa już minęła noc
+   I poranku wstaje świt,
+   Co ucisza ludzki jęk
+   I straszliwy duszy krzyk;
+   Gdy nad wzgórzem złoty dzień
+   Szybko się przybliża ten;
+   Pocieszyciel przyszedł już!
+               3. Oto wielki Królów Król
+                   Niesie dziś na skrzydłach Swych,
+                    Uzdrowienie wszystkich dusz,
+                    Uwolnienie z wszystkich win.
+                    A przez puste cele brzmi
+                    Dzisiaj tryumfalny hymn:
+                    Pocieszyciel przyszedł już!
+4. Nieskończona Miłość ta!
+    Jakby ten mój język mógł,
+    Śmiertelnikom sprawę zdać
+     Że ich w łasce kocha Bóg.
+     Że ja ,dziecko piekła, dziś
+     Mogę Jego pięknem lśnić;
+     Pocieszyciel przyszedł już!
+                 5.  Zaśpiewajcie głośno pieśń
+                      By ją echem w Niebo wznieść,
+                      Bo dziś z góry wszystkim w dół
+                      Płynie przeradosna wieść,
+                      O miłości która wciąż
+                      Brzmi jak wiecznie piękny ton:
+                       Pocieszyciel przyszedł już!
+The Comforter Has Come
+tekst Francis Bottome 1823-1894
+`},
+{ numer: "G53", tytul: "Zamierzam dalej iść", zrodlo: 'goldy', album: "Hymny", autor: "tłum.. K. Golda", tekst: `
+     D
+Zamierzam dalej iść
+     G                      D
+Tryumfu wieniec wziąć,
+O wiarę walczyć zamiar mam
+      E                      A
+Aż życia przyjdzie kres.
+       D
+Nie cofnę się już, nie,
+    G                  D
+Porażko odejdź precz,
+Bo Bóg da mi zwycięstwo
+        A               D
+Jeśli chcę dalej biec.
+
+         D
+Chcę biec, wciąż biec,                    D
+G           D
+Do celu biec,                                  GD
+Tam gdzie tryumfu wieniec
+      E                 D
+Chcę biec ,chcę biec.                   AD
+
+Gdy stanie kiedyś wróg
+By drogę zamknąć mi,
+Gdy przyjdzie prześladowań czas
+Zapłoną stosy znów.
+U boku z Panem mym,
+Z pokojem w duszy mej,
+Bez względu jak gorący bój
+Ja chcę osiągnąć cel.
+
+Korona błyszczy już
+Co Pan zgotował mi,
+Przygotowany widzę Dwór,
+Z daleka pięknem lśni.
+Czy zdarzeń jakichś ciąg
+Pozbawi prawa mnie?!
+Do miasta Tego będę biegł
+Aż w nim osiągnę cel.
+
+Tak naprzód idźmy więc,
+Niech serca płoną w nas,
+I śnieżny sztandar wznieśmy wzwyż
+Z imieniem Jezus nań.
+Już pierzcha całe zło,
+Otwarte Nieba dzrzwi;
+Więc zaproś mnie bym też tam biegł
+Gdzie wieczna chwała lśni.
+
+I’m Going On
+Charles Wesley Naylor 1874-1950
+Andrew Linnaeus. Byers 1869-1952
+`},
+{ numer: "G54", tytul: "Przyjdź ,o źródło błogosławieństw", zrodlo: 'goldy', album: "Hymny", autor: "tłum.. K. Golda", tekst: `
+             G                       D
+Przyjdź ,o źródło błogosławieństw
+                C          (D)  G
+W pieśni nastrój serce me.
+          G              D
+Łaski rzeki nieustanne
+             C           (D)      G
+Zwą by głośno chwalić Cię.
+              G           C          G
+     Melodyjnych ucz sonetów
+                G             C          G
+      Które z Niebios chwałą brzmią.
+                 G                         D
+Wciąż wpatrzony w miłość Twoją
+            C        (D)       G
+Widzę ogrom łaski w niej.
+
+Eben-ezer mój dziś wznoszę
+Z Twej pomocy jestem tu.
+W woli Twojej Ciebie proszę
+Byś bezpiecznie w Dom Swój wiódł.
+     Jezus szukał gdy błądziłem
+     Jak zgubioną owcę Swą.
+Z niebezpieczeństw uratował
+Swoją drogocenną Krwią.
+
+Chcę jak dłużnik być skazany,
+Więc błądzące serce me
+Niech Twa łaska ,jak kajdany,
+Mocno skuje z Tobą je.
+     Skłonny jestem do błądzenia
+     Mimo że tak kocham Cię.
+Weź i dla obietnic Twoich
+Zapieczętuj serce me.
+
+Kiedyś uwolniony z grzechu
+Ujrzę Twoją piękną twarz.
+W krwią omytej szacie stanę
+Chwaląc łaskę Twoją wciąż.
+     Przyjdź mój Panie, już nie zwlekaj,
+     Odkupioną duszę weź.
+Z aniołami już nie czekaj
+By mnie do światłości wwieść.
+
+Come, Thou Fount of Every Blessing
+Robert Robinson 1735-1790
+eben-ezer;1 Sam.7;12
+`},
+{ numer: "G55", tytul: "O, Panie miłość Twa ,jak śmierć", zrodlo: 'goldy', album: "Hymny", autor: "muz. Ralph Erskine Hudson  1843-1901; tłum.. K. Golda", tekst: `
+     C
+O, Panie miłość Twa ,jak śmierć
+                        G
+Przebiła serce me.
+         C
+Więc życie weź i pomóż mi
+         F           G          C
+Mym życiem Ciebie czcić.
+
+C
+W krzyżu Twym ,w krzyżu Twym
+          G
+Gdzie ujrzałem światło Twe
+                                                C
+Ciężar z serca zdjęła tam Twoja moc,
+          F                      C
+Tam ja ślepy, wiarą odzyskałem wzrok;
+        G                                        C
+Teraz jestem szczęśliwy dzień i noc.
+
+W ciemności grzechu światło Twe
+Rozświetla duszę mi.
+I głos Twój mówi:”wiara twa
+Dziś daje zdrowie ci”
+
+Całuję stopy, ściskam dłoń
+Dotykam bok we krwi;
+O pozwól mi tu zawsze stać
+Gdzie życie dałeś mi.
+
+Tyś siłą mą i światłem mym
+Zysk stratą mi, już wiem.
+Niech miłość Twa zachwyca wciąż
+I przeprowadzi mnie.
+
+„At the Cross”
+tekst:Russell Kelso Carter 1849-1928
+`},
+{ numer: "G56", tytul: "Bądź moim wzrokiem", zrodlo: 'goldy', album: "Hymny", autor: "tłum.. K. Golda", tekst: `
+G                 C
+Bądź moim wzrokiem
+      e         D      G
+I w sercu rządź mym.
+D
+Nic dla mnie ponadto
+C              D
+Jak jesteś Ty.
+C               G
+Najlepszą myślą
+e                         C  D
+Czy w noc ,czy w dzień,
+G                       e
+Światłem mym jesteś
+C            a  G
+Na jawie i w śnie.
+
+Bądź mą mądrością
+I prawdą mą bądź,
+Ja zawsze z Tobą,
+Ty mną Panie rządź.
+Tyś moim Ojcem
+Ja dzieckiem Twym.
+Tyś sercem moim
+I ty mieszkaj w nim.
+
+Bądź napierśnikiem
+I mieczem bądź Ty.
+Moją godnością,
+Rozkoszą bądź mi,
+Schronieniem duszy,
+Wieżą bądź mą.
+Podnieś ku Niebu
+Panie mocą Swą.
+
+Bogactw nie pragnę,
+Ni też ludzkich chwał,
+Tyś mą nadzieją
+I życiem się stał.
+Tyś pierwszy w sercu,
+Skarb jesteś mój,
+Jedyny ,Najwyższy
+Wszechświata Król.
+
+W Tobie mój Królu
+Zwycięstwo już mam.
+Kieruj mym życiem
+I panuj w nim Sam.
+Cokolwiek będzie
+Na świecie tym;
+Władco wszystkiego
+Bądź wciąż wzrokiem mym.
+
+„Be Thou My Vision”, Irlandia VIII-XI wiek, wg wersji angielskiej autorstwa Eleanor Hull (1912)
+`},
+{ numer: "G57", tytul: "Wpatrzony w miłosierdzie Twe", zrodlo: 'goldy', album: "Hymny", autor: "muz.:William Gardiners 1812; tłum.. K. Golda", tekst: `
+     C                      F           C
+Wpatrzony w miłosierdzie Twe
+C                            G
+Jak w słońca jasny blask.
+     C                         F        C
+Zachwyca wciąż mą duszę fakt,
+C           G       C
+Miłości pełnej łask.
+     Bym wdzięczność mą wyrazić mógł,
+     To słów brakuje mi,
+     Co w zachwyconym sercu mym
+     Odczytać możesz Ty.
+Podtrzymywałeś życie me,
+Chroniłeś w mocy Swej,
+Gdy w łonie matki skryłeś mnie
+I ssałem piersi jej.
+     Już wiele pociech, dobra, łask
+     Zsyłałeś duszy deszcz,
+     Nim niemowlęce serce me
+     Pojęło skąd to jest.
+
+Gdy dzika młodość wiodła mnie   DGD
+Po śliskich ścieżkach swych,         DA
+Dziś wiem że silne ramie Twe       DGD
+ Do dróg wciąż wiodło Twych.      DAD
+      Słyszałeś krzyk i duszy jęk,
+      I wszystkie skargi me,
+      Nim rozum mój nauczył jak
+      W modlitwy składać je.
+Z ukrytych niebezpieczeństw Ty
+Czyściłeś drogę mą,
+I od przyjemnych sideł zła
+Dawałeś bojaźń Swą.
+      Powstrzymywałeś śmierci dłoń
+      Darzyłeś zdrowiem mnie,
+      Gdy w serce z grzechem smutek wpełzł
+      Wzmacniałeś łaską je.
+
+Dziś szczodrość Twoja kielich mój     FBF
+Wypełnia szczęściem wciąż,                FC
+A w wiernych przyjaciołach mych       FBF
+Podwajasz wszystko to.                        FCF
+     Przez cały mego życia bieg
+     Chcę dobroć sławić Twą,
+     Po śmierci, już tam w kraju Twym
+     Od nowa chwalić ją.
+Radosną chcę tam wznosić pieśń
+Przez całą wieczność wciąż,
+Choć ona jest za krótka by
+Wyrazić chwałę Twą.
+
+„When All Thy Mercies, O My God”
+tekst:Josepf Addison 1712
+`},
+{ numer: "G58", tytul: "Jestem wolny, Pan mnie zbawił", zrodlo: 'goldy', album: "Hymny", autor: "tłum. K. Golda", tekst: `
+           D
+Jestem wolny, Pan mnie zbawił
+                                  A
+I uwolnił z grzechów mnie,
+           D
+Kiedy szepnął mi łagodnie:
+                              A       D
+„Przyjdź, a Ja przygarnę cię”
+
+D
+Alleluja, chwała, chwała
+         A
+Świętuj wyzwolenia dzień.
+    D
+To historia jest wspaniała,
+                   A             D
+O Krwi co oczyszcza mnie.
+
+W miłosierdziu Swym odkupił
+Gdy zobaczył nędzę mą.
+On uświęcił, krwią oczyścił
+I dał białą szatę Swą.
+
+Tryskające źródło chwały
+Co zalewa serce me,
+Gra melodię we mnie całym,
+By niebiańską wznieść już pieśń.
+
+Tej radości nie opowie
+Nikt bo jest jak wiele rzek.
+Dzisiaj ja na szczycie stoję
+A Ty słońce świeć mi, świeć.
+
+„I Am Free”
+test, muz.:Joseph.C.Fisher 1845-1917
+`},
+{ numer: "G59", tytul: "Usłyszałem o historii", zrodlo: 'goldy', album: "Hymny", rel: ["201"], tekst: `
+       C
+Usłyszałem o historii
+          F                          C
+Że Zbawiciel przyszedł z glorii,
+Na Kalwarii oddał życie Swe
+      D                      G
+By zbawić właśnie mnie.
+           C
+     Usłyszałem o cierpieniu,
+                    F                        C
+     Z krzyża Świętej Krwi strumieniu.
+     Porzuciłem grzeszne życie i
+             G                      C
+     Bóg dał zwycięstwo mi.
+
+        C
+W Jezusie jest zwycięstwo,
+            F                 C
+W mym Zbawcy na zawsze,
+On szukał i wykupił mnie
+       D                     G
+Najświętszą Swoją Krwią.
+        C
+Nim poznałem Go ukochał mnie,
+    F                  C
+I miłość Swą ukazał mi,
+Zanurzył mnie w zwycięstwie Swej
+   G                   C
+Oczyszczającej Krwi.
+
+O sile uzdrowienia,
+Że w Nim moc oczyszczenia.
+On mówił do chromego „Wstań!”
+Ślepemu wrócił wzrok.
+    Zawołałem: „Drogi Jezu!
+    Przyjdź i uzdrów też mą duszę.”
+    On usłyszał i darował mi
+    Zwycięstwo w Swojej Krwi.
+
+Usłyszałem że mieszkanie
+W wiecznej chwale zbudowane,
+Gdzie za kryształowym morzem tam
+Ulice złotem lśnią.
+     Gdzie anielskie chóry w pieniach
+     Sławią dzieło odkupienia.
+     I gdy nadejdzie utęskniony dzień,
+     Do ich dołączę pień.
+
+„Victory in Jesus” E.M.Bartlett (1885-1941)  tłum. K. Golda
+`},
+{ numer: "G60", tytul: "Chceszli wiedzieć ?", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP322"], autor: "J.Chr. Schwedler", tekst: `
+Chceszli wiedzieć, co ja wiem, poznać , co jest  szczęściem mym,         e a
+Czyją pragnę głosić cześć, jaka pieśni  mojej  treść:                                D G H7
+                              Jezus ukrzyżowany!                                                    e H7 e (H7)
+Kto jest skałą wiary mej, pokrzepieniem duszy mdłej?
+Kto Swą dla mnie przelał krew? Kto przejednał Boży gniew?-
+                               Jezus ukrzyżowany!
+Kto brud grzechu ze mnie zmył? Kto jest źródłem moich sił?
+Kto łagodzi ciężki znój, w serce wlewa balsam Swój?-
+                               Jezus ukrzyżowany!
+Z kogo byt mój żywot wziął, kto weń Ducha Swego tchnął,
+Sprawiedliwość Swą mi dał i sług Bożych szczęsny dział?
+                               Jezus ukrzyżowany!
+Kto mnie wyrwał z śmierci szpon, opromienia światłem zgon?
+Kto do rajskich wiedzie wrót, bym z anioły życie wiódł?-
+                               Jezus ukrzyżowany!
+Wiesz więc teraz, co ja wiem, co jest chlubą, szczęściem mym.
+W życiu, w śmierci oddaj się Temu, który zbawił cię-
+                                Jezus ukrzyżowany!
+`},
+{ numer: "G61", tytul: "Czy wiesz?", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", autor: "nn", tekst: `
+Czy wiesz gdzie będzie wieczność twa? Pyta Bóg ciebie pyta mnie.     e H7
+Czy dusza twoja już to zna?                                                                     e
+Czy wiesz gdzie będzie wieczność twa?/2                                             a // e H7 e
+      Wielu do Zbawcy przyszło już Pozostawiwszy grzech i zło,
+      Ty także serce Jemu złóż,
+      A będziesz miał z Nim wieczność swą./2
+Życie z Jezusem zacząć chciej Drogę rzuciwszy grzechu, zła,
+Całą nadzieję w Panu miej,
+A szczęsna będzie wieczność twa./2
+       Gdy słuchasz teraz Bożych słów, Zbawcy odpowiedź swemu daj
+       I z głębi serca swego mów,
+       Że z Nim chcesz wkroczyć  w szczęścia kraj/2
+`},
+{ numer: "G62", tytul: "Daj się całkiem dziś uchwycić", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP198"], autor: "B.Schilling", tekst: `
+Daj się całkiem dziś uchwycić w miłą Zbawiciela dłoń!                   A7 E7
+Nie daj się już dłużej nęcić w więzy grzechu, śmierci toń!          A7 D7 A7 E7 A7
+      Zwolnił ciebie Jezus-Bóg z grzechu śmierci, bólu trwóg.      E7 A7
+      Wierz, dokonał tego On! Chwal Go wiecznie aż po zgon!   E7 D7 E7 A7(E7)
+Złym jest na wpół być zbawionym, nie dość to dla duszy twej!
+Słowo Boże uczy: Wierny jest Bóg w obietnicy Swej.
+         Zwolnił ciebie….
+Nie pytaj czy ci się uda tu od grzechu wolnym być,
+Twoja walka nic ci nie da; tylko się Jezusa chwyć!
+           Zwolnił ciebie …..
+Odrzuć wszystko zło ci znane, to co nie jest z Boga, złóż!
+To twej wierze hasło dane, koniec wszelkiej nędzy już.
+           Zwolnił ciebie…
+Alleluja , Zbawicielu! Weź mnie z łaski bom ja Twój!
+Już nie na wpół Przyjacielu, tu masz cały żywot mój!
+          Mnie uwolnił Jezus-Bóg z grzechu śmierci, bólu, trwóg.
+          Wierzę,  to uczynił On! Chwalić chcę Go aż po zgon!
+`},
+{ numer: "G63", tytul: "Gdzie duszy ojczyzna", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP651"], autor: "L. Jorgens", tekst: `
+F  B  C
+Gdzie duszy ojczyzna, jej pokój, jej raj? Gdzie życzeń, nadziei spełnionych jest kraj?
+Nie może przytułku pewnego dać świat, Boć pełno w nim grzechów i pokus zdrad.
+     Nie, nie! To żaden kłam: Mej duszy ojczyzna w niebiesiech jest tam!! /2
+Więc opuść tę ziemię, do nieba się wzbij, do cudnej ojczyzny już serce swe ślij!
+Twej duszy ojczyzna, gdzie Boski jest tron, Jeruzalem wieczne, nadziemskich tych stron!
+     Tam jest, tam jest Niebieski kraj, co sercu i duszy da pokój i raj! /2
+Jak błogo w pokoju u Pana tam być, gdzie śmierci, łez nie ma, jak błogo z Nim żyć!
+Tam harfy aniołów niebieskich w głos brzmią, przywitać cię, duszo gotowe już są.
+       Błogi, błogi pokój jest tam, na łonie Twym Zbawco Ty dajesz Go sam!
+Przy wszystkim zamęcie, wśród skargi i łez, mój Zbawco, tak dobrze mi z Tobą tu jest,
+Lecz choć jako w domu wśród Twych czuję się, to jednak wraz z nimi w Twój dom ciągnie mnie.
+        Ach, tam, ach, tam do domu, tam! Więc przyjdź, o mój Zbawco, i zabierz mię Sam!
+`},
+{ numer: "G64", tytul: "Jeden skarb", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP383"], autor: "M. Hodża", tekst: `
+Jeden skarb bym posiąść chciał sercu najzacniejszy,      a e G a (e G)
+Który by na wieki trwał, skarb ten najpewniejszy.          a e G a (e G)
+Nie uszkodzi mi go rdza, złodziej oń nie wiele dba,        a e G a (e G)
+Powódź mi go nie podmyje, ogień nie pożera,                a e G a
+      Ani czas wydziera .                                                          G a (E)
+Czyliż znajdę klejnot ten w krasie i w urodzie?
+Ta rozpłynie się jak sen, prędko nas odchodzi.
+Piękność ciała, jakby kwiat, dzisiaj kwitnie jutro zbladł;
+Młódź upada, młódź omdlewa; nawet w życia wiośnie
+                Kąkol śmierci rośnie.
+Czyliż mam się chciwie piąć po zaszczyty ziemi?
+Czyż to szczęście jest gdy siąść mogę z dostojnymi?
+Nie dam się zaślepić , nie, tej zwodniczej losów grze!
+Pan i królów strąca z tronów. Kto dziś stoi dumnie.
+               Jutro złożon w trumnie.
+Czy mi szczęście może dać hojność i mamona?
+Ach, jak na niej często znać, że jest krwią splamiona!
+Kosztownego złota wór cięższy jest od skał i gór.
+Ból sumienia, utrapienia, troski i kłopoty
+              Skarb przynosi złoty.
+Jeden skarb najdroższy znam, jeden cenię sobie:
+W niebie go złożony mam nim się chętnie zdobię.
+Jezus skarb najdroższy mój, najcenniejszy serca strój;
+W Nim wytchnienie,  ukojenie, dzisiaj i na potem
+              Jezus mym klejnotem.
+`},
+{ numer: "G65", tytul: "Jezu miłośniku dusz", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", tekst: `
+Jezu miłośniku dusz,  okaż miłosierdzie swe,                         d C F g   C FC                                                                            kiedy bliskie gromy burz, kiedy straszny wicher dmie!          d C F g   g A d
+Skryj mnie Zbawco, póki czas, póki życia burza trwa,
+W ciszę swoją wiedź mię wraz, niech odpocznie dusza ma!
+    Kędyż indziej skryć się mam? Bezsilnego wspomóc chciej!
+    Nie ostoję tu się sam, Ty mię w swej opiece miej:
+    Ty mi podaj swoją dłoń, a bezpiecznie będę żył,
+    Pozwól, bym bezbronną skroń w cieniu skrzydeł Twoich skrył
+Tyś, o Chryste, wszystkim mi, Ty mię wspieraj, krzep i ciesz,
+W życia mego mroczne dni kroków moich bacznie strzeż!
+Tyś przedwieczny, wielki Bóg, Tobie z grzechów kajam się,
+I u Twoich świętych nóg o ratunek modły ślę.
+W Tobie łask zbawiennych zdrój, Co oczyszcza duszę z plam;
+ Więc mię oczyść Zbawco mój, Więc mię z grzechów obmyj Sam!
+ Źródłem jesteś żywych wód Pozwól mi je czerpać, pić,
+Bym, gdy z serca zniknie brud, Mógł na wieki z Tobą żyć.
+                                                                                                                                                   Karol Wesley (1707-1788)
+`},
+{ numer: "G66", tytul: "Ludzie czasu ostatniego", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", autor: "nn", tekst: `
+Ludzie czasu ostatniego jęli się wszystkiego złego;
+Nic o Boga już nie dbają, kary się też nie lękają.
+    W grzechy wielkie się udali, do błędów poprzystawali;
+    Starzy, młodzi w każdym stanie mają w złym upodobanie.
+Ach jak smutne są objawy, chrześcijańskie giną sprawy!
+Świat pogardza łaską Bożą, złości się pogańskie mnożą
+    Słowem Bożym pogardzają, w lubieżnościach się kochają;
+    Za doczesnym zyskiem gonią, a od skarbów wiecznych stronią.
+Chryste, broń stadeczka Swego od skażenia czasu tego;
+Pomóż szczerze pokutować, z prawej drogi nie zstępować.
+    W wierze utwierdź nas prawdziwej, w miłości i w niewątpliwej
+    Nadziei życia wiecznego w przybytkach świata wyższego.
+Pozbawieni błędów,  złości, w niewymownej tam radości
+Wiecznie będziem wybawieni i z świętymi połączeni.
+                                                                                                                              staropolska
+
+Miłuje mnie Pan
+a D G e
+Nie znałem Jezusa, ni życia też Zeń, gdy w sercu mym mieszkał grzech i śmierci cień
+Lecz kiedy mi podał miłosną Swą dłoń, to z żalem za grzechy pobiegłem ja doń.
+        Miłuje mnie Pan!- Jak błogi to stan!
+Gdym w życiu znużony, wśród licznych też burz, osłabną me nogi tak że mdleję już,
+To wtedy w mym sercu Pan słyszeć da głos: Ja kocham cię, dziecię, zdaj na mnie swój los
+        Miłuje mnie Pan!- Jak błogi to stan!
+Jam Panu powierzył me życie, mój cel; Po boju, zwycięstwie oblecze mnie w biel.
+Przez śmierci dolinę iść mogę ja z Nim, On strzeże Swe dziecię, w to wierzyć ja śmiem.
+        Miłuje mnie Pan!- Jak błogi to stan!
+`},
+{ numer: "G67", tytul: "Nam jednego tylko trzeba", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", tekst: `
+Nam jednego tylko trzeba- tak Ty Panie, rzekłeś sam:     d C d    C d
+Dość już troski o kęs chleba, inny cel wskazałeś nam!     d C d    C d
+Ach,  ziemskie nadzieje, dążenia, pragnienia,                   F C B A
+Los w gorzkie zawody i smutki zamienia,                         F C B A d
+Ty tylko, o Jezu, nam celem chcesz być,                            F C B A
+Dla Ciebie jedynie powinniśmy żyć!                                  F C B A d
+    Troszczym się około wiela, aż nam w piersi braknie tchu,
+    Ni spoczynku, ni wesela nie możemy zaznać tu;
+    Za żywot przez troski skrócony, zniszczony,
+    Zostaje nam w dłoni garść marnej mamony,
+    Zostają nam tylko westchnienia i łzy,
+    Bo skarbem najdroższym Tyś Jezu jest mi!
+Daj nam przeto rozeznanie Swoich celów! Swoich dróg,
+Daj nam pojąć, Chryste Panie, że szczęśliwość u Twych nóg!
+Swą cząstką zasilaj nam życie obficie
+Aż szczęście poznamy i radość w rozkwicie,
+Krzep mocą nadziemską zbawiennych swych słów,
+My słuchać Cię chcemy; mów do nas, ach mów!
+                                                                                                                                     J.H. Schroder (1667-1699)
+`},
+{ numer: "G68", tytul: "Ni znaczyć, ni błyszczeć", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["186", "SP491"], tekst: `
+Ni znaczyć, ni błyszczeć  nie chcę, ja czekam u Pańskich nóg,        a E a d E
+Czy mnie,  tej skorupy biednej, On w służbie by użyć mógł.           a E a d E a
+Więc daję Mu serce swoje, by On Swej oliwy w nie wlał,               C G F E
+By życia trysnęły zeń zdroje, Jak strumień ożywczy ze skał.           a E a d E a
+ Ni znaczyć, ni błyszczeć  nie chcę, ja czekam u Pańskich nóg,        C G F E
+ Czy mnie,  tej skorupy biednej, On w służbie by użyć mógł.           a E a d Ea
+
+Ni znaczyć, ni błyszczeć nie chcę, niech On mię prowadzi  Sam
+I Jemu się za narzędzie ochotnie do służby dam.
+I pójdę,  gdzie mnie przeznaczy, do dzieła przyłożę swą dłoń,
+A kiedy odwołać mię raczy, na łono Mu złożę swą skroń
+ Ni znaczyć, ni błyszczeć nie chcę, niech On mię prowadzi  Sam
+I Jemu się za narzędzie ochotnie do służby dam.
+
+O, błogo ni lśnić, ni znaczyć! Dopełnię tak czynów dwóch:
+Swojego uwielbię Pana , swe ciało uniżę w proch.
+On potem już wszystkim będzie, ma chwała obróci się w nic,
+Gdy mię do Swej chwały przywiedzie, gdy zetrze skażenie z mych lic.
+O, błogo ni lśnić, ni znaczyć! Dopełnię tak czynów dwóch:
+Swojego uwielbię Pana , swe ciało uniżę w proch.
+                                                                                                                                                         G.M. Taylor
+`},
+{ numer: "G69", tytul: "O, Jezu, gdy nam ciężki los", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", akordy: false, tekst: `
+O, Jezu, gdy nam ciężki los wyciska z oczu gorzkie łzy,  a d G aa G d a
+Gdy serce kruszy nieszczęść cios, pociechę wtedy ześlij Ty.
+    I w utrapienia złego czas, gdy ugnie nas już życia znój,
+    Ty, Jezu, ratuj, wzmacniaj nas, przy boku naszym wiernie stój.
+Tyś za nas znosił hańbę, ból, Tyś skonał pośród krzyża mąk,
+Więc nas wśród cierpień naszych tul, wiedź nas przez cały życia ciąg.
+    Umarłeś sam i grób Cię skrył, chociażeś Ty żywota Pan
+    Umarłeś, bym ja wiecznie żył, bym siły czerpał z Twoich ran.
+Gdy zmartwychwstania nadszedł czas, grób zaraz Twój otworzył się,
+O usuń z mego serca głaz, wskrześ do nowego życia mię.
+`},
+{ numer: "G70", tytul: "Pielgrzymem jestem", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP459"], autor: "M. Brasch", tekst: `
+Pielgrzymem jestem do niebios stron;mym życiem mym wszystkim jest Jezus  EAGAEGAE
+Ojczyzna cudna, gdzie lśni się On; jedynym pragnieniem mym Jezus
+      Jezus, Jezus! Jedynym pragnieniem mym Jezus.                                  A  E      G A E
+O, co za Roskosz żyć w świetle tym! Mym życiem, mym wszystkim jest Jezus.
+Nie pojmie świat, co jest skarbem mym, mym życiem, mym wszystkim jest Jezus.
+    Jezus, Jezus!  Jedynym pragnieniem mym Jezus.
+Choć czarne się srożą chmury burz, mym życiem mym wszystkim jest Jezus.
+On mym pokojem, światłością wciąż; Mym życiem mym wszystkim jest Jezus.
+    Jezus, Jezus!  Jedynym pragnieniem mym Jezus.
+Gdy przyjdzie śmierci doliną iść, mym życiem mym wszystkim jest Jezus.
+Do chwały cudnej da Jezus wejść. Mym życiem, mym wszystkim jest Jezus.
+    Jezus, Jezus ! Jedynym pragnieniem mym Jezus.
+Tak kiedyś w górze zanucę tam: mym życiem, mym wszystkim jest Jezus.
+Baranku Boży, ja z Ciebie mam me życie, me wszystko, mój Jezus!
+    Jezus, Jezus! Jedynym pragnieniem mym Jezus!
+`},
+{ numer: "G71", tytul: "Ponad skarby jest droższy", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP308"], autor: "nn", tekst: `
+Nad skarby jest droższym mi Jezus mój                       a D G e
+Nie zwiedzie mnie uciech światowych tu rój.               a D G
+Nad wszystko cenniejszym Zbawiciel mi,
+On niebios złocistych otworzy drzwi.
+       Nie chcę tu nic mieć, niechęcę w straszną sieć
+       Grzechu wplątać nogi mej
+       Najdroższym, najmilszym mój Jezus mi,
+       Godnym tej najgłębszej czci!
+Mi Jezus droższy nad sławy blask,
+Nad ludzi pochwały, nad hojność ich łask.
+Gdy w sercu mym słyszę tu Jego głos,
+To szczęścia mam pełno, radości dość.
+        Nie chcę tu nic mieć…
+W piękności nie równy mu żaden kwiat,
+On droższym nad wszystko co daje tu świat
+Jezusa chcę kochać i Jego znać,
+I Jemu me życie do służby dać.
+         Nie chcę tu nic mieć…
+`},
+{ numer: "G72", tytul: "Pośród ciemnych mroków", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", autor: "W. Benedyktowicz", tekst: `
+Pośród ciemnych mroków życia dni, pośród drżenia, lęku, trwogi,       a E a
+Pieśń ufności, wiary daje mi Ten, który jest moim Bogiem.                  a  E a
+Głos ufności, wiary- oto nowa pieśń!                                                      C G
+Nad świata obszary, Ty ją zborze Pański nieś!                                        d E
+    Kiedy zewsząd ciosy rażą cię, ty się bracie miły nie łam,
+    Czoło, dłonie śmiało w górę wznieś i zabieraj się do dzieła.
+    Czyn ufności, wiary- najwznioślejszy czyn!
+    Nad świata obszarem, już rozbrzmiewa nowy hymn!
+Jeszcze jasna zorza wzejdzie nam, gwiazd miliony nam zaświecą,
+W duszach blask światłości wznieci Pan, łaskę ześlę swoim dzieciom.
+Moc ufności wiary niech okrzepnie w nas!
+Nad świata obszarem już jaśnieje Boży blask!
+`},
+{ numer: "G73", tytul: "Przeminął dnia jasnego", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP666"], autor: "A. Franz", tekst: `
+Przeminął dnia jasnego i gwar, i znój                          d  Cd C d
+I cicho pragnę usnąć, o Boże mój,                                d Cd C d
+Więc myśli w nocnej ciszy w przestworza mkną,        C d B F
+O pokój Twój Cię proszę, o łaskę Twą                          C d B A d
+     Ach, wspieraj słabe siły wśród życia dróg,
+     Tyś przecie łaskawości, miłości Bóg
+     I niech mi serce czyste Twa łaska da,
+     Niech ono w szczęściu, smutku w Twej służbie trwa.
+Tak jako Ty mnie kochasz, ja kochać chcę,
+I braciom mym przebaczać tak, jak Ty mnie.
+Spokojnie usnę wtedy w tę ciemną noc
+I sen mi słodki ześle Twa Boska moc.
+`},
+{ numer: "G74", tytul: "Serce pójdź", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP595"], tekst: `
+Serce pójdź, w cierpieniu Pana jest dla ciebie studnia dana;               a   e a
+Tu uśmierzysz głód,  pragnienie, we krwi Jego twe zbawienie.          a   e a
+Że posiadam Zbawiciela, który dziś mi się udziela                             e a e a
+Z Swą zasługą i Swym strojem, to radością duszy mojej.                   e a e a
+     On naprawdę co dzień moim jest, gdy pod krwią Jego stoję,
+     On w pielgrzymce mej do nieba daje co dzień duszy chleba.
+     Ja posiadam Zbawiciela; źródłem mego On wesela
+     I nic więcej nie chcę wiedzieć, tylko u stóp Jego siedzieć.
+Pragnę z głębi serca mego łamać chleb u stołu Jego,
+Tu Go dusza spożyć może, tu w pamięci swej to złożę,
+Że posiadam Zbawiciela, duszy Oswobodziciela;
+Jego krzyż i zmartwychwstanie mą własnością pozostanie.
+     Błogosławiona Miłości, żeś Ty w Swojej mię wierności
+     Z wszelkich zwątpień uwolniła, kiedy ciemność mię okryła;
+     Ja posiadam Zbawiciela który w śmierci się udziela
+     I w najgłębszą otchłań nocy wszedł, mię wyrwać z grzechu mocy.
+Gdyby mię coś trwożyć chciało, gdyby czegoś brakowało,
+Czy w pokusie, czy w chorobie, chcę to uświadomić sobie
+Że mam Zbawiciela z sobą od kołyski aż do grobu,
+Aż do tronu Jego chwały, gdzie brzmi wiecznie hymn wspaniały.
+                                                                                                                                                        E. G. Woltersdorf
+
+Słuchajcie
+Pójdźcie, o bracia i słów słuchajcie, których treść pokrzepi was,       e  H7
+Na świat cały je rozgłaszajcie: Jezus ma moc zbawić nas!                  e  a  e H7  e
+     Choć jako szkarłat są grzechy wasze, chociaż w was jest pełno skaz
+     Niechaj piekło zbyt was nie straszy: Jezus ma moc zbawić nas!
+Kiedy świat zdradny  was mamić będzie, i pokusy przyjdzie czas
+Pamiętajcie zawsze i wszędzie: Jezus ma moc zbawić nas!
+     W smutku godzinie i w serc żałobie krwawe łzy otrzecie wraz,
+     Kiedy prawdę wspomnicie sobie: Jezus ma moc zbawić nas!
+Także w ostatniej żywota chwili, nim was skryje grobu głaz,
+Pewność z góry, niech was posili, Jezus ma moc zbawić nas!                      nn
+`},
+{ numer: "G75", tytul: "Tu przy skrwawionym boku Twym", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", tekst: `
+Tu przy skrwawionym boku Twym na wieki będę stał,       e G D D a
+Bo Zbawicielem jesteś mym, boś za mnie życie dał!           C D G D
+     Ty Zbawco mój i Boże mój, znasz mą istotę złą,
+     Swej krwi więc na mnie wylej zdrój i oczyść duszę mą!
+O, pozwól mi pozostać tu, miłością poić się,
+I błagać Cię ostatkiem tchu, byś w miłość zmienił mię.
+                                                                                                                                               Isaac  Watts (1674-1788)
+`},
+{ numer: "G76", tytul: "W Swej litości", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", rel: ["SP219"], autor: "A. Starbright", tekst: `
+W Swej litości, łaskawości, jakim jestem przyjmij mię           a Ea
+Zbawco święty, niepojęty, Twoim być już odtąd chcę             a E a
+     W Tobie szukam ukojenia, w Tobie pokój duszy mam.      C G d a
+     Pobłogosław dziecku Swemu i zachowaj w łasce Sam!       C G d E a
+Pełen wiary w Twej ofiary i w krwi Twojej zbawczą moc
+Pójdę z Tobą życia drogą bez obawy w ciemną noc.
+      W Tobie szukam…
+Nocy cienie niech promienie łaski Twej rozproszą mi;
+Niechaj zawdy, Boże prawdy, słońce Twe w ciemnościach lśni.
+      W Tobie szukam….
+`},
+{ numer: "G77", tytul: "Wśród wszystkich moich trosk", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", autor: "nn", tekst: `
+Wśród wszystkich moich trosk i udręczenia         e D e
+Z własną naturą srogi tocząc bój,                          G  H7
+Do Ciebie Panie tęskne ślę westchnienia:             e D e
+O, Boże, ześlij na mnie pokój Swój!                     G D H7 e (H7)
+     Ach, ześlij błogie ukojenie,
+     Siły mdlejące, Ojcze, we mnie wzmóż
+     Tyś ma obrona straż i wybawienie,
+     Spiesz mi z pomocą pośród walk i burz
+Me serce ciągle skarży się i płacze
+I z trwogi,  jako ptak schwytany drży,
+Więc rad bym skończyć smutków dni, rozpaczy,
+I tam podążać gdzie królujesz Ty
+     Lecz nim śmierć cicha mnie połączy z Tobą
+     Do Ciebie tęskny ja kieruję wzrok
+     Utul okryte serce me żałobą,
+     Łaski promieniem rozprosz ducha mrok.
+`},
+{ numer: "G78", tytul: "Zgrzeszyłem", zrodlo: 'goldy', album: "I nic więcej nie chcę wiedzieć", akordy: false, tekst: `
+Zgrzeszyłem. I natychmiast, pośpiesznie, szatan wleciał
+Przed oblicze Boga Najwyższego,
+I złożył oskarżenie mnie obciążające:
+,,Ten oto człowiek, ta rzecz z gliny i gnoju,
+Zgrzeszyła. To prawda, że nosi Twe Imię,
+Ale żądam śmierci, gdyż sam powiedziałeś,
+Że dusza, która zgrzeszy, na śmierć jest skazana.
+Czyż wyroki Twoje są pustych słów brzmieniem?
+Czyżby sprawiedliwość na zawsze śmiercią jest złożona?
+Wyrzuć więc grzesznika w szpony potępienia.
+Czyż Władca Sprawiedliwy postąpi inaczej?”
+I tak oskarżał on mnie dniem i nocą,
+I każde jego słowo, Boże, było prawdą!
+Wtem powstał szybko Ten, co siedział po prawicy Boga,
+Chwała Jego aniołom wzrok skrywać kazała,
+I rzekł: ,,Każda jota i litera Prawa
+ Musi być spełniona: kto grzeszy umiera!
+Lecz oto jego wina na mnie się znalazła,
+To ja zapłaciłem należną mu karę!
+-Oto moje ręce, mój bok, moje stopy! Był dzień
+Gdy za niego stałem się grzechem i zmarłem
+-Dziś przed Twoim tronem stać może bez winy!”
+I szatan odszedł. Nadto dobrze wiedział,
+Że nie wygra w obliczu tak wielkiej miłości,
+Każde słowo Pana umiłowanego
+Prawdą było!
+                                                                              Martha Snell Nicholson
+`},
+{ numer: "G79", tytul: "A któż to tryumfuje", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany. Tłum. St. Kryński", tekst: `
+A któż  to tryumfuje, Radości wznosząc hymn .Syn marnotrawny to jest, A ojciec szczęsny z nim.       E A H7
+Ni razu już nie wspomni, Jak wiele grzeszył syn, miłuje go ogromnie, nie wspomni  jego win.
+    A któż to tryumfuje? Skąd radość tylu dusz? Zbłąkany syn ucztuje, przebaczył ojciec już.
+W dalekich ginął stronach, lecz Bóg uczynił dziw; i chociaż w grzechu konał, na nowo dziś jest żyw.
+   A któż to tryumfuje? To pieśń zbawionych serc; choć świat nie przytakuje, Bóg najmocniejszą z twierdz.
+A choćby w porze nowej, nam piorun grozić mógł, odwróci go Wszechmocny, potężny wielki Bóg.
+    A któż to tryumfuje? To jeden z Bożych sług; Bóg pokój mu daruje, by w boju wytrwać mógł.
+Kieruje On nim zawsze, by nie zszedł z prawych dróg, miłością najłaskawszą otacza wciąż go Bóg.
+   A któż to tryumfuje? Kto Bogu służy rad, i kogo Bóg ratuje gdy pod grzechami padł.
+Czy chcecie wy też grzeszni, tryumfu poznać blask? O pójdźcie jak najśpieszniej do Chrystusowych łask.
+`},
+{ numer: "G80", tytul: "Chrystus sam wzywa nas", zrodlo: 'goldy', album: "Lecz z nich największa jest", akordy: false, tekst: `
+Chrystus sam wzywa nas;Bracie słysz Jego głos: „Białe są pola me, dojrzał już zboża kłos, zacznie się żniwo wnet!”  ae ae ae ae d E ae
+Tak nas wzywa nasz Bóg. Nadszedł czas , że On nas wśród swych chce widzieć sług.
+   Chodźmy więc, śpieszmy wraz,
+Idźmy wraz póki czas, na ratunek dusz. Pan nas wzywa już! Działajmy póki działać czas!
+Czujność miej w dzień i w noc, chociaż skwar, chociaż znój,
+nie leń się, pracuj wciąż bo tak chce Zbawca twój.
+Słyszysz w oddali grom? Srogich to zwiastun burz; Gdy się ci słońce śćmi będzie za późno już.
+   Chodźmy więc śpieszmy więc…
+ Serca strzeż ,prawdą żyj, wierny bądź, silnie stój, w Panu swym ufność miej, wolą swą ducha zbrój!
+Hojny wnet ujrzysz plon, Pan nagrodę ci da ;palmę w dłoń i na skroń wieniec co wiecznie trwa!
+   Chodźmy więc ,śpieszmy doń….
+                                                                                                                                                       Fanny Jane Crosby
+`},
+{ numer: "G81", tytul: "Do domu chcę", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany. Tłum. E. Życieńska", tekst: `
+   Do domu chcę, do domu Ojca mego, tam jest mój cel, tam pokój mój             a F E aE F G E a(E)
+Chcę z dala żyć od świata zgiełkliwego, gdzie słodkiej ciszy wieczny zdrój.
+Z tysiącem życzeń z domu wyruszałem, dziś wracam znów ,gdy pychę swą poznałem.
+Pragnienie jedno tylko w sercu mam: Do domu chcę, do niebios bram.
+    Do domu chcę! Ma dusza już poznała ten lepszy ,święty niebios kraj;
+Tam jest mój dział-ten dusza pokochała, tam tęskni wciąż-tam jest jej raj.
+Czar wiosny prysł-jaskółczym lotem biegnę do wiecznych wzgórz, aż kiedyś ich dosięgnę.
+Mój tęskny wzrok podnoszę zawsze tam, gdzie jest mój dom-do nieba bram.
+   Do domu chcę! Łódź moja wciąż tam płynie, już kończy się pielgrzymki bieg;
+Już lśni się port, gdzie moja łódź zawinie, wieczności się rysuje brzeg.
+Tęsknoty pieśń kieruję w nieba stronę, chcę być już tam i życia wziąć koronę.
+Pragnienie jedno tylko w sercu mam: Do domu wejść i być już tam!
+     Do domu chcę , do Ojca chcę, chcę wejść już wnet do Ojca mego domu;
+     Chcę w szczęściu żyć bez grzechów mych ogromu. Do domu chcę, do Ojca chcę.
+`},
+{ numer: "G82", tytul: "Do duszy rzekł", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany.", tekst: `
+Do duszy rzekł mi Zbawca mój:” Chodź do mnie spocząć już.     dgAd
+Gdy cię udręczył życia znój, skroń na mej piersi złóż!”                  d gAd
+-Przyszedłem do Jezusa nóg z znużoną duszą mą.                         FgCd
+On mnie wyzwolił z wszelkich trwóg, rozjaśnił dolę złą.               dgAd
+      Słyszałem szept przesłodkich słów: „Chodź dam ci wody zdrój!
+      Tą wodą się pokrzepisz znów, odnowisz żywot swój!”
+      -Ostatkiem tchu i pełen skaz przyszedłem czerpać ,pić
+      Pragnienie swe zgasiłem wraz, zacząłem  znowu żyć.
+I znowu Jezus szepnął mi: „Jam jest światłości moc,
+Patrz jak się moja miłość lśni, rozjaśnia duszy noc!”
+-Spojrzałem nań i w chwili tej mię olśnił Jego blask,
+Do mrocznej , smutnej duszy mej wraz spłynął promień łask.
+`},
+{ numer: "G83", tytul: "Jeszcze to nie nadszedł czas", zrodlo: 'goldy', album: "Lecz z nich największa jest", tekst: `
+Jeszcze to nie nadszedł czas zwycięstw dla Syjonu,      aCGa
+Jeszcze lud się nie zszedł wraz u Bożego tronu.
+Jeszcze w polu walka wre z świata uciskami,
+I choć przemagamy je, on pomiata nami
+        Jeszcze Araratu szczyt nie jest nam przystanią,
+        Jeszcze nasz w korabiu byt zawisł nad otchłanią;
+        Jeszcze wały morskich fal grożą zgub poswarką,
+        Jeszcze płynie płacz i  żal za Noego arką.
+Jeszcze gdzieś w odległych mgłach Ojców kraj się świeci,
+Jeszcze brną przez pustyń piach Izraela dzieci.
+Jeszcze ich wędrówki szlak tuman smętku zaległ,
+I tysiącem gnębi plag Balak i Amalek.
+        Jeszcze Salomona chwał nie błysnęła zorza
+        Aby gród gotowy stał i świątynia Boża….
+Jeszcze Boże w woli Twej lud się poniewiera,
+Pośród różnych świata kniej i żółć klątwy zbiera,
+Lecz ,choć ma związany krok, lutnia rdzą porasta,
+Przecież wciąż śle tęskny wzrok w stronę twego miasta.
+        Jeszcze w łzach obsiewa on Swą jałową rolę,
+        W której tak już skąpy plon niszczą mu kąkole.
+        Jednak lud ten mimo strat jeszcze trwa w tej wierze,
+        Że nim się obejrzy świat, On swe snopy zbierze.
+Czego nie dostaje nam wiesz to dobrze Boże,
+Więc ufamy że to sam dasz o swojej porze.
+Bo Twe słowa wierne są i coś przyrzekł Panie,
+Duch Twój nam poświadcza to, że się zawsze stanie.
+        Oto w duchu słyszę śpiew ,brzmiący jak na gody,
+        Snadź już Twój pominął gniew i potopu wody,
+        Znak to, że Izrael wnet ziemię swą posiądzie
+        I że wnet tyraństwa bied Syjon się pozbędzie.
+Już się zbliża pora żniw, dzwonią kłosem łany!
+Z dusz spędza Boski dziw smętnych mgieł tumany.
+Już zwycięstwa hymny brzmią, radość pierś rozsadza,
+W słońcu szaty białe lśnią Pan swój lud zgromadza.                                       Na podst. J. Trzanowski
+Jezus Chrystus ufność ma
+Jezus Chrystus ufność ma, mój Zbawiciel żyje drogi!              hAhAh
+O tym wiem, a pewność ta sercu daje pokój błogi.                  hAhAh
+Choć mi śmierci długa noc myśli trwożnych wznieca moc.    DAhAh
+        Jezus żyje , ja też w Nim znajdę wieczny dar żywota;
+        On rękojmią w życiu tym, że otwarte niebios wrota!
+        Głową –Pan! Wierzące weń serce przyjmie w śmierci dzień.
+W Nim nadzieja pewna ta węzłem silnym mnie złączyła,
+A przez wiarę ręka ma rękę Jego uchwyciła.
+Darmo śmierci srożysz się z Nim już nie rozłączysz mnie.
+        Co w niemocy tutaj trwa w mocy będzie obudzone,
+        Co początek z ziemi ma, w sławie będzie tam wskrzeszone.
+        Tu znikome  ciało mam, przemieniony będę tam.
+Niech zamilknie bólu jęk, Pan was wzbudzi, członki moje!
+Niech radosny zabrzmi dźwięk: Nieba rozwarł wam podwoje,
+A gdy przyjdzie sądu czas, On do siebie przyjmie was.
+        Tylko, duszo, baczność miej, byś nad marność się wznosiła,
+        Zbawcy ty się oddać chciej, coś Go  w wierze uchwyciła.
+        Dziś  już serce winno żyć tam gdzie wiecznie pragnie być.
+                                                                                                                               Praxis Pietatis Melica
+`},
+{ numer: "G84", tytul: "Jezus żyje w sercu mym", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany", tekst: `
+Jezus żyje w sercu mym, Kościół w nim założył,                       adGCEa
+W moim sercu grzesznym ,złym  pokój błogi stworzył.
+Sercem moim rządzi On, w nim zbudował sobie tron.
+        Jezus żyje, włada mną, Jego jarzmo miłe!
+        On przed dolą broni złą, krzepi moje siły,
+        On rozprasza smutków mrok, wciąż mnie strzeże Jego wzrok.
+Jezus żyje, dawca łask! Nic mnie tu od Niego
+Nie oderwie-świata blask ani sidła złego.
+Przy Jezusie zostać chcę do stóp Jego tulić się.
+        Jezus żyje, On jest mój, zdam nań moją dolę.
+        Jemu oddam trud i znój moje myśli, wolę.
+        Panem moim będzie On aż po życia mego zgon.
+`},
+{ numer: "G85", tytul: "Kto z Panem swym nie chodził", zrodlo: 'goldy', album: "Lecz z nich największa jest", tekst: `
+Kto z Panem swym nie chodził cierniem uwieńczony,         dCd
+Ten nigdy nie posiądzie świętych dusz korony.                     dCd
+Przez ciężkie utrapienia uczy nas Duch Boży,                        FCgd
+Musimy iść, nim żywot w sercach się rozmnoży.                  dCd
+        Kto z Panem swym nie nosił bolesnego krzyża,
+        Do bramy wiecznej chwały darmo się przybliża;
+        Bo kto się szczycić pragnie wieczną w Niebie chwałą,
+        Ten musi ukrzyżować pierwej swoje ciało.
+Kto pragnie żywot lepszy mieć na wieczne lata,
+Niech w sobie ten umorzy miłość tego świata;
+Gdyż ze światowym sercem żyć nie można w Niebie,
+Opuści świat człowieka w jego złej potrzebie.
+        Kto znaleźć chce u Boga chwałę i znaczenie ,
+        Niech miłość własną tępi w sercu swym codziennie.
+        Niech uczy się zapierać wciąż samego siebie,
+        Jeżeli chce u Pana siąść za stołem w Niebie.
+Kto wielkim chce prawdziwie być w niebieskim zborze,
+Niech serce swe wyuczy kochać się w pokorze.
+Zamknięte są na wieki pysznym niebios wrota,
+Do łaski nie dopuści hardych Pan żywota….
+                                                                                              Kanc.warszawski
+`},
+{ numer: "G86", tytul: "Mam przyjaciela", zrodlo: 'goldy', album: "Lecz z nich największa jest", rel: ["SP149"], autor: "Autor nieznany/tłum. K.Hławiczka", tekst: `
+Mam przyjaciela, pełen On miłości,                          dAd
+Zapłacił cenę mej wolności krwią.                             dAd
+Gdym błądził w grzechu zaprzedany złości,             dAd
+On znalazł mię i teraz włada mną.                             dAd
+        Chcesz pytać się o drogie imię Jego,                  FEAd
+        Gdzie mieszka On ,gdzie szukać Jego masz?    FEAd
+        On zwie się Jezus , u stóp krzyża swego            FEAd
+        Dziś czeka ciebie czy Mu serce dasz?                 FEA
+Me serce miłość Jego ozłociła,
+A Jego krzyż balsamem stał się mym,
+Cudowna radość mię opromieniła,
+Jasnością dusza wypełniła się.
+          Chcesz pytać się o drogie imię Jego…
+I tobie On otwiera dziś ramiona,
+Więc odłóż grzech i miłość świeckich złud,
+I tobie będzie wina odpuszczona ,
+a wtedy poznasz ty Golgoty cud.
+`},
+{ numer: "G87", tytul: "Mój Jezus kocha mnie!", zrodlo: 'goldy', album: "Lecz z nich największa jest", rel: ["SP833"], autor: "Nieznany/tłum. K. Hławiczka", tekst: `
+Mój Jezus kocha mnie! Jak błoga pewność ta,           dAd     FCF
+W Nim jest wesele me, pociechę serce ma.                FC   dAd
+Jak złote gwiazdy skrzą wśród nocy blaskiem swym,
+Tak w duszy mojej brzmi cudny pokoju hymn.
+         Mój Jezus kocha mnie! Więc choćby ciemny mrok
+        Ścieżkę ocienił mą, ku Niemu zwracam wzrok.
+        Z niebios przyjaciel mój srogość uciszy burz,
+        Dążę w pokoju więc w gród pełny cudnych róż.
+Mój Jezus kocha mnie! Cóż mógłbym więcej chcieć,
+Wszak Jezus to mój skarb, ma radość, moja cześć.
+A drodze w rajski gród moc łaski kryje mnie,
+W błogim pokoju trwam i Zeń raduję się.
+`},
+{ numer: "G88", tytul: "Mój Zbawiciel", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Karol Golda", akordy: false, tekst: `
+Zbawicielem ,zapewnieniem, przymierzem.  e a D e
+ Moją siłą, zwycięstwem, orężem.
+Moim dobrem, wytchnieniem, radością,
+odłączeniem, uświęceniem, pobożnością.
+Bezpieczeństwem, prawdą, drogą,
+schronieniem ,ucieczką, nagrodą.
+Miłością, przyjaźnią, nadzieją.
+Dniem świętym ,sobotą, niedzielą.
+Wypoczynkiem, moją pracą, mym chlebem.
+Napojem, pokarmem, niebem.
+Obiecaną moją ziemią, Kanaanem.
+ Moim wodzem, pasterzem, kapłanem.
+Mą wędrówką, moim celem, uwolnieniem.
+Posłuszeństwem, szacunkiem, prowadzeniem.
+Moją władzą, premierem, prezydentem.
+ Moją twierdzą, moją skałą, fundamentem.
+Moim ojcem, moją matką, bliskimi,
+mą radością i tęsknotą za nimi.
+Żywą wodą  jej studnią ,jej zdrojem.
+Synem Bożym, pośrednikiem, pokojem.
+Moją drogą i światłem na niej.
+Mym sukcesem, dążeniem, spełnieniem.
+Moim skarbem, bogactwem, kochaniem.
+Mą ostoją, moim gruntem kotwicą.
+Mym zakonem, teologią, doktryną.
+ Moim skutkiem i moją przyczyną.
+Bożym Słowem, zrozumieniem, wykładnią.
+Stabilizacją, egzystencją, mą pieśnią.
+Człowieczeństwem, mym trwaniem, mym bytem.
+Jestestwem, sensem zyskiem.
+Mym oddechem, zdrowiem, serca biciem.
+Świątynią, schronieniem ,Kościołem.
+Oczekiwaniem, tęsknotą wytrwaniem.
+Wyglądaniem, płomieniem, mym żarem.
+Wybawieniem, zapłatą ,okupem.
+Mą zachętą, początkiem ,działaniem.
+           Chrystus….
+Zrozumieniem ,mym ciepłem, wtuleniem.
+Uciszeniem, ukojeniem, oddzieleniem.
+Sprawiedliwością, czystością, zbawieniem.
+Przyjacielem, moim Królem, mym Panem.
+Moim Bogiem ,Stworzycielem, garncarzem.
+Dawcą życia, opiekunem, mym ojcem.
+Moim celem, łaknieniem, pragnieniem
+Doskonałością, ofiarą, dziękczynieniem.
+Posileniem, przystankiem, refleksją.
+Mym uwielbieniem, mą chwałą, mym psalmem,
+Pocieszeniem, mym wsparciem, poezją,
+Moim pięknem, zachwytem ,mą sztuką.
+Tolerancją, zrozumieniem, spokojem.
+Mą słodyczą, mym miodem, rozkoszą.
+Moją mapą, drogowskazem, kompasem.
+Moją chlubą, moim mistrzem, Mesjaszem!
+           Chrystus….
+Kapłaństwem, mym domem, mą skałą.
+Braterstwem, przyjaciółmi, kochanymi.
+Mą potrzebą, moją siostrą, moim bratem.
+Moim sercem, mym byciem, mym zborem.
+Moim miłym ,jedynym, prawdziwym.
+Moją wiarą, sędzią sprawiedliwym.
+Oblubieńcem, ukochanym, tęsknotą.
+Krajobrazem, nieboskłonem, pejzażem.
+Moim słońcem, księżycem, mą gwiazdą.
+Mym wieczorem, południem, porankiem.
+Moim lasem, mą łąką, jeziorem.
+Moim szlakiem kierunkiem i torem.
+          Chrystus….
+Mą rodziną ,jednym ciałem, miłością
+Młodością, dojrzałością, codziennością.
+Moją bramą, owczarnią ,jej drzwiami.
+Mą opoką, narożnikiem, filarem.
+Moim złotem, mym srebrem, mą perłą.
+Moją mocą, mym źródłem, energią.
+Zmartwychwstaniem, obietnicą i życiem.
+Moim wczoraj ,moim jutrem, wiecznością.
+Tajemnicą, niepojęciem, bliskością.
+Chrześcijaństwem, objawieniem, nauką.
+Mym uczniostwem, zrozumieniem, zagadką.
+Moim czasem i rzeczywistością.
+Dekalogiem, mą manną, mą laską,
+Moją arką ,mą lampą, pochodnią.
+Wstawiennictwem, mą chwałą, koroną,
+Miejscem świętym, rozdartą zasłoną.
+Szlachetnością, życiorysem, podziwem.
+Uzdrowieniem, narodzeniem, wolnością.
+Bohaterem, obrońcą, mą tarczą,
+Moim mieczem, przyłbicą, mą zbroją.
+Mą religią, filozofią, zadumą.
+Odpowiedzią, mą treścią, pytaniem.
+Ewangelią, nowiną, proroctwem.
+Moją ceną, wartością, skarbnicą.
+Dobrym wzorem ,mentorem, doradcą.
+Towarzyszem, zasługą, słusznością.
+Mym klejnotem, drogocennym kamieniem.
+Obfitością i zaspokojeniem!
+            Chrystus…
+Mą wonnością, zapachem, balsamem.
+Mym kadzidłem, świecznikiem, ołtarzem.
+Tożsamością, ostoją, pewnikiem.
+Moim portem, mą łodzią, sternikiem.
+Mą muzyką, wykonawcą, śpiewaniem,
+Mym zachwytem doskonałym wykonaniem.
+Precyzją, subtelnością, mistrzostwem.
+Powiewem ,wiatrem, zakochaniem.
+Mą sonatą ,symfonią ,chorałem.
+Moim startem, mym biegiem, mą metą.
+Otoczeniem, przestrzenią, wszechświatem.
+Moją alfą, omegą, alfabetem.
+Moją głową, właścicielem, przykazaniem.
+Ogrodnikiem, ogrodem, poręką.
+Pielęgnacją, winnym krzewem, owocem.
+Moim tańcem weselem ,mym szczęściem.
+Mym sztandarem, moją myślą, moim słowem.
+Moim czynem ,relacją, rozmową.
+Upamiętaniem, odwróceniem, pokutą.
+Zatrzymaniem ,mą ciszą, milczeniem.
+Uleczeniem, ratunkiem, lekarstwem.
+Błogosławieństwem, dobrobytem, urodzajem.
+Mym nakryciem, odzieniem, mą szatą.
+Mą domeną ,mą myślą, mą pasją.
+Mym szukaniem ,dociekaniem, odkryciem.
+Moim sercem, mym tchnieniem, mym życiem.
+Wszechobecnym, dalekim i bliskim.
+Zbawicielem, wszystkim we wszystkim
+`},
+{ numer: "G89", tytul: "Nie mówcie mi o skarbach, złocie", zrodlo: 'goldy', album: "Lecz z nich największa jest", tekst: `
+Nie mówcie mi o skarbach, złocie ,ni o świeckiej wspaniałości!        dgAd
+Nie może cieszyć mnie w żywocie co należy do marności.                 dgAd
+        Niech każdy co chce miłuje, ja w Chrystusie rozkosz czuję.         FCAd
+On jest uciechą serca mego, złotem, skarbem najzacniejszym;
+Gdy się wpatruję w Słowo Jego, On w mych oczach najpiękniejszym.
+        Niech każdy co chce miłuje…
+Świat ginie z pożądliwościami , piękność ciała też niszczeje;
+Co powstało ludzi rękami, wszystko kiedyś czas rozwieje.
+        Niech każdy co chce miłuje…
+Grodu Jego nikt nie zdobędzie a Królestwa czas nie zgładzi;
+Tron Jego wiecznie sławnym będzie, i nikt Go z niego nie zsadzi.
+        Niech każdy co chce miłuje…
+Bogactwa Jego nieprzebrane; święta Jego twarz wspaniała,
+I co świetnego w Nim jest znane, nie zmienia się tego chwała.
+        Niech każdy co chce miłuje…
+On nade wszystko wznieść mię w stanie i dać udział w Swej jasności;
+On mię zbogacić niesłychanie może skarbami wieczności.
+        Niech każdy co chce miłuje…
+Chociaż tu niedostatek miewam, póki w tym padole chodzę,                eaH7e
+W Królestwie chwały, się spodziewam, że tam duszy swej dogodzę.   eaH7e
+        Niech każdy co chce miłuje…                                                                 GDH7e
+                                                                                                                                                                                                   Na podst.Angelus
+`},
+{ numer: "G90", tytul: "O skarbie wieczny Bożych Słów", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany", tekst: `
+O skarbie wieczny Bożych Słów, tyś źródłem wiary, której moc                a G
+Ze złudnych mię obudza  snów, w duszy rozprasza zwątpień noc.             GEa
+        Z zdroju Twojego pragnę pić, bez Ciebie serca ludzkie schną,
+        O pokrzep mię i pomóż żyć, bym czynem stwierdzał wiarę mą.
+Ty odrodzenia spełniasz cud, Ty wolę dobrą niecisz w nas,
+Ty z duszy zmywasz grzechu brud, zsyłasz pociechę w smutku czas.
+        I tylko w Tobie prawdy treść, i tylko w Tobie światła blask,
+        Ty miłosierdzia głosisz wieść i obietnicę wiecznych łask.
+`},
+{ numer: "G91", tytul: "Pielgrzymem jestem tu", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "E.T.Cassel /tłum.K.Hławiczka", tekst: `
+Pielgrzymem jestem tu w krainie cudzych strzech,                            aEa
+Mnie z dala sponad gwiazd ojczysty brzeg wciąż zwie,                      aCGC
+Niebieski Królów Król, Pan pojednania wieść                                       CGa
+gorąco zlecił nieść mi w dal.                                                                     aE
+        Tę błogą wieść chcę podać wam:
+        Pan Jezus za was życie dał,
+        Jednajcie z Bogiem się;
+        Ofiarę krzyża tę
+        Przyjmijcie w serca swe już dziś.
+Ten rozkaz dał nam Pan, by do pokuty wieść
+Grzeszników wszystkich ziem, pokoju głos im nieść.
+Kto w wierze przyjmie dar, ten przebaczenie ma
+W przelanej krwi Jezusa dziś.
+         Tę błogą wieść chcę podać wam…
+Pan wzywa wszystkich sam do niebios złotych bram,
+Do siebie przywieść chce, wskazując rany swe.
+Więc nie zwlekajcie już, przyjmijcie Jego zew,
+On dziedzicami mieć was chce.
+           Tę błogą wieść chcę podać wam…
+`},
+{ numer: "G92", tytul: "Podajmy sobie ręce", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany; Na podstawie :H.Chr.Tischer/tłum.K.Hławiczka", tekst: `
+Podajmy sobie ręce wraz w uścisku zgodnym tu,           e
+Ta sama miłość łączy nas, śpiewamy zgodnie Mu.          Fis H7
+        Gdyż celem, co przyświeca nam                                  e
+        I drogą do niebieskich bram,                                       G
+        Gdyż prawdą, która łączy wszech                               D
+        I mocą co zwycięża grzech                                           H7
+          jest: Jezus, Jezus, Jezus                                             eGD
+Jedności pragnie wśród nas Pan, to jest miłości zew,
+Bo wszystkim przez Jezusa dan zwycięski laur, śpiew:
+         Gdyż celem, co przyświeca nam….
+Zwycięski z nami idzie Wódz, Duch Święty-wspólna moc,
+I wróg nie zdoła nas już zmóc więc mężnie naprzód krocz!
+         Gdyż celem, co przyświeca nam….
+`},
+{ numer: "G93", tytul: "Przewyższa rozum wielka miłość Twa", zrodlo: 'goldy', album: "Lecz z nich największa jest", rel: ["170", "SP98"], autor: "Autor nieznany", tekst: `
+                     a                       G          a
+Przewyższa rozum wielka miłość Twa,
+
+                   C                     G          C      G  F
+Mój Zbawicielu, jednak pragnę ja
+  F           G           C                      d
+(Miłości Twej głębiny wielkie znać
+                   a                G        a           G          a          { (G F)x1}
+I z nich do życia siły zdrój i pokój w serce brać.2x)
+
+Przewyższa słowa wielka miłość Twa,
+Lecz żywych słów pożąda dusza ma,
+(Słów, które wieść radosną niosą tu,
+Że Ty wyrywasz z nędzy, budzisz z grzechowego snu.2x)
+
+Przewyższa chwałę ziemską miłość  Twa,
+Lecz śpiewać chwałę pragnę Tobie ja,
+(Za miłość, która wzeszła w sercu mym
+I w nocy grzechu mnie olśniła jasnym blaskiem swym.2x)
+
+Lecz jeśli nawet na to mnie nie stać,
+Bym cześć należną mógł Ci godnie dać,
+(Naczynie puste do stóp niosę Ci,
+Strumieniem żywym Panie, proszę napełń serce mi!2x)
+
+Miłości płomień zapal w piersi mej,
+Bo źródłem jesteś Ty jedynie jej;
+(Pragnienie wiarą zaspokajać chcę,
+Od wszelkich źródeł ziemskich całkiem odwróć Panie mnie.2x(
+
+Gdy Ciebie kiedyś ujrzę twarzą w twarz,
+Mój Zbawicielu, który serce znasz,
+(To w pieniach chcę miłości chwałę wznieść
+I głębię jej opiewać wciąż i nieprzebraną treść.2x)
+`},
+{ numer: "G94", tytul: "Przyjaciela najszczerszego", zrodlo: 'goldy', album: "Lecz z nich największa jest", tekst: `
+Przyjaciela najszczerszego w mym Jezusie mam,           dAd
+On ukochał mnie grzesznego więc mu serce dam.         dAd
+        O, dzięki , dzięki Jezu dzięki Ci,                                    gd
+        Że w Tobie miłość ku mnie tli.                                     Ad
+        Ja Cię kochać też chcę szczerze                                   g
+        Tobie serce me powierzę                                              F
+        Tyś ukochał mnie grzesznego,                                     C
+        Więc Ci serce dam.                                                        Ad
+Przyjacielem mym się szczycę niech wie cały świat,
+Że najgłębsze tajemnice jemu zwierzam rad
+       O, dzięki , dzięki Jezu dzięki Ci…
+W każdej trosce i żałości ja Doń zwracam się,
+On zstępuje z wysokości i pociechę śle.
+       O, dzięki , dzięki Jezu dzięki Ci…
+Gdy da kiedyś wyrok Boży skończyć życia bój,
+Skroń na piersi Jego złożę, Jezus Zbawca mój.
+       O, dzięki , dzięki Jezu dzięki Ci…
+`},
+{ numer: "G95", tytul: "Słuchaj puka :stuk, stuk, stuk!", zrodlo: 'goldy', album: "Lecz z nich największa jest", autor: "Autor nieznany", tekst: `
+Słuchaj puka :stuk, stuk, stuk!        aa eG aaeG
+Któż by też tam czekać mógł?         aa eG aaeG
+Gość to nader pożądany,                ddaC ddaC
+Sam dostojny z nieba Król!             aa eG  aa eG
+Zgoi wszystkie twoje rany,              C  D
+Da ci pokój ,weźmie ból!                 D    aa eG
+        Słuchaj puka ,puka wciąż!
+        Któż tak wiernie czeka , któż?
+        Twój to Pan ,Król nieba, ziemi,
+        Czybyś doń nie zechciał pójść?
+        Patrz przychodzi z dary swymi;
+        Otwórz Mu, o, wpuść Go wpuść!
+Słuchaj puka: któż to tam?
+Któż u twego serca bram?
+To głos twego Zbawiciela,
+Co tak wiernie puka wciąż!
+Zwie do Swego cię wesela;
+Otwórz Mu, ach otwórz już!
+        Słuchaj puka ; cóż tak drżysz?
+        Spojrzyj tam gdzie stoi krzyż,
+        Na te ręce przygwożdżone,
+        Na tę skroń ,zalaną krwią,
+        Na te oczy łzą przyćmione,
+        Czyliż nie otworzysz Mu?
+Jezu, Jezu, wejdź ,ach śpiesz!
+Wyżmij mię do swoich rzesz!
+O, jak długo nogi moje
+Do zginienia ślepo szły;
+Weź mię już na łono Swoje,
+Panie ,otwórz niebios drzwi!
+`},
+{ numer: "G96", tytul: "Wyżej ma duszo", zrodlo: 'goldy', album: "Lecz z nich największa jest", tekst: `
+Wyżej ma duszo wskazanym ci torem!                aG
+Rzuć krok leniwy ,trwożliwe spojrzenie!              aE
+Idź za Jezusem nauką i wzorem,                            aG
+A Jego łaska ci da zasilenie.                                     aE
+Pierwszyś pomiędzy stworzenia jest tłumem,     aG
+Gdyż cię Wszechmocny obdarzył rozumem         FGEa
+        Tyś dziecię Boże -więc rzecz nieprzystojna
+        sercem przylegać do ziemskich marności.
+        Twym duszo działem ma ciągle być wojna
+        Z grzechem ,z nawałem twych rządz ,namiętności.
+        Chociaż ich mnóstwo na ciebie naciera,
+        Bojuj z ufnością, gdyż Chrystus cię wspiera
+Tobie o Boże i Zbawco mój Święty,
+Tobie przysięgam ja wierność na wieki.
+Precz z oczu moich łudzące ponęty!
+Z wstrętem odwracam me od was powieki.
+Gorzką jest wzgarda, śmierć gorzką zelżywa,
+Gorzką jest grzechu niedola straszliwa.
+        W górę nam wszystkim się wzbijać potrzeba.
+        Wzrok nasz do Boga niech będzie wzniesiony;
+        Duch, który pragnie się dostać do nieba,
+        Rzucić powinien błąd i zabobony.
+        A porzuciwszy nałogów grzech stary,
+        Iść droga prawdy, miłości i wiary.
+Pomnąć ,że wszyscyśmy z rodu Bożego,
+Że gród niebiański jest naszą ojczyzną,
+Dążmy jak bracia do celu jednego,
+Brzydząc się wszelkiej niezgody trucizna.
+My dzieci Boże, bez wszelkiej bojaźni
+Dążmy do Ojca w serc szczerej przyjaźni.                 Na podst.Kanc.ks.Heczki
+`},
+{ numer: "G97", tytul: "Zbawco wiedź Sam dziecię Swe", zrodlo: 'goldy', album: "Lecz z nich największa jest", rel: ["SP425"], tekst: `
+Zbawco wiedź Sam dziecię Swe, silne pewne ramię Twe;       ad
+Grodem skałą w świecie złym, Jezu ,Tyś ufaniem mym.          Ea
+      Wiedź mnie ,wiedź mnie, wiedź przez ciemność,
+      Wiedź przez ciemność w światłość mnie!
+      Gdy się wszystko chwieje rwie,
+      Ufam w mocne rządy Twe.
+Gdy wróg grozi Tyś stróż mój, w burzach mam ja pokój Twój.
+Wszystkim zawsze jesteś mi, Jezu, więc ja ufam Ci.
+      Wiedź mnie ,wiedź mnie, wiedź przez ciemność…
+Bierz mnie więc za rękę mą i w Ojczyznę prowadź Swą.
+Śmiało stawiam każdy krok, idzie ze mną Jezus-Bóg.
+                                                                                                     F.M.Davis
+`},
+{ numer: "G98", tytul: "Błoga i mocna", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "A.R. Habershon  tłum.E.Życieńska", tekst: `
+a            C                  G             a
+Błoga i mocna nas krzepi nadzieja,
+a                   C                   G                 a
+Rychłe jest przyjście na świat Zbawiciela.
+Blask Jego twarzy stworzenie przemieni,
+Kres drogi znajdą wędrowcy zmęczeni
+   W morzu miłości samotność się stopi,
+   Ludzkość stęskniona uściska Mu stopy,
+   W jednej sekundzie umarli powstaną,
+   Żywi rozbłysną cudowną przemianą.
+a                G                         a
+Już bliski dzień, już bliski dzień,
+d                     a     G                 a
+Gdy Zbawca mój przemieni mnie.
+Już bliski czas, już bliski czas ,(bliski czas)
+ Gdy ujrzę Pańską twarz.
+
+Słońce przepłoszy ciemności znad ziemi,
+Odda koronę noc dniowi jasnemu,
+Burza się w wiecznym uciszy spokoju,
+Płacz w tryumfalnej się pieśni ukoi.
+   Słabość przemieni się w moc niespożytą,
+   Klęskę uwieńczą zwycięstwa zaszczyty.
+   Smutni zaznają wieczystej radości,
+   Wiara z nadzieją swój kres ma w miłości.
+Już bliski dzień…
+`},
+{ numer: "G99", tytul: "Co to za niezliczony tłum", zrodlo: 'goldy', album: "Nie chcę innch dróg", rel: ["SP125"], autor: "Jane Montgomery Campbell/ tłum.P.Sikora", tekst: `
+D                                            G                             D
+Co to za niezliczony tłum, Co jakby wód wezbranych szum,
+D                                                 A
+Zalega obszar wzgórz i niw, I każdy zbiega się, kto żyw?
+  D
+   Radosny okrzyk płynie z pól:
+   G                               D
+   Jezus to z rodu Dawida Król!
+   D
+   Radosny okrzyk płynie z pól:
+    A                              D
+   Jezus to z rodu Dawida Król!
+
+Cóż to za człowiek, któż to zacz, Co goi ból i koi płacz,
+Że starzy doń i młodzi lgną; Czyż nie przedziwnym cudem On?
+   I wciąż okrzyki słychać z pól:
+   Jezus to z rodu Dawida Król!/2
+To Jezus, ów przemożny Pan, Co światu dla zbawienia dan;
+Na Jego słowo chromy zdrów, Z grobowych martwy wstaje snów,
+   A ślepych okrzyk słychać z pól:
+   Jezus to z rodu Dawida Król!/2
+O, dzisiaj jeszcze zawsze On Do ziemskich z nieba schodzi stron
+I puka tam i puka tu, Czy ktoś się nie obudzi z snu.
+   I nasza pieśń niech płynie z pól:
+   Jezus to z rodu Dawida Król!/2
+Pospieszcie się z grzechowych bied, Pan Jezus zgoi rany wnet;
+Przez nasze usta Pan was zwie: Pospieszcie się! Pospieszcie się!
+   Popłynie śpiew i z serc i z pól:
+   Jezus to z rodu Dawida Król!/2
+Nie zatwardzajcie serc, o nie, Bo łaski czas już kończy się!
+Pan stanie u żywota bram, A wtedy biada, biada wam!
+   To będzie gorzki ,straszny ból:
+   Odszedł już z rodu Dawida Król!/2
+`},
+{ numer: "G100", tytul: "Gdy ciężkich win cię brzemię gnie", zrodlo: 'goldy', album: "Nie chcę innch dróg", tekst: `
+a                             C                  a         C                            G
+Gdy ciężkich win cię brzemię gnie, Do Zbawcy ty się zwróć,
+a                                    C        a     C                    G          a
+On grzesznym Swoją łaskę śle, Więc ciężar z serca zrzuć.
+                 a         C       G         a
+      Tylko ufa j, ufaj , ufność miej!
+                a            C           G                   a
+     On cię zbawi, zbawi ,zbawi z łaski Swej!
+Swe życie On w ofierze dał, I w ciemnym grobie legł
+Byś ty ratunek przezeń miał, Byś czysty był jak śnieg.
+     Tylko ufa j, ufa…
+On drogą jest do niebios wrót, Gdzie wiecznie możesz żyć,
+On ciebie zwie do cichych wód, Zdrój szczęścia możesz pić.
+     Tylko ufa j, ufa…
+Ocalić się nie zdołasz sam, Więc zbawczą ujmij dłoń
+Nasz Jezus cię powiedzie tam, Gdzie kwietna niebios błoń.
+     Tylko ufa j, ufa…
+                                                                                        John Hart Stockton
+`},
+{ numer: "G101", tytul: "Idź, osusz łzy krwawe", zrodlo: 'goldy', album: "Nie chcę innch dróg", tekst: `
+d             g                         A                        d
+Idź, osusz łzy krwawe, Stłum już skargi swe,
+d             g                       A                     d
+Zbawca Twój łaskawy koić ból twój chce.
+Gdy twym sercem włada udręka i mrok,
+Gdy duch twój upada- Nań swój kieruj wzrok.
+
+On zna smutki twoje, Jemu więc je złóż,
+Laski Swojej zdroje, ześle ci wśród burz.
+On ciszą przepoi pierś łkającą twą.
+Rozpacze ukoi co w sercu twym wrą.
+
+Gdybyś gdzieś stroskaną ujrzał smutkiem twarz ,
+To ją zwróć ku Panu i nadzieję wskaż.
+Módl się ze smutnymi, wskaż moc Pana krwi,
+Aż swych łask przed nimi Pan otworzy drzwi.
+                                                                                           K.L. Lindstrom
+`},
+{ numer: "G102", tytul: "Jezu dobry dusz Pasterzu", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "nieznany", tekst: `
+a                    G         C             G                                 a
+Jezu dobry dusz Pasterzu i Obrońco trzódki Swojej,
+a                                  G            C
+Utwierdź w Swoim mię przymierzu;
+                      G                            a                     C
+Niech Twój głos owieczce Twojej wskaże drogę,
+             d                 G                       a
+Wtedy mogę od upadku być bezpieczny
+            G                      a
+I w miłości Twej stateczny.
+        Dobry Pasterz owce swoje wszystkie zna i je miłuje;
+       W zamian u nich za Swe znoje szczerą miłość też znajduje.
+       Twej miłości od młodości ja też Jezu doznawałem,
+       Więc miłujęć sercem całym.
+Owca za Pasterzem kroczy, który ją na paszę wodzi;
+W jej obronie On bój toczy, wilk więc groźny nie zaszkodzi.
+Jezu miły , udziel siły. Abym szedł gdzie Ty mię wołasz
+I jedynie ustrzec zdołasz
+       Dobry Pasterz twarz łaskawie ku owieczce ma zwróconą;
+       Głosem Jego w każdej sprawie ona pragnie być rządzoną.
+       Niech toruje i wskazuje mnie też głos ten życia drogę
+       I zwycięża we mnie trwogę.
+Spraw, by owce zabłąkane do owczarni Twej wróciły.
+By od wilków zachowane, na manowcach nie błądziły.
+Wszystkich nas też jeden Pasterz niechaj w jedną trzódkę zbierze.
+Spraw to, Jezu, prosim szczerze.                                                                            M.A. Bullock
+ Kochane dziecię me
+      a                                       d
+Kochane dziecię me, w pamięci miej,
+      F                                         E
+Że Pan za ciebie zmarł w miłości Swej.
+         a                                              d
+Więc otwórz serca drzwi, niech Pan przyświeca ci,
+         F                                           E
+W Jezusa wstępuj ślad, z Nim idź przez świat !
+      Choć stroma ścieżka jest do nieba wrót,
+     To jednak Pan Bóg sam nagrodzi trud.
+      On daje pokój swój, radości tryska zdrój,
+      Gdyż mocno trzyma cię, wciąż Zbawca twój.
+`},
+{ numer: "G103", tytul: "Na krzyż kieruj wzrok", zrodlo: 'goldy', album: "Nie chcę innch dróg", rel: ["SP526"], autor: "nieznany", tekst: `
+      d                                            a
+Na krzyż kieruj wzrok ,duszo w czasie burz-
+  d                                                  a
+-Pójdź do Mnie!-Zbawca woła cię
+d                                          a
+Tam kończy się wszelki smutek już.
+  F                                           E
+O pójdź, życia dać Jemu nie bój się!
+                a                            d
+     Tylko spójrz w tej łaski cud,
+                      F                             G
+     Co twych grzechów zmywa brud;
+                 C                          d
+     Zniknie noc, zabłyśnie dzień
+                         a              E              a
+     Wiecznych chwał, radosnych pień.
+Na krzyż kieruj ty w każdej chwili wzrok;
+Ufaj Mu wiernie w dzień i w noc;
+On kocha cię, zwierz Mu każdy krok!
+O, pójdź, ujrzysz tam dziwnej łaski moc.
+      Tylko spójrz…
+`},
+{ numer: "G104", tytul: "Nie moją", zrodlo: 'goldy', album: "Nie chcę innch dróg", tekst: `
+a                                                               G
+Nie moją, nie, lecz Swą mnie drogą, Panie wiedź.
+d                                                            E
+Za rękę moją ujmij mnie ,jasnością Swoją świeć!
+      a                                                                    G
+     Bądź zawsze Wodzem mym, mądrości udziel Swej,
+     d                                                                  E
+     By wszystko co uczynić mam, po woli było Twej.
+C                                                                G
+Choć szlak ten wąski jest, ja nie chcę innych dróg,
+d                                                                        E
+Na nim najpewniej dojdę tam w ojczysty niebios próg.
+     C                                                                  G
+     Bądź zawsze Wodzem mym mądrości udziel Swej,
+     d                                                                  E
+     By wszystko co uczynić mam, po woli było Twej.
+
+Nalewaj kielich mój, chcę chętnie poddać się,
+Czy rozkosz wlejesz weń, czy żal, czy dobre dasz, czy złe!
+     Bądź zawsze Wodzem mym mądrości udziel Swej,
+     By wszystko co uczynić mam, po woli było Twej.
+Przyjaciół wybierz mi, dodaj lub ubierz sił,
+Bylebym tylko ,Panie, wżdy po woli Twojej żył.
+     Bądź zawsze Wodzem mym mądrości udziel Swej,
+     By wszystko co uczynić mam, po woli było Twej.
+                                                                                                               H .Bonar
+`},
+{ numer: "G105", tytul: "Nie w marnościach świata tego", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "nieznany", tekst: `
+a                                  G                   a                G
+Nie w marnościach świata tego me upodobanie;
+a                            G                      a            G         a
+Chciej mi raczej Ducha Swego z nieba zesłać, Panie!
+    C                          G                        a                      G
+     Ten niech uczy mię mądrości, niechaj mię oświeca
+     a                          G                  a           G           a
+     I w mym sercu dar miłości Twojej świętej wznieca.
+Ciebie kochać jest zbawieniem, Ciebie słuchać, Boże,
+Większym jest uszczęśliwieniem, niż mi świat dać może.
+     Niechże Duch Twój mię wprowadza w święte prawdy Twoje,
+     Swą pociechą niech osładza gorzkie życia znoje.
+Ducha we mnie niech odnowi, serce nowe stworzy
+I Pańskiemu niech zborowi wiernych dusz przysporzy.
+`},
+{ numer: "G106", tytul: "O duszo ma co czekasz", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "nieznany", tekst: `
+    a                                                E
+O duszo ma co czekasz z utęsknieniem
+     d                       E                             a
+na Pana Swego patrz, wszak idzie już!
+a                                                                     E
+Wyjdź Mu naprzeciw, pozdrów Go wielbieniem,
+      d                 E                    a
+ na barki Jego swe ciężary złóż!
+           C                                                  E
+     Przychodzę już, nie odwróć się ode mnie!
+               d                        E                  a
+     Weź grzechy moje , białą szatę daj!
+                 C                                                 E
+     Spraw ,Panie, bym nie szukał Cię daremnie,
+              d                              E                         a
+      lecz wskaz mi drogę w Swój niebieski kraj!
+Najdroższy mój Jezusie, ma ostojo,
+Chcę Tobie służyć, dzieckiem Twoim być!
+Ty bądź  Panem, Przyjacielem, zbroją,
+Bym z Twą pomocą mógł na świecie żyć!
+     Uginam się w pokorze i ze drżeniem,
+     Zaufać Tobie bezgranicznie śmiem!
+     Ty prowadź Sam i kieruj moim chceniem,
+     Bądź mi Obrońcą z każdym życia dniem!
+`},
+{ numer: "G107", tytul: "Oczy podniosłem do góry", zrodlo: 'goldy', album: "Nie chcę innch dróg", tekst: `
+a               G                       a
+Oczy podniosłem do góry,
+C                   G                        a
+Skąd mi tu wsparcia potrzeba,
+C                   G                     a
+Pomoc jest moja Pan, który
+a                 G                  a
+Stworzył i ziemię i nieba.
+     Byś się nie potknął w podróży,
+     Niech ten bezsenny Stróż czuje,
+     Nigdy On oka nie zmruży,
+     Co Izraela pilnuje.
+On ci Stróż, On cię ochrania,
+Ufaj w bezpiecznej pomocy,
+Pan cię Swą ręką zasłania,
+Czy idziesz we dnie, czy w nocy.
+     Pan ciebie chroniąc od złego,
+     Niech z Swej nie puszcza opieki,
+     Wyjścia i wejścia twojego,
+     Niech strzeże odtąd na wieki.
+                                                                      Fr. Karpiński
+`},
+{ numer: "G108", tytul: "Ojcze, chcę dziękować Ci", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "Karol Golda", tekst: `
+            a               C         D
+Ojcze, chcę dziękować Ci,
+               a           C         E
+Że wciąż mimo moich lat,
+              a             C        D
+Tak jak dziecko mogę przyjść,
+           a           E         a
+I w ramiona Twoje wpaść.
+     Że wciąż mogę w Twoją pierś
+     Wtulić zapłakaną twarz.
+     Bo Ty wszystko o mnie wiesz,
+     Doskonale znasz mój stan
+Czasem strach ogarnia mnie,
+Gdy do przodu sięga myśl,
+Choć ze wstydem, ale wiem,
+Z nim do Ciebie mogę przyjść.
+     Bo u Ciebie wzgardy brak,
+     Dla słabości ,Panie, mej
+     Bo TY dobrze znasz mój stan,
+     I wiesz z czym borykam się.
+Daj z odwagą spojrzeć w przód,
+Tam gdzie Ty już jesteś Sam,
+Tam gdzie z Tobą wierny lud
+Tryumfalny śpiewa psalm.
+`},
+{ numer: "G109", tytul: "Serca razem połączone", zrodlo: 'goldy', album: "Nie chcę innch dróg", rel: ["SP619"], tekst: `
+            a                 C                          d                     a
+Serca razem połączone w Bogu pokój znaleźć chcą;
+              a                        C                           d                         a
+Miłość swą, rozpłomienione, niech ku Zbawcy w górę ślą.
+           C                    G                              d                                 a
+Jezus głową, my członkami, światłem On, w nas odblask lśni;
+              C                            G                        d                      a
+On jest Mistrzem ,my uczniami, On jest nasz ,a Jego- my.
+     Pójdźcie dzieci łaski, pójdźcie, którzyście w przybytku tym.
+     Wierną miłość Mu ślubujcie, wznówcie swe przymierze z Nim.
+     Gdy miłości łańcuch słaby, gdy wam brak stałości, sił,
+     Proście Mistrza o to , aby przezeń znów wzmocniony był.
+Dokładajcie więc starania, by miłować braci swych;
+Niechaj nikt się z was nie wzbrania, by swe życie dać za nich.
+Tak nas Pan miłował wiernie, przelewając Swoją krew;
+Jakże boli Go niezmiernie, gdy was, braci, dzieli gniew.
+     Alleluja jak głęboka i jak wielka łaska ta;
+     Nieudolne nasze okop w serce Boże spojrzeć ma!
+     Wszystkich duchów Ojciec prawy, niezgłębionych cudów cud,
+     Niewidzialny Mistrz łaskawy zszedł, by Go wyczuwał lud.
+Zjednocz, Przyjacielu miły, Tych, co się Twoimi zwą;
+Niech się łączą bratnie siły, aby pełnić wolę Twą.
+Niech nas szczera prawda spoi. Tyś nią jest w istocie Swej;
+Świętą jaśnią chwały Swojej życie nam rozświetlić chciej.
+     Tyś, Miłości ,przykazała miłość pełniąc w wierze trwać.
+     Dusza jednak tak ospała; Chciej w nas nowe życie wlać.
+      Zapal wszystkich serc płomienie, aby świat ten widział wciąż,
+     Żeśmy jedno pokolenie, zgodne jako jeden mąż.
+Jak Ty z Ojcem zjednoczony, tak i nas zjednoczyć chciej,
+By się nie czuł zagubiony nikt, kto jest z owczarni Twej.
+Niech jedynie Twą miłością serca nasze świecić chcą;
+Wtedy pozna świat z łatwością, żeśmy uczniów rzeszą Twą.
+                                                                                                                N.L. Zinzendorf
+`},
+{ numer: "G110", tytul: "Spoczęły niwy ,lasy", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "Paul Gerhardt  /   tłum. L. Jenike", tekst: `
+       a
+Spoczęły niwy ,lasy, twór wszelki ma już wczasy,
+                         G
+Uśpiony cały świat;
+Lecz wy, uczucia moje, niech w duszy was dostroję
+                                              a
+Do pieśni której Stwórca rad.
+     Dzień spoczął w nocnym cieniu; Na niebios już sklepieniu
+     Gwiazd złotych błyszczy rój…
+    Tak ja też jaśnieć będę, gdy w gronie świętych siędę,
+     Obmywszy z siebie świata znój.
+Gdy więc zamykam oczy i sen mnie wnet zamroczy,
+I minie dzienny znój,
+Bądź wtedy mą ochroną, bądź wtedy mą obroną,
+O Panie wieczny stróżu mój.
+`},
+{ numer: "G111", tytul: "Uspokój się, o duszo miła", zrodlo: 'goldy', album: "Nie chcę innch dróg", tekst: `
+     a                   G                     a                    G         a
+Uspokój się, o duszo miła, uciski swe pokornie znoś
+      a                        G                         a                    G           a
+I wspomnij sobie ,Bóg je zsyła, o pomoc Jego wiernie proś!
+      G                                  a
+Gdy twoja twarz zalana łzą,
+        G                     a
+Bóg wierny otrze ją.
+     Nie będziesz duszo zawstydzona, bo nieskrócona Boża moc,
+     Gdy tulisz się do Jego łona, z dziecięcą prośbą w dzień i noc;
+     Pocieszy cię i pomoc da;
+     W Nim jest ucieczka twa.
+Gdy kroczyć musisz drogą cierni, w tym swą największą radość kładź,
+Że wieniec chwały wezmą wierni, co chcą w nadziei silnie trwać,
+Gdy się kolana w krzyży gną,
+Pan będzie siłą twą!
+     Więc niechaj już co chce się dzieje, ma duszo wierz, cierpliwie wierz!
+     Z ucisków kiedyś plon dojrzeje gotowe dziś zwycięstwo bierz!
+     Choć ból doskwiera, wichry dmą,
+     Pan jest ostoją mą!
+                                                                                                         Sam. Chałupka
+`},
+{ numer: "G112", tytul: "W szumie wiatru", zrodlo: 'goldy', album: "Nie chcę innch dróg", tekst: `
+                   C
+W szumie wiatru, w szmerze drzew,
+          G
+Uwielbienia słyszę śpiew;
+                      a
+W barwach tęczy, w blasku zórz,
+                F
+W błyskawicach groźnych burz,
+                 C
+Patrząc w siną morza toń,
+                  G
+Ja wszechmocną widzę dłoń!
+                     a
+Więc przed Bogiem korzę się,
+              F
+Więc do Boga myśl mą ślę.
+     O potężny ,wielki Bóg,                        CGaF
+     Niech świat padnie Mu do nóg!
+Świadczy o tym ziemski glob,
+I gwieździsty nieba strop,
+Świadczy woda, ognia żar,
+Że potężny ze wszech miar.
+Przed Twym gniewem wszystko drży
+Niepojęty Boże TY,
+I stworzenia wszystkie Ci
+Dań składają hołdu czci.
+     O potężny ,wielki Bóg…
+O, potężny jesteś Ty!
+Że ma pierś bez przerwy drży,
+Że me serce bije tak-
+Twojej mocy jest to znak!
+Z Twojej dłoni życie me,
+Z Twego Ducha myśli te,
+Które teraz wielkość Twą
+Zgłębić, pojąć, poznać chcą.
+     O potężny ,wielki Bóg…
+`},
+{ numer: "G113", tytul: "Wykonało się!", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "Karol Golda", tekst: `
+D
+ Gdy oskarżeń ostry grot,
+A
+Znów przeniknął serce me;
+G
+Chcę zawołać z Tobą w głos:
+D
+Wykonało się!
+Kiedy religijny świat,
+Wykpi wiarę mą i mnie,
+Wołam wtedy z Tobą w głos:
+Wykonało się!
+G
+     Dziś wpatrując się w Twą śmierć,
+D
+     W sercu nucę starą pieśń:
+A
+     Że „zwycięskim krzykiem mym,
+D
+     Panie, Twój śmiertelny jęk”
+G
+     Na Golgocie Twoja krew
+D
+     Zmyła wszelkie grzechy me.
+A
+     Wbrew wszystkiemu wołać chcę:
+G                     D
+     Wykonało się!
+Kiedy widzę w śmierci Twej,
+Swojej śmierci życia klucz,
+Jak tron opuściłeś Swój;
+Ucz mnie tego, ucz!
+Kiedy pluli w Twoją twarz,
+Ty nie otworzyłeś ust,
+Sam wyniszczyć dałeś się;
+Ucz mnie tego, ucz!
+     Dziś wpatrując się w Twą śmierć…
+Dziś pomyśleć nawet strach
+Co by było gdybyś Ty
+Z błota nie wyciągnął mnie,
+Obmył w Swojej krwi!
+I gdy patrzę w serce swe,
+I tam nie znajduję nic…
+Panie, chcę wciąż prosić Cię:
+Myj mnie w Swojej krwi!
+     Dziś wpatrując się w Twą śmierć…
+`},
+{ numer: "G114", tytul: "Zbawcy krew", zrodlo: 'goldy', album: "Nie chcę innch dróg", autor: "Nieznany / tłum. S. Kryński", tekst: `
+              a                                 d
+Zbawcy krew obmywa brud win,
+         E                                      a
+Objawienie świat grzeszny miał:
+            a                            d
+Krwią odkupił nas Boży Syn,
+           E                                   a
+Swą sinością nam zdrowie dał.
+                   C                          G
+Choć z przykazań Jego jam drwił,
+                d                         E
+Chociaż ból na sercu mi legł,
+             C                                  G
+Obmyć się w Baranka chcę krwi,
+                   a            E              a
+A wnet bielszym będę nad śnieg!
+
+Cierniem koronował Go kat,
+W drzewo krzyża pot Jego wsiąkł;
+Smutek się na duszę Mu kładł,
+Lecz nie próżny dzień Jego mąk.
+Niech mnie wiodą tam, gdzie ten zdrój,
+Zmyje on wszelaki mój grzech;
+Obmyć się w Twej krwi ,Jezu mój,
+A wnet bielszym będę nad śnieg.
+
+Ojcze mój, odszedłem do zła,
+Na manowce grzech serce zwiódł;
+Grzech mój mi szkarłatem się zda,
+Ani zmyć go strumieniem wód.
+Jezu mój do zdroju chcę iść,
+W obietnicy Twej dla mnie lek;
+Boskim obmywaniem grzech czyść,
+A wnet bielszym będę nad śnieg.
+`},
+{ numer: "G115", tytul: "Ach oby Zbawcy", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP222"], autor: "nieznany", tekst: `
+e                                           a               C                D                      e
+Ach, oby Zbawcy wzór cierpienia    Głęboko utkwił w sercu mym,
+e                             a               C                   D                   e
+I cel mojego był dążenia      Miłować Go i żyć tu w Nim.
+G                                a               C                                              D
+ Jemu należeć pragnę cały,     Na wieczną własność kupił mię;
+e                                                      a        C                     D                         e
+Z grzechowych pęt do Swojej chwały  Przeniósł, złamawszy śmierci ćmę.
+
+     Na Pana skieruj swój wzrok wiary, On wzbudzi w tobie radość Swą.
+     O, jakie szczęście to bez miary, Gdy Jezus wstąpi w duszę mą!
+     Wciąż moją duszę tu przejmuje Błogi i cudny pokój ten,
+     Co w krwi Jezusa się znajduje, Która oczyszcza z wszelkich win.
+
+     Za grzechy moje niósł cierpienie, Dał dobrowolnie żywot Swój; Mam w Jego ranach swe zbawienie I w Jego krwi radości zdrój. Już Zbawca kroczy z' niebios tronu I Swój na nowo budzi lud, By wytrwał wiernie aż do zgonu, Gdy wejdzie z Nim do niebios wrót.
+
+Ach, co za błogość w sercu płonie, Gdy na pierś Zbawcy złożę się! Jaki tam cudny pokój wionie! Ja tam przebywać zawsze chcę. Przez krew z Nim jestem pojednany Tutaj i kiedyś wiecznie tam Z Nim będę razem  łączony, Gdy wejdę stąd do niebios bram
+`},
+{ numer: "G116", tytul: "Jam nie swój", zrodlo: 'goldy', album: "Noc kończy się", rel: ["152", "SP263"], autor: "nieznany", tekst: `
+      e                                        D
+Jam nie swój, nie, jam zwolniony!
+               A                    e
+Śmierć Jezusa śmiercią mą.
+                                  D
+Przeradosne znam poselstwo:
+          A                    e
+Jezus mię wyzwala krwią!
+
+ e                                              D
+Ref.: Jam nie swój, o, nie, mój Jezu,
+            A                   e
+Twoim jestem każdy dzień.
+                                 D
+Mienie moje, me nadzieje
+              A                           e
+Na Swą wieczną własność zmień!
+
+      Jam nie swój! Zbawicielowi
+Daję serca mego chęć;
+Wszystko ufnie Mu zwierzyłem,
+Nic dla siebie nie chcę mieć.
+
+Ref.: Jam nie swój, o, nie, mój Jezu…
+
+      Jam nie swój! Należą Jemu
+Moje chwile, każdy zmysł;
+Niechaj w życie me wypisze
+Życia Swego wzniosły rys.
+
+Ref.: Jam nie swój, o, nie, mój Jezu…
+
+     Jam nie swój! Przyjęty jestem
+W mnogi wybawionych rząd,
+By obchodzić z niebianami
+Wieczny dzień weselnych świąt.
+`},
+{ numer: "G117", tytul: "Ja idę tą drogą", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP298"], tekst: `
+         e
+Ja  idę tą drogą, co wiedzie do chwał,
+          D                             e
+Duch Święty prowadzi tu mię.
+      e
+On pokój niebiański Swój w duszę mą wlał,
+          D                                   e
+Więc Zbawcę radośnie wciąż czczę.
+          G                           D
+Ref .: Cześć Barankowi! Wolność dał mi.
+    A                        e
+ Z Nim i w pustyni błogie mam dni,
+ G                                D
+Aż dojdę, gdzie Jego wspaniałość lśni,
+ A              H                         e
+ Tam ujrzę Go już twarzą w twarz.
+
+      Ja idę tą drogą, co wiedzie do chwał
+I wołam: Grzeszniku, o słysz!
+Zbawiciel cię kocha; On mocy ci dał,
+Byś doszedł wspaniale z Nim wzwyż.
+
+Ref.: Cześć Barankowi! Wolność dał mi…
+
+    Ja idę tą drogą, co wiedzie do chwał,
+    W Nim szczęście zupełne ja mam.
+Lecz gdy do wieczności już wejść będę śmiał,
+Wspanialej mi będzie z Nim tam.
+
+Ref.: Cześć Barankowi! Wolność dał mi...
+M. brasch
+`},
+{ numer: "G118", tytul: "Kiedy ból", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP446"], autor: "nieznany", tekst: `
+A                                     GB
+ Kiedy ból chce ciebie strawić,
+A                                          GB
+ W wierze w Pana mocno stój!
+A                                       GB
+ On chce w ogniu cię przepławić,
+A                                          GB
+ Przekształtować w obraz Swój
+
+A                                              GB
+Ref.: Nie rozpaczaj w ciemnej chwili,
+ A                                          GB
+  Przed zwątpieniem duszę strzeż;
+G
+ Co On przyrzekł, to wypełni,
+		A                                        GB
+		Wierz wiec tylko, mocno wierz.
+
+       Nie daj aby wróg twój srogi
+ Zwiódł cię – ufaj w Pańską moc.
+ Pomnij, że twój Zbawca drogi
+ Musiał też przejść  ciemną noc
+
+Ref.: Nie rozpaczaj w ciemnej chwili…
+
+       Jeśli z Zbawcą chcesz żyć wiecznie,
+ Umrzeć musi twoje „ja”;
+ Chcesz Dlań działać użytecznie,
+ Przez śmierć pójdzie droga twa.
+
+Ref.: Nie rozpaczaj w ciemnej chwili…
+
+      Rzuć więc wszelkie wątpliwości,
+ Mocno się Jezusa chwyć!
+ Wszak On tylko to dopuści
+ Co zbawiennym może być
+Ref.: Nie rozpaczaj w ciemnej chwili…
+`},
+{ numer: "G119", tytul: "Miłość Twa", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP232"], autor: "J. Rowe", tekst: `
+d                                                                      g
+Kiedy żyłem w grzechach swych, Bez Boga byłem ja,
+A                                                           d
+W sercu mieszkał ciągle grzech, Była to dola zła;
+d                                                            g
+Lecz mnie Jezus , tylko On W świecie odnalazł tym,
+A                                                       d
+Podał mi Swą świętą dłoń, Bym zbawiony był.
+          d                                                     g
+Ref.: / Miłość to, miłość Twa, miłość to miłość Twa
+A                                     d
+Sprawiła, Jezu mój, żem wolny ja! / x2
+
+     Tobie, Jezu, daję dziś Serce zbolałe swe,
+Chcę Cię kochać; Ty Sam wiesz; Że już Ci służyć chcę.
+Weź mój czas i każdy dzień Sam kieruj ręką Swą,
+Do ostatnich życia tchnień Tyś tarczą mą.
+
+Ref.: Miłość to, miłość Twa… 2x
+
+    Duszo droga, nawróć się, Ocuć się z grzechów snu,
+    Spójrz jak Jezus kocha cię, Tylko zaufaj Mu!
+    On za ciebie niósł Swój krzyż, Jego posłuchaj słów,
+    Uwierz w Niego jeszcze dziś, A będziesz zdrów.
+
+Ref.: Miłość to, miłość Twa… 2x
+`},
+{ numer: "G120", tytul: "Mów Panie do mnie", zrodlo: 'goldy', album: "Noc kończy się", tekst: `
+d                   F               C                     d
+Mów Panie do mnie w każdej życia chwili
+ F                     C                                             d
+W dnia powszedniego, w pracy, trudzie znoju
+d            F       C                      d
+I pośród nocy gdy me słabe siły
+F                         C                                   d
+Krzepisz w Swej Łasce, błogim snem pokoju
+           F                 C                                               d
+Ref. /Mów Panie mów, niech Cię twój sługa słyszy
+        F                  C                                       d
+      Pośród dnia gwaru, pośród nocnej ciszy/ x2
+`},
+{ numer: "G121", tytul: "Mów do mnie szumem wichru jesiennego", zrodlo: 'goldy', album: "Noc kończy się", autor: "K. Tosio", akordy: false, tekst: `
+Mów do mnie wirem śnieżystej zamieci
+Mów pięknem wiosny, lata promiennego
+Kiedy mi cudne słońce Twoje świeci
+
+Ref. Mów Panie mów, ...2x
+
+      Mów Panie do mnie i w nieszczęścia dobie
+Gdy zsyłasz smutek ,gdy kielich goryczy
+Każesz wychylać w ciemnych dni żałobie...
+Choć łaska Twoja łzy me gorzkie liczy
+
+Ref. Mów Panie mów, ...2x
+      Mów do mnie Panie w jasnych dniach radości
+Gdy cudne szczęście w moje wita progi
+Kiedy wesele w domu moim gości
+Uśmiech niebiański wśród ciernistej drogi
+
+Ref. Mów Panie mów, ...2x
+`},
+{ numer: "G122", tytul: "Mówisz", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP451"], tekst: `
+g                  F                         B                  F
+Mówisz, że miłujesz Boga, A do brata niechęć masz?
+B                    F                       c                          D
+O, nie prawa twoja droga, Woli Bożej ty nie znasz!
+B                       F                         c                  D       g
+Bóg jest miłość; dziecię Boże żyć miłością tylko może.
+
+      Bóg jest jeden, Jego dzieci Jednym ciałem świętym są,
+      Jedno światło w sercach świeci, W jedno imię modły ślą.
+      Jezus prosił w świętej chwili, Aby wszyscy jedno byli.
+
+     Jedno Bóg dał wybawienie Wszystkim w Chrystusowej krwi,
+     Jedno daje odpocznienie Tym, co w śmierć tu za Nim szli.
+     Wszystko z łaski Twojej, Panie; Czyż bym kochać nie był w stanie?
+
+    Tyleś z miłosierdzia Swego Ciężkich grzechów krwią Swą zmył,
+    Ja zaś, Panie, do bliźniego W sercu bym urazę krył?
+    Tyś za wrogów umiał prosić, Ja bym brata nie miał znosić?
+
+    Tym najmniejszym Ty służyłeś, Jezu, wiernie, aż po zgon.
+    Służąc braciom, założyłeś W niebie Swój królewski tron.
+    Naucz mię - to me wołanie, Jak Ci służyć w bliźnich, Panie!
+
+    Bez litości ciebie będzie Sądzić sprawiedliwy Bóg,
+    Gdy zostawisz brata w biedzie, Choćbyś go ratować mógł.
+    Naucz mię - to me wołanie, jak Ci służyć w bliźnich, Panie!
+                                                                                                                    Ch. T. Gellert
+`},
+{ numer: "G123", tytul: "Nie wiem", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP240"], tekst: `
+a              G
+Nie wiem dlaczego miłość Swą
+a                               G
+Pan Bóg mi poznać dał,
+a                         G
+Jak wielkie Jego łaski są,
+a                           G
+ Że życie za mnie dał!
+
+Nie wiem, dlaczego wiary moc
+Udzielił duszy mej,
+Jak znikła z serca zwątpień noc
+W promieniach łaski tej.
+
+      Nie wiem, jak Jego Święty Duch
+Mą myśl skierował wzwyż,
+Jak duszy mej otworzył słuch,
+Mój zwrócił wzrok na krzyż.
+
+      Nie wiem też, ile bólu, trwóg,
+Radości, błogich dni
+Pielgrzymce mej wyznaczył Bóg,
+Lecz wiem, że bliskim mi.
+
+      Nie wiem też, kiedy przyjdzie czas,
+Czy w nocy, czy wśród dnia,
+Gdy Pan zawoła wszystkich nas,
+Korony złote da.
+Nie wiem…
+                                                                      D. W. Whittle
+`},
+{ numer: "G124", tytul: "Od kiedy Pan", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP311"], tekst: `
+E                                        A
+Od kiedy Pan mi pewność dał,
+                   E                       H7
+Że w Nim zbawienia mego dział,
+                 E                           A
+Nie lękam się już ziemskich trwóg,
+                E            H7    E
+Prowadzi mię mój Pan i Bóg.
+               E                  A
+Ref.: O, alleluja, stało się,
+                  E                 H7
+ Mój Jezus już odkupił mię!
+                    E                      A
+ Czy sprzyja los, Czy ciężki cios,
+                      E          H7    E
+  Gdzie Jezus, tam radości głos,
+
+      Od kiedy On mi źródłem łask,
+Oświeca mię niebieski blask,
+I życie me już nie jest mym,
+Jam już na wieki, Jezu, Twym.
+
+Ref.: O, alleluja…
+
+      Od kiedy wiem, co w Zbawcy mam.
+Nie pytam się o ziemski kłam.
+On żywy chleb, co z nieba zszedł,
+Nasyca mię wśród moich bied.
+Ref.: O, alleluja…
+                                                                                  E. E. butler
+`},
+{ numer: "G125", tytul: "Pod krzyżem mego Zbawcy", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP115"], autor: "T. Kubler", tekst: `
+      d
+Pod krzyżem mego Zbawcy Bezpiecznie spocząć śmiem,
+       C                                                          d
+ Bo tam wszechmocna chroni dłoń Przed skwarem puszczy mię;
+        d
+ Tam dusza ma bezpieczny schron W upalny znajdzie dzień;
+  C                                                                 d
+ Spragnionych, słabych Zbawcy krzyż Pod swój przygarnia cień.
+
+      Warowne to schronienie, Wypróbowany grunt,
+      Gdzie z grzesznym pojednany Bóg Już z nim nie wchodzi w sąd.
+     Co Jakub w błogim widział śnie, Tym jest na jawie krzyż:
+     Drabiną, która wiedzie nas Do tronu łaski wzwyż.
+
+    Tu, pod Chrystusa krzyżem Śmierć traci żądło swe,
+   W ochronie błogiej Pańskich ran Ratunek czeka mnie;
+   Tu Pan z niezmiernej łaski Swej Łotrowi niebo dał;
+   Rozpięte Jego ręce nam Wskazują wieczny dział.
+
+   Tu zewsząd mię ogarnia Miłości wielkiej żar,
+   Tu widzę, jak wśród srogich mąk Na krzyżu Jezus zmarł.
+ Na hańbę sobie muszę rzec; Tu cuda widzę dwa
+ — Miłości Jego wielkiej moc I ogrom mego zła.
+
+Pod krzyżem już zostanę Po wszystkie życia dni,
+Nie pragnę więcej świateł czczych, Tyś, Panie, słońcem mi.
+ Niech cały mi przepadnie świat, Już nic nie stoję on;
+ Niech moje „ja" pohańbi śmiech, Krzyż będzie chlubą mą.
+`},
+{ numer: "G126", tytul: "Precz ode mnie", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP414"], autor: "nieznany", tekst: `
+    e                        H7        e                                   H7      e
+    Precz ode mnie ciężkie troski, Stróż mój żyje, czuwa wciąż.
+e                      H7     e                                H7     e
+Zna mój Pocieszyciel Boski Boleść, którą zadał wąż.
+e                      H7    e                                    H7      e
+/Co Bóg chce i czyni tu, Jest mym dobrem, chwała Mu!/x2
+
+ Jeszcze przed powstaniem świata On los życia mego znał, Nosił mię przez wszystkie lata I jak Ojciec o mnie dbał.
+    /Tu nie rządzi ślepy los - Bóg we wszystkim ma Swój głos/x2
+
+ Policz wszystkie chwile twoje, Odkąd błysł ci życia brzask,
+Zlicz cierpienia, trudy, znoje, Lecz j szczęście z Jego łask.
+ /Powiedz, czy nie zawsze Bóg Mądrze wiódł twój każdy krok?/x2
+
+   Poświęć Panu całe życie, Nie troszcz się, zaufaj Mu!
+    On jest Ojcem - da obficie, Co ci jest potrzebnym tu.
+    /Proś Go więc po wszystkie dni: Ojcze, pobłogosław mi!/x2
+
+   Módl się więc i nie bądź trwożny Chwiejny na kształt morskich fal.
+   Gdyś ubogi, On wielmożny, Ufaj Mu, On zna twój żal
+    /Pan zaradzi, nie bój się, Jego moc wybawi cię/x2
+`},
+{ numer: "G127", tytul: "Sam nie czyń nic", zrodlo: 'goldy', album: "Noc kończy się", rel: ["182", "SP463"], tekst: `
+          e                     G
+Sam nie czyń nic! Jezus ci da
+     D                    H7  e
+Do życia moc! Alleluja!
+e                                     G
+Cichym wciąż być, Jak dziecię żyć
+      D                        H7   e
+To jest ten tor do żywota bram.
+
+      Sam nie czyń nic! Spełnił to Pan,
+Cieszę się tym — Noc kończy się.
+We mnie to Pan Dzieło Swe ma
+To prawy tor do żywota bram.
+
+      Sam nie czyń nie! Błogi to stan!
+ 	A szczęścia zdrój — To On, mój Pan.
+Jezu, Tyś Sam Tą drogą tam;
+To błogi tor do żywota bram.
+
+      Sam nie czyń nic! Wolne od win
+Serce me, więc Spocznie już w Nim.
+Synaj mię tu Nie trwoży już;
+To święty tor do żywota bram.
+
+      Sam nie czyń nic! Odkąd mój wzrok
+Zwróceń jest Nań, Mym szczęściem Bóg.
+Jegom jest już, Starty jest wąż;
+To pewny tor do żywota bram
+                                                                   C. O. Voget
+`},
+{ numer: "G128", tytul: "Swe nadzieje", zrodlo: 'goldy', album: "Noc kończy się", rel: ["SP419"], tekst: `
+      E                                        GA E                                     GA
+Swe nadzieje w Panu złóż, Świat swą przyjaźń rwie;
+E                                   GAE                                  GA
+Tylko Jezus, wierny Stróż, Nie zawiedzie, nie.
+E                                  GA E                              GA
+  Ref.: Jezus wiernym jest,      Nie zawiedzie cię;
+E                                GA E                                      GA
+ Niebu, ziemi będzie kres, Lecz On nie zmieni się!
+
+      W chwilach trwóg i groźnych burz, Gdy świat chwieje się,
+      Wspomnij — Jezus stoi tuż, Nie zawiedzie cię!
+
+Ref.: Jezus wiernym jest…
+
+      Jego miłość życia noc Przetrwa, wątpień mgłę,
+Tylko wierz w tę wieczną moc, Nie zawiedziesz się!
+
+Ref.: Jezus wiernym jest…
+                                                                                               A. A. Luther
+`},
+{ numer: "G129", tytul: "Światłem rozbłyśnie złoty dzień", zrodlo: 'goldy', album: "Noc kończy się", autor: "J. H. Johnston / tłum. E. Życieńska", tekst: `
+                      e                       D                         a                         e
+Światłem rozbłyśnie złoty dzień i W jasnej chwale wzejdzie świt,
+e                                             D                  H7
+gdy Ten co zna szlak ścieżki mej otworzy mi złociste drzwi.
+              e                            D                        a                  e
+Wędrówka ziemska krótko trwa pielgrzyma życie będę wieść
+e                                         D                 H7
+Zbawienna łaska przetrwa czas i o niej dziś zaśpiewam pieśń.
+                      e                          D                a                      e
+Ref.: I poznam tak jak zna mnie On i stawię się przed Jego tron
+             e                 D                            H7
+  I ujrzę Zbawiciela twarz, zaśpiewam  chwałę Jego łask.
+
+Wąski prowadzi wzwyż ten szlak, zawiedzie mnie na jasny dwór,
+Gdzie ten co ufność w łasce kładł, nie zazna grzechu, zła ni burz.
+Więc śpiewaj, śpiewaj serce me bo łaska będzie dróg twych strzec,
+ Aż wstanie jasnej chwały dzień, przeprawy mej na drugi brzeg.
+
+Ref.: I poznam tak jak znał mnie On…
+
+Choć jeszcze w mgle wędrówki kres, wszak Pan mnie wiedzie ręką Swą,
+On przyjacielem wiernym jest i wolny ten kto kocha Go,
+A gdy już wejdę razem z Nim z Jezusem który zbawił mnie
+Otrząsnę ziemskiej drogi pył i triumfalny wzniosę hymn.
+
+Ref.: I poznam tak jak znał mnie On…
+`},
+{ numer: "G130", tytul: "Czy dla innych", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP475"], tekst: `
+              a                                       d                  G                                   C          E
+Czy dla innych pożytkiem twe życie? Boża miłość czy w tobie jaśnieje?
+              a                                        d                         E                                    a
+Czy grzesznikom zwiastujesz zbawienie i w zgubionych rozniecasz nadzieje?
+                               a                                     d
+  Ref.: Daj, Panie bym pożytecznym był dziś!
+                                G                              C       E
+             Z Swoją miłością do serca się zbliż!
+                                  a                        d
+             Me biedne życie obdarz obficie,
+                               E                                      a
+             Bym pożytecznym dla innych był dziś!
+
+Czy pomocą dla innych twe życie? Czy swym bliźnim brzemiona zdejmujesz?
+Masz-li balsam dla serc utrapionych? Czy  strudzonym spoczynek wskazujesz?
+
+Czy ochłodą dla innych twe życie? Czyś jest chętny i zawsze gotowy
+Tym najmniejszym, czym możesz usłużyć i z niedoli ich wyrwać grzechowej?
+
+Ach daremne i próżne twe życie, jeśli miejsce zostawisz grzechowi,
+Przeto Panu się oddaj zupełnie, On ożywi cię, wzmocni, odnowi!
+                                                                                                                                  H.G.Smyth
+`},
+{ numer: "G131", tytul: "Cóż miałbym", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP326"], tekst: `
+  a                           C                            G                  a
+Cóż miałbym, gdyby nie był mnie mój Jezus obrał sobie?
+         a                       C                     G                  a
+Sam tylko ból na serca dnie, ach bez Jezusa serce me,
+          G                a
+[: Już byłoby po tobie!: ]
+Cóż mógłby dać mi cały świat, cóż, za Jezusa mego?
+Choć miałbym świata panem być, nie chciałbym bez Jezusa żyć;
+[: Nie mógłbym żyć bez Niego!:]
+Bo któż by w bólu ulgę dał, któż, na śmiertelnym łożu?
+Kto sądu by rozpędził strach? Bez Niego żyłbym wciąż we łzach;
+[: Gdy trwogi się rozmnożą:]
+Nie miałbym nic, prócz wiecznych mąk, za krótką chwilę chwały.
+Bez Pana żyć, okropna rzecz! O straszna myśli , odejdz precz,
+[:Bo drżę ze zgrozy cały:]
+Lecz, że Jezusa teraz mam, o jakąż to błogością!
+On władcą wszystkich słońc i ziem, więc także wszystko, wszystko mym,
+[:Bo On jest mą własnością:]
+                                                                                                                    A,Morath
+`},
+{ numer: "G132", tytul: "Jak rzeka", zrodlo: 'goldy', album: "Odpuszczone", tekst: `
+a                                          C               G      d                                                          G
+Jak rzeka bieży szybkim z gór potokiem.    Nim w morskich głębiach swe zagubi tonie,
+a                                                  C              G      d                                                G
+Tak czas na skrzydłach niesie rok za rokiem, składając przeszłość na wieczności łonie.
+C                                                   G                           F                               G
+    Przed okiem Twym, o Boże, wszystko jawne, co już minęło i co nam wypadnie.
+C                                            G                  F                                            E
+      Znajome Tobie dzieje starodawne, co jest, co będzie, czego nikt nie zgadnie.
+
+Choć pasmo wieków toczy się bez końca, podlega ciągłej cały świat odmianie.
+Choć miną światy i blask zgaśnie słońca, Ty żyjesz wiecznie Wszechmogący Panie!
+
+   Obiega ziemia nasza swe koleje, na której mieszka słaby ród człowieczy.
+   Składamy tylko w Tobie swe nadzieje, niech nas Twe mocne ramię ubezpieczy.
+
+Ojcze łaskawy, w cieniu Twej prawicy przepędzać będziem  dalsze życia lata;
+Wyryte tu na naszych serc tablicy niech krzepi lud Twój słowo Zbawcy świata.
+
+   A gdy obwieści trąba archanioła, że czas już przeszedł, wieczność zaś nastała.
+   Do najświętszego prowadź nas kościoła, gdzie wiecznie Twoja już rozbrzmiewa chwała.
+                                                                                                                                            Leopold Wannowski
+`},
+{ numer: "G133", tytul: "Jedno jest potrzebne", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP339"], tekst: `
+Jedno jest potrzebne ,Panie! Daj mi rychło poznać je!     a e a e a e a e
+Wszystkie sprawy świata tego ciężkim jarzmem stają się,
+Pod którym się serce daremnie frasuje                       C G C G
+I zamiast radości ból sobie gotuje.                               C G C G
+To jedno gdy zyskam, zachowam je rad,                     C G C G
+To jedno zastąpi mi cały ten świat.                              C G C G a e
+
+    Jeśli chcesz je znaleźć duszo ,to nie tam gdzie ziemska śniedź.
+    Niech marności cie nie kuszą, ponad ziemskie sfery wzleć!
+    Gdzie z Bogiem się ludzkość po wieki jednoczy,
+    I gdzie doskonałość olśniewa nam oczy;
+    Tam cząstka najlepsza, jedyny skarb mój,
+    Me jedno, me wszystko, zbawienia tam zdrój.
+
+Z czym przed Bogiem się ostoję? Tylko z Tobą skarbie mój!
+I jedynie przez krew Twoją mogę wziąć zbawienia strój.
+Tyś Sam wykupienie zgotował mi Panie,
+Gdyś życie na krzyżu  Swe położył za mnie;
+Tam szatę zbawienia zdobyłeś Ty mi,
+Dla której ma wiara na wieki się lśni.
+
+    Daj by dusza moja cała mogła na Twój obraz żyć,
+    Ciebie Panem swym obrała; poświęceniem racz jej być!
+    A czego do życia Boskiego potrzeba,
+    Jest w Tobie, mój Zbawco, tu dane mi z nieba.
+    Ty zerwij me więzy, uwolnić mnie chciej
+    I życie Twe, Jezu, do serca mi wlej!
+
+Więc Ty ,Jezu mój jedyny, zechciej wszystkim dla mnie być;
+Doświadcz myśli, osądź czyny ,nie daj mi w obłudzie żyć.
+Patrz czyli po błędnych manowcach nie kroczę;
+Niech nigdy z dróg Twoich zbawiennych nie zboczę;
+Bym nie dbał o życie, ni śmierci się bał,
+Lecz zyskał Jezusa- niezbędny skarb miał.
+                                                                                                        J.H.Schroder
+`},
+{ numer: "G134", tytul: "Już brzeg Jordanu", zrodlo: 'goldy', album: "Odpuszczone", tekst: `
+a                    C        G                        F               C         G
+Już brzeg Jordanu   w blasku zórz   jaśnieje z dala mi;
+a                  C    G                          F                           C        G
+Szczęśliwa tam       ojczyzna ma     swą wspaniałością lśni.
+                      a     C              G      F                     C          G
+      Już życia lodź w górny port zdąża ,gdzie nie ma burz;
+                            a      C              G    F                     C         G
+       Tam niknie mgła, jaśnieją dni, tam rychło wejdę już.
+       I z brzegu tego sercu tu cudowny pokój tchnie,
+       A pielgrzym pośród ziemskich burz kosztować z niego śmie.
+
+O kraju cudny, kraju mój, do ciebie spieszyć chcę.
+Gdzie wieczna wiosna, wieczny maj; tam myśli swoje ślę.
+
+Niedługo i ja będę mógł wejść tam gdzie nie ma łez,
+Na zawsze gdzie położył Pan cierpieniom wszelki kres.
+                                                                                                   G.I.Adam
+`},
+{ numer: "G135", tytul: "Kiedy patrzę", zrodlo: 'goldy', album: "Odpuszczone", rel: ["180"], autor: "Karol Golda", tekst: `
+D                                            G                               D
+Kiedy patrzę w twoje oczy, udręczone dzisiaj tak.
+D                                            A
+To na pamięć przywołuje dni z przed kilku lat.
+ D                                               G                                 D
+    Jak chwytaliśmy się słowa, które mówił do nas Pan,
+  D                                            A                                D
+    Że możemy żyć od nowa w mocy Chrystusowych ran.
+
+  Jak szukaliśmy obietnic, których tyle w Panu jest,
+    Że w Nim jesteśmy bezpieczni a gwarancją Jego krew.
+    Jak kopaliśmy do skały, by tam swój założyć grunt,
+    By chaty się nam ostały, kiedy weń uderzy wróg.
+
+G                                             D
+Mimo wiadra łez wylanych ,dzisiaj jakby bardziej wiem,
+A                                                      D
+Że Pan chroni swych wybranych, nie da im pogubić się.
+G                                                    D
+Tak jak mówi psalm sto szósty: Pan swój wiernie kocha lud,
+A                                              G                           A            D
+Mimo że głupota w sercach to On ich wciąż strzeże dróg.
+
+Kiedy patrzę w twoje oczy, udręczone dzisiaj tak,
+To na pamięć przywołuje wydarzenia z tamtych lat.
+   Jak obiecaliśmy sobie, że będziemy razem szli,
+   Choć tak małe stado owiec, ale za pasterzem swym.
+ Jak wypluła nas religia, gdy wolności powiał wiatr.
+Jak zobaczyliśmy w sobie ,kim jest siostra, kim jest brat.
+   Wielkiej góry cień nas ścigał, krzycząc :”Że niby co to ma być!”
+   Bo chcieliśmy ,tak jak dzieci ,po prostu z Jezusem żyć.
+
+Mimo wiadra łez wylanych….
+`},
+{ numer: "G136", tytul: "Ma wiara mnie zbliża", zrodlo: 'goldy', album: "Odpuszczone", tekst: `
+         D                                   e                           C                  G
+Ma wiara mnie zbliża, Baranku do krzyża, do Twoich ran!
+       D                                            e
+We krwi co z nich płynie, mój grzech niech zaginie,
+          C                          D                 e
+Bym w śmierci dolinie miał błogi stan.
+
+Ach posil mnie w mdłości, w mej wielkiej krewkości, bo nie mam sił!
+Tyś się ofiarował, daj bym Ci dziękował,
+Wierności dochował i Tobie żył.
+
+Wśród cierpień żywota, gdzie grzech i niecnota, żal tylko mam.
+Łzy moje ocieraj, drzwi raju otwieraj,
+W modlitwie mnie wspieraj, pokusy złam.
+
+Gdy śmierć mnie otoczy i zamknie me oczy, Ty przy mnie stój,
+Wyswobódź z przykrości, ach weź mnie z miłości,
+Do Swojej radości, O Jezu mój!
+                                                                                                                  H.R.Palmer
+`},
+{ numer: "G137", tytul: "Maluczko", zrodlo: 'goldy', album: "Odpuszczone", autor: "H. Bonar", tekst: `
+a                          E                                  a
+Maluczko tylko lat, króciuchny tylko czas,
+d                           a                            E
+A pójdziem tam gdzie pokój jest, do grobu złożą nas.
+C                                     G                                    a
+Na dzień ten ,Zbawco mój, daj abym gotów był,
+a                            d
+Ach oczyść mnie od grzechów mych,
+E                                      a
+Bym w chwale z Tobą żył!
+
+Maluczko chmurnych dni, króciuchno potrwa noc,
+A słońce wieczne wzejdzie nam, tym słońcem Chrystus Wódz.
+     Maluczko jeszcze burz, o serce pełne skarg,
+     W pokoju wiecznym pienia chwał popłyną z twoich warg!
+Maluczko walk i bied, króciuchny tylko trud,
+A przyjdzie odpocznienia dzień, nie będzie trud nas gniótł.
+   Maluczko tylko chwil, a przyjdzie w chwale Pan,
+   Co umarł aby każdy żył i wszedł w błogości stan,
+
+Na dzień ten ,Zbawco mój, daj abym gotów był,
+Ach oczyść mnie od grzechów mych,
+I omyj w Swojej krwi!
+`},
+{ numer: "G138", tytul: "Mnie do nieba", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP524"], autor: "F. Hiller", tekst: `
+a                         e        a            d             e          a       e
+Mnie do nieba dążyć trzeba, bym zbawiony był.
+a                         e        a          d          e           a
+Chcę bojować ,nie żałować nawet resztek sił.
+C                               G                   d                      a
+Nikt przeszkodzić nie śmie mi. Kiedy słabnę ,hasło brzmi;
+C                    G                              d       e         a       e
+Dalej bojuj, nie szczędź  znoju,By osiągnąć cel.
+
+     Jam wybrany, powołany przed Baranka tron.
+     Śpieszyć muszę, bo mą duszę zbawia tylko On.
+     Kto leniwo kona bieg, jakby się korony zrzekł;
+     Co minęło, koniec wzięło, to zarzucam w tył.
+
+Wskazuj Panie, nieustannie cel niebieski mój;
+Choćby siły opuściły, w Tobie sił mam zdrój.
+Ostrzeż mnie gdy grozi wróg, gdy świat zwieść chce z Twoich dróg;
+Racz zachować mnie i prowadź prostą drogą Swą.
+
+     Pomóż Panie ,jam nie w stanie swej słabości zmóc;
+     Dusza czuje braki swoje, lecz Ty dajesz moc.
+     Swoim słowem wesprzyj mnie, a ja złemu oprę się.
+     Raz brzmieć będzie w świętych rzędzie: Pan to sprawił Sam!
+`},
+{ numer: "G139", tytul: "Mój wierny Bóg", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP398"], autor: "nieznany", tekst: `
+Mój wierny Bóg z ojcowskich Swoich rąk nie puści dziatek, nie.   D h G A
+Mój wierny Bóg w radości, w chwilach mąk na łonie nosi je.
+Padnijcie , wzgórza ,ruńcie , góry! Swoimi mnie okrywa pióry
+[:Mój wierny Bóg:]
+Mój wierny Bóg jest przyjacielem mym-to mej ufności grunt;
+I wrogich zgraj nie boję się bo wiem, że On sprawuje rząd.
+Gdy ciężkich pokus przyjdzie chwila, cudownie z góry mnie posila
+[:Mój wierny Bóg:]
+Mój wierny Bóg już przed wiekami mnie na własność wybrał Swą;
+Do chwały Swej zaprasza mnie i zwie ,bym naśladował Go.
+I wszystkie moje gładzi grzechy, w Chrystusie daje zdrój pociechy
+[:Mój wierny Bóg:]
+Mój wierny Bóg nie spuszcza z dziatek Swych na ziemi bacznych ócz;
+Raduje się, gdy znajdzie które z nich prawego szczęścia klucz.
+Pomaga ciężkie nieść brzemiona i boju wiary Sam dokona
+[:Mój wierny Bóg:]
+Twój wierny Bóg ma duszo, niechże już własnością  będzie twą!
+Wierności ślub swojemu Panu złóż, co Swą cię kupił krwią!
+Bądź mu oddaną, stałą w wierze, aż cię w chwalebny strój przybierze
+[:Twój wierny Bóg:]
+`},
+{ numer: "G140", tytul: "O Boże Duchu ,o Światłości", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP79"], autor: "G. Tersteegen", tekst: `
+   a                      G            a                                          G            a
+O Boże Duchu ,o Światłości, co w cieniu śmierci świecisz nam,
+   G                  a                                 G                    E
+Opiera Ci się moc ciemności, nie cierpi Ciebie złość i kłam,
+       a                    G            a          G                        E
+Lecz ja się Tobie poddać wolę i Tobie zwierzyć swą niedolę.
+
+     W mym sercu wszystko wykryj Panie, co nie jest czystym w świetle Twym!
+     Niech boli grzechów odkrywanie, gdy tylko jest zbawieniem mym.
+     Ty wyswobodzisz mnie z ciemności, abym obcował w Twej światłości.
+
+Grzechowi tu nikt nie podoła, nie wskóram nic wysiłkiem mym.
+Duch, Panie, mnie odrodzić zdoła, bym czystym był dziecięciem Twym.
+Bądź, Duchu życiem ducha mego, bo we mnie nie ma nic dobrego.
+
+     O życia zdroju, co nam płyniesz z niebieskich, kryształowych twierdz,
+     W padole przecież nie ominiesz pragnących i pokornych serc.
+     O Duchu spójrz na biedę moją, ach pokrzep mnie z żywota zdroju!
+
+Przybliżę teraz się do Ciebie, porzucę co znikome czcze;
+Zapomnieć chcę samego siebie i czekać aż objawisz się,
+Wszak Ciebie, Duchu, Światło z nieba, na próżno czekać nie potrzeba.
+`},
+{ numer: "G141", tytul: "O chodź", zrodlo: 'goldy', album: "Odpuszczone", tekst: `
+    a               d                          G          E
+O chodź do Chrystusowych stóp,
+            a                 d                             E
+Chodź tam gdzie łask zbawiennych siew,
+           a           d                    G            E
+Gdzie na Golgocie za twój grzech,
+a              d         E           a
+Jezus na krzyżu przelał krew!
+
+     Czy brak ci łez ,gdy widzisz jak
+     Nad Nim się znęca wrogów gniew?
+     Patrz jak cierpliwie i bez skarg
+     Jezus na krzyżu przelał krew!
+
+I cichy szept z pobladłych warg
+Miłości tylko głosi zew,
+Za dręczycieli swoich też
+Jezus na krzyżu przelał krew!
+
+     Miłości się dopełnił cud,
+     Więc dziękczynienia nućmy śpiew,
+     By ludzkość zbawić, dźwignąć ją
+    Jezus na krzyżu przelał krew!
+                                                           Fryderyk William Faber
+`},
+{ numer: "G142", tytul: "O mój synu drogi", zrodlo: 'goldy', album: "Odpuszczone", autor: "A.Cymorek", tekst: `
+a                                          G
+O mój synu drogi, duszo ma kochana,
+G                                                        a
+Czemu ty, ach czemu ,nie chcesz przyjść do Pana?
+a                                                  G
+Czemu tak zamglone twe duchowe oko?
+G                                                        a
+Czemu ty do grzechów wpadasz tak głęboko?
+    C                                                          d
+     Zważ więc, i nad tobą Pan Bóg w swej miłości,
+    G                                             a
+      Okazywał ciągle, wielkie swe litości;
+     C                                           d
+     Na Golgotę pomnij, na te wszystkie czyny.
+    G                                                   a
+      Co cię wyzwoliły z grzechów twych głębiny.
+Choćbyś ty był cały grzechów rdzą okryty,
+Dziś być jeszcze możesz Jego krwią obmyty;
+Choć ci szatan grozi, zwodzi też bez końca,
+O, zbliż się do Pana, w światło idź do słońca!
+
+      Pójdź więc już do Niego, pójdź natychmiast z nami,
+     Serce twe napełni jeszcze dziś darami
+     Szatan zaś wyniszczy twe duchowe siły
+     Skrycie w dół  do wiecznej wiedzie cię mogiły.
+`},
+{ numer: "G143", tytul: "O powiedz", zrodlo: 'goldy', album: "Odpuszczone", tekst: `
+                      a                                              E
+O powiedz, gdzieś Ty jest, gdzie nie ma Cię , o powiedz,
+d                               E                                       a
+Duch ludzki szuka Cię, zbłąkany w mgłach wędrowiec.
+O Tobie człowiek śni gdy go przygniecie los,
+O Tobie skoro świt ptaszęcy śpiewa głos.
+     Do Twoich boskich stóp ślą woń wiosenne kwiaty,
+     W ziół sercu szuka Cię motyli rój skrzydlaty,
+     W gwiazd sercu szuka Cię człowieczych ust wołanie;
+     O powiedz gdzieś Ty jest, gdzie nie ma Cię, o ,Panie!
+                                                                                                 Julian Ejsmond
+`},
+{ numer: "G144", tytul: "O pójdźcie, posłuchajcie", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP208"], autor: "K. Hankey", tekst: `
+a                                               G                  a
+O pójdźcie, posłuchajcie co Bóg uczynił mi,
+a                                          G                       a
+Wszyscy zaśpiewajcie tę pieśń ku Jego czci!
+     G                                               a
+Ja pragnę wyznać głośno, żeś, Boże ,Ojcem mym ;
+      G                                             E
+Tę pewność mam radosną, że jestem dzieckiem Twym.
+     Nic nie masz piękniejszego nad to, co sprawił Pan;
+     Zbawionym być  przez Niego, to najszczęśliwszy stan .
+     Jam w grzechach był zgubiony, świat był zawładnął mną,
+     Lecz teraz jam kupiony Jezusa świętą krwią!
+Opowiem wszystkim wszędzie, powtórzę śmiało w głos,
+To pieśnią moją będzie , iż spotkał mnie ten los.
+Niejeden to usłyszy w modlitwie wzniesie dłoń,
+Przed Panem się uniży, a pokój przyjdzie doń
+`},
+{ numer: "G145", tytul: "Obietnice", zrodlo: 'goldy', album: "Odpuszczone", autor: "Karol Golda", tekst: `
+d                 F              G                       d
+Obietnice dałeś mi z pieczęcią przysięgi Twej,
+d                      F                 G                               d
+Dzisiaj wiarą ,moja łódź, może wbić kotwicę w niej.
+     Dziś ze studni zasług Twych ,wodę życia mogę pić,
+     I u źródeł łaski Twej , nowym życiem żyć.
+Tyś ucieczki miastem mym, tam się cały mogę skryć,
+Przed tym co wciąż ściga mnie, słusznych praw żądając swych.
+     Dziś podwójne prawo mam, Panie, Twój spożywać czyn,
+     Bo kupiłeś mnie Swą krwią, i zrodziłeś w domu Swym.
+Nie pojmuję tego wciąż ,że to można kochać tak,
+Że zabić się jeden dał, by drugi mógł być wolny ptak.
+     Pokropiona Pańską krwią, ku wolności duszo wzleć,
+     Złamana ptasznika moc, i podarta jego sieć.
+U drzwi, przebij ucho me, Panie, szydłem władzy Swej,
+Sługą Twoim tylko być, i przy Tobie zostać chcę.
+     Ty żywota słowa masz, w Tobie tylko prawdy zdrój.
+     Wiem, że wykonało się, to mój na wesele strój.
+Już nie mogło lepiej mi, Panie mój ,przytrafić się,
+I mi, otworzyłeś drzwi, wprowadzając w stado Swe.
+     Wiem że w Tobie wszystko mam, chcę wciąż chodzić w prawdzie tej,
+     Znalezionym w Tobie być, bez sprawiedliwości mej.
+`},
+{ numer: "G146", tytul: "Obym śmiał", zrodlo: 'goldy', album: "Odpuszczone", autor: "K.Roy", tekst: `
+a G a    a G a
+a                                                           G            a
+Obym śmiał ulecieć w kraj piękny, wytęskniony,
+           C                                                    G                  a
+Gdzie radośnie płyną z serc świętych hymnów tony,
+         C                           G                   d                 a
+Kędy wśród zielonych palm złote harfy nucą psalm,
+          C                              d                           E
+W kraj czystości, w kraj wolności dusza wejść by rada,
+                  a        G     a
+Gdzie Pan Jezus włada.
+Obym śmiał się duchem wznieść do Pańskiego grodu,
+Widzieć, jak przed Boży tron Cherubowie wiodą
+Pana mego wierny huf, z jasną zorzą koło głów,
+Szaty białe, pasy lśniące, widzieć jak się wkoło
+Wszelkie schyla czoło.
+Obym śmiał usłyszeć raz świętych zborów pienia,
+Jak u Jego nucą stóp pieśni uwielbienia
+Gdzie tysięczne głosy brzmią nieustannie Pańską czcią,
+Jakby odgłos silnych gromów, jak szum wielkiej wody,
+W kraju cnej ochłody.
+Obym śmiał przypatrzeć się kto koronę włoży
+Na królewską Jego skroń, na ten ołtarz Boży
+I czy jeszcze wtedy snadź na tej skroni będzie znać
+Ślady wieńca cierniowego, drogiej krwi korale,
+W Barankowej chwale.
+Sny prze błogie ,piękne sny, kiedyż się spełnicie?
+Jestem robak, ale z was siły czerpię w życie.
+Wiem że za mnie umarł Pan, z Jego krzyż , z Jego ran
+Płyną wielkie me nadzieje, na Golgocie krwawej
+Przystęp mam do sławy.
+`},
+{ numer: "G147", tytul: "Odpuszczone", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP242"], autor: "nieznany", tekst: `
+D                                 A       G                                             D
+Odpuszczone są me winy, wolny z grzechów jestem ja;
+D                                     A      G                                   D
+Chrystus dał mi żywot inny-o, jak błoga wolność ta .
+            A      G                       D
+     Alleluja ,Jezus za mnie zmarł!
+            A     G           A                                 D
+     Alleluja! Wolny z grzechów jestem ja!
+Dla ufności szczerej w Niego wolność mi prawdziwą dał.
+Gdy zlał na mnie Ducha Swego, sprawił, bym w wolności trwał.
+       Alleluja ,Jezus za mnie zmarł!....
+Od mych ciężkich kajdan grzechu uwolniony jestem ja.
+Wszystkim głosić  śmiem pociechę, że ta błogość wiecznie trwa.
+      Alleluja ,Jezus za mnie zmarł!.…
+`},
+{ numer: "G148", tytul: "Poznałem", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP582"], autor: "J. Prochanow", tekst: `
+      E                                               A                             E
+Poznałem mieszkanie pokoju, błogości, miłości i chwał;
+         Fis                                        H
+Tam duszę przyjęto już moją, gdy w słowie Zbawiciel mnie zwał.
+     O, wstąpże na drogę w te włości, grzesznika z radością tam zwą.
+     Tam przyjmie  cię Książę miłości, królewską obdarzy cię czcią.
+Poznałem mieszkanie pokoju, niedola tam skończy się wnet,
+Tam nie masz upału, ni znoju, ni burzy , ni bólu, ni bied.
+      O, wstąpże na drogę…
+Poznałem mieszkanie pokoju, tam nieprzeliczony jest lud,
+A wszyscy z wieńcami tam stoją, nie słychać żałosnych tam nut.
+     O, wstąpże na drogę…
+Poznałem mieszkanie pokoju, tam Łazarz po trudach mógł dojść.
+Co w ciężkim skołatan był znoju, jak zacny przychodzi tam gość.
+     O, wstąpże na drogę….
+Poznałem mieszkanie pokoju, tam niknie ból, wszelki i trud;
+Choć droga tam wiedzie wśród boju, z radością pośpieszę ja stąd.
+     O, wstąpże na drogę….
+`},
+{ numer: "G149", tytul: "Przychodźcie do Mnie!", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP583"], tekst: `
+a D  a D
+
+a                        D            a          D      F            G         a         E
+Przychodźcie do Mnie!- woła Pan- ja ujmę waszą dłoń,
+a                         D a                         D    F                   G          a       E
+Choć przyjdzie iść przez cierpień łan stąd na niebieską błoń.
+Synowie ludzcy, pójdźcie wraz! Do odpocznienia  wiodę was,
+Tam pląsa wybawionych zbór, zwycięski śpiewa chór.
+
+             a                          G              F                          E
+     O, jak kosztowny los, cudny los, szczęsny los,
+                                      a     D a D
+     W Jezusie spotkał nas!
+
+Posłuchaj jak brzmi śpiewu ton niebieskich świętych dusz,
+Gdy grzesznik się przed Pana tron w pokucie zbliża już
+Jezusa krew tam wielbią wciąż, co czyni cuda wszerz i wzdłuż,
+ I tę cudowną Bożą moc , co spędza grzechu noc.
+
+     O, jak kosztowny los…
+
+Gdy Pan zawezwie mile swych w tym ostatecznym dniu:
+O pójdźcie do przybytków Mych ,wyżyć na wieki tu!-
+-to będą usta pełne czci, a całe niebo chwałą brzmi,
+Że dziwne rzeczy Pan Bóg Sam uczynił wszystkim nam.
+
+     O, jak kosztowny los…
+
+Tam rzesze wybawionych dusz
+Do wiecznych gód zasiadły już
+A z ust ich alleluja brzmi-
+-hymn dla Baranka czci.
+`},
+{ numer: "G150", tytul: "Pójdź za Mną", zrodlo: 'goldy', album: "Odpuszczone", autor: "nieznany", tekst: `
+a                                                      G
+Pójdź za Mną póki czas, zaufaj, wierz!
+a                                                                    G
+Tak, Panie szepczesz mi, tak Sam mnie zwiesz.
+                   a                                        G
+Posłuszny idę już w Twój zbawczy ślad,
+a                                                                       G
+Choć chwiejny niosę krok mych świadom wad.
+
+I nie wiem dokąd Ty mnie zawieść chcesz,
+Przez radość czy przez ból-Ty Sam to wiesz!
+Ja w Twoją świętą dłoń mój zdaję los
+I idę dokąd mnie Twój wzywa głos.
+
+O pójdę, pójdę w przód przez radość ból,
+Gdyż wiem że przy mnie jest mój Pan i Król,
+Gdyż wiem, na pewno wiem, że przyjdzie kres
+Tułaczki ,trudów mych, mych cierpień łez.
+`},
+{ numer: "G151", tytul: "Stój, bracie", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP173"], autor: "K. Roy", tekst: `
+a                                           G                          a
+Stój, bracie miły ,stój! Dokądże śpieszysz tak?
+a                                                   G                          a
+Czy nie wiesz że ten skręt bezdroży zgubnych znak?
+C                   G                                                a
+Czy myślisz tędy dojść tam gdzie króluje Bóg?
+C                    G                             E                         a
+Nawróć się, Pan cię chce mieć pośród Swoich sług!
+
+     Stój, bracie miły, stój! Niech ten szeroki skręt
+     Nie zwiedzie ciebie w dal do strasznych grzechu pęt!
+     Tam błyszczy złota sieć, kryjąca stromy brzeg;
+     Nie łudź się, nawróć się! zatrzymaj prędki bieg!
+
+Rozkoszą świecką grzech podetnie wdzięczny liść;
+Odejdzie zdrowie precz, sumienie będzie gryźć,
+Na wierzchu-słodki miód, na spodzie- śmierci jad;
+Życie mknie, nawróć się, bo cię oszuka świat!
+
+     Na krzyżu skonał Pan, O, skonał Boży Syn,
+     Bo chce, koniecznie chce ratować ciebie z win
+     Nad tobą śmierci noc, daj się oświecić, daj,!
+     Nawróć się! Nie czyń źle! Swojego Pana znaj!
+
+Ach, czemu uciec chcesz od Pańskiej twarzy precz?
+ Czyż tak miłujesz śmierć? Nie cofajże się wstecz!
+Niepewna jest to rzecz, na wierzchu masztu spać;
+Nawróć się! Pan ci chce prawdziwy pokój dać!
+
+     Stój ,bracie miły stój! O duszę idzie twą!
+     Na cóż ci będzie świat, gdy wiecznie zgubisz ją?
+     O, nie błądź jako wół, co wiodą go na rzez!
+     Nawróć się! Bóg tak chce! Upokorz się i wierz!
+`},
+{ numer: "G152", tytul: "Wracamy w dom", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP585"], autor: "nieznany", tekst: `
+a                                                                                               G
+Wracamy w dom, ojczysty dom, dziś może dojdziemy jeszcze,
+                                                      E                            a
+Przeminą łzy, grzechowe sny, cierpienia, bólu dreszcze.
+
+     C                                                                    G
+     Wracamy w dom, dziś może dojdziemy jeszcze.
+     E                                                  a
+     Tam nie ma łez, minęły bólu dreszcze.
+
+U jasnych tam perłowych bram przez błonia te słoneczne
+Popłynie śpiew, cudowny wiew i uwielbienie wieczne.
+
+     Wracamy w dom, dziś może….
+
+Tam bojów ,łez i cierpień kres na Boże czeka dzieci.
+W ojczysty gród do wiecznych gód stęskniona dusza wzleci.
+     Wracamy w dom, dziś może…
+
+O bramo łask, jak cudny blask! Ojczyzno ty wspaniała!
+Nadziejo dusz, na wieki już złamana wroga strzała!
+
+     Wracamy w dom, dziś może…
+`},
+{ numer: "G153", tytul: "Wśród lilii", zrodlo: 'goldy', album: "Odpuszczone", autor: "K. Allendorf", tekst: `
+a e
+Wśród lilii cudnych włości Twe radości, duszo moja wznieś się tam!
+Orlim lotem wzleć w te błonie, Zbawcy dłonie przyjmą cię u złotych bram.
+
+     Puśćcie mnie bo mi się spieszy do tych rzeszy, które już Baranka tron
+     Otaczają z niebianami, z serafami, wznosząc Bogu chwały ton.
+
+Sprawże , Bracie mój i Panie, rozwiązanie umęczonej duszy mej!
+Wprowadź ją do Swojej trzody, w ciche wody, co dolega, zdejmij z niej.
+
+     Wkrótce możesz zmienić ,Panie, w ś miech w pląsanie wszelki ucisk, płacz i strach!
+     Ty przez ciemne śmierci wrota do żywota przeprowadzisz jakby w snach.
+
+Zniosłeś wszystkie kary moje, strachy, boje pierzchną wszystkie jakby mgła.
+Śmierci żądło jest złamane, zmartwychwstanę, ujrzę blask wiecznego dnia.
+
+     Chcę Baranku kochać Ciebie tu i w niebie, najgoręcej kochać chcę.
+     Sam się za mnie poświęciłeś, mnie zbawiłeś, do Swej chwały przyjmij mnie!
+`},
+{ numer: "G154", tytul: "Zbawicielu", zrodlo: 'goldy', album: "Odpuszczone", autor: "J. Prochanow", tekst: `
+ D                  C                G                   D
+Zbawicielu, Panie mój! Całą duszą kocham Cię;
+D                      C                   G                      D
+Z  Tobą pójdę w życia bój, bo do Ciebie tylko lgnę.
+D                            C                    G                       D
+Na Swój dom me serce święć, jako Król mym życiem rządź,
+D                            C                      G                    D
+Mym Pasterzem dobrym bądź i po Swoich drogach wiedz!
+
+     Mnie bez Ciebie więził grzech, ach, głęboko wpadłem weń;
+     Tyś mnie z bied wydźwignął wszech i przywiodłeś zbawczy dzień.
+     Mnie na śmierć zaraził trąd, jam bez Ciebie brudny był.
+     Ale mą nieczystość zmył Twojej żywej wody prąd.
+
+W mojej duszy rządził strach, w sercu zawsze płonął gniew,
+Tyś i w tych najgorszych dniach wzbudził we mnie chwały śpiew.
+Zimny był bez Ciebie świat, noce mną owładały zła.
+Z Tobą wschodzą zorze dnia, błyszczy wonny wiosny kwiat.
+
+     Ach, bez Ciebie śmierci jad płynie w serce, w dom i kraj;
+     Pełza wszędzie chytry gad; w Tobie jest błogości raj.
+     Jam bez Ciebie proch i pył, z Tobą nieba chwałę mam,
+     Tobie ciało, duszę dam, tylko Tobie będę żył.
+`},
+{ numer: "G155", tytul: "Zostaje jeszcze", zrodlo: 'goldy', album: "Odpuszczone", rel: ["SP561"], tekst: `
+a G
+Zostaje jeszcze odpoczniecie, spoglądaj tam do jasnych gór!
+Tu opłakujesz swe więzienie, że nie rozprasza słońce chmur.
+Patrz na Baranka, na zielonych postawi paszach odkupionych;
+Swe brzemię rzuć i śpiesznie idź! Już wkrótce skończy się bój krwawy.
+Do rajskiej wkrótce wejdziesz sławy, by odpoczniecie wieczne mieć.
+
+To odpoczniecie Bóg zgotował, ten pokój który wiecznie trwa;
+Przed wieki  On nas umiłował, przez Syna teraz niebo da.
+Baranek życie Swe darował, by nam ten pokój ofiarował;
+On wabi, woła wszystek świat: O, pójdźcie dusze spracowane,
+Pociechy są wam zgotowane, tu wiecznie kwitnie życia kwiat.
+
+Z wykrzykiwaniem mamy skosić obfity plon niebieskich niw,
+Z radością snopy mamy znosić w on dzień radosnych Pańskich żniw.
+Wzdychanie ,żałość przeminęły, choroba, śmierć już koniec wzięły,
+W Swej czci ukaże się nasz Król! Zdziwią się oczy , zdumią uszy,
+Gdy wszystkie łzy nasz Pan osuszy, łaskawie nasz ukoi ból.
+                                                                                                                                                        J. S. Knuth
+`},
+{ numer: "G156", tytul: "Budzi mnie znów", zrodlo: 'goldy', album: "Przyjdź", rel: ["198"], autor: "T. Tosio", tekst: `
+      C                  F            C                       G
+Budzi mnie znów Łaska Twa i do pracy wzywa już;
+                    C                     F                       C       G            C
+Strzeż mię Boże pośród dnia, Tyś mej duszy wierny stróż.
+                  G                  C                    F                       G
+  Dobroć Twoja i w tę noc strzegła domu mego wrót;
+                C                      F                      C         G           C
+ Niech i dziś mi Twoja moc lżejszym czyni dzienny trud.
+
+Panie bez pomocy Twej, do dobrego nie mam sił,
+Więc błogosławieństwo zlej, bym jak dziecię Twoje żył.
+
+   Niechaj z wszystkich duszy sił kocham Ciebie, Boże mój!
+   Daj, bym bliźnim bratem był, w serce wlej miłości zdrój!
+
+Niech dziś we mnie grzeszny świat nie rozbudzi żądzy złej,
+Lecz światłości biały kwiat niechaj świeci duszy mej.
+
+   Niechaj kwitnie na Twą cześć na pożytek braciom mym,
+   Bym się mógł do Ciebie wznieść po skończonym życiu tym.
+`},
+{ numer: "G157", tytul: "Ach Boże nasz", zrodlo: 'goldy', album: "Przyjdź", autor: "J. Trzanowski 1591-1637", tekst: `
+a                                               (GD)a                                 (GD)
+Ach Boże nasz ,do jakich dni raczyłeś nas dochować?
+a                                                           (GD)a                                            (GD)
+świat wyzbył się Twej prawdy ,czci, nikt nie chce w niej obcować.
+e                                                               (GD)e                                             (GD)
+Gdzie spojrzeć, wszędzie kłam i brud ,W nierządzie uwiązł ludzki ród,
+e                                   (GD)e                           G
+Im dalej, coraz gorzej.     Im dalej, coraz gorzej.
+
+Tak jest jak to Wszechwładny Pan rzekł w Swej księdze żywota,
+Że kiedyś chrześcijański stan obłędny szał omota.
+Ten w tłumie znalazł bóstwa swe ,A ów rozumem zmierzyć chce
+Żywego Boga tajnię
+
+A cóż wyjść może z ciągłych zwad marnością zdjętych krain?
+Gdzie zatruł byt zawiści jad i dławi Abla Kain?
+Gdzie w łonie potępionych rzesz Tchnie wściekły prześladowań zwierz
+Ku tym co chcą być wierni.
+
+Nastanie jednak taki czas, gdy sędzia sprawiedliwy,
+Za wszystką krew i swarów kwas osądzi ród zelżywy.
+Zawoła gniewnie: gdzie twój brat? Azaliś ty nie jego kat?
+Nie ujdziesz pomsty mojej!
+
+O garstko wiernych co wśród mórz tak małą płyniesz łodzią;
+Świat rad by cię w swej złości już zatopił klęsk powodzią,
+A szatan wszystkie moce swe Na ciebie rozpętane śle
+Bo wie że czas ma krótki.
+
+Lecz ty w swym przedsięwzięciu trwaj, pomimo nawałnicy
+Wnet wyjrzy ci z mgieł śniony kraj, gdzie staniesz na kotwicy,
+Zaś tam za tobą w toni wód Poginą wrogi jeśli wprzód
+Nie będą się kajali.
+
+Gdybyśmy byli z świata krwi, tobyśmy nie zaznali
+W nim takich nienawiści dni, na jakie Pan się żali.
+Lecz to wie dobrze złego straż, że z Boga my i Bóg jest nasz,
+Więc na nas tak nastaje
+
+O Boże, Boże, spojrzeć racz z wyżyny nieb na ziemię
+Jak wielki ból i wielki płacz rozebrał ludzkie plemię.
+Ulituj się tych strasznych mąk, i skrusz to jarzmo, w któreś wprzągł
+Twój naród obłąkany
+
+A skoro już podniosłeś bicz i karać chcesz przewiny,
+Prosimy Cię, sam raczej ćwicz, lecz nie przez wraże syny.
+Wszak tylko jeden mamy dług u Ciebie, Boże, co nas zmógł,
+I Twej błagamy łaski.
+
+O słysz nas Ojcze nasz, i skrusz dręczące nas łańcuchy,
+A w rany serc i smutek dusz wlej balsam Twej otuchy.
+Przez Syna swego daj to nam, co nas wykupił z piekła bram.
+O Panie , zbaw nas! Amen.
+`},
+{ numer: "G158", tytul: "Duszo niewierna", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+       a                     G     a                   G      a                      G     C          E
+     Duszo niewierna ,drogo kupiona, z wielką boleścią odnaleziona,
+                          a                     G                      a                      G
+          Król twój płacze zapomniany ;Jakież Mi zadajesz rany,
+     CE                         a
+          duszo stracona!
+Do serca twego długo pukałem, skoro mnie wpuścisz, tęsknie czekałem;
+Chciałem objąć cię w ramiona i przytulić cię do łona;
+Wzgardzon zostałem.
+          Słońce nie świeci, mroki nastają, księgi przedwieków się otwierają;
+          W niebie całym smutek włada i niewiernych strach opada;
+          Cóż począć mają?
+Rok miłościwy na zawsze minął, czas na zbawienie marnie upłynął;
+Owce znaleźć się nie dały, dusze łaski nie żądały;
+Biada kto zginął.
+          Gdy czas ten przyjdzie ,cóż z tobą będzie? O, pomnij duszo, że jesteś w błędzie
+          Jeśli się nie upokorzysz, w zgubę duszę swą położysz,
+          Król twój odejdzie.
+Jakaż to żałość, być raz zbawionym. Do Bożej trzody raz przyłączonym.
+Potem w swej lekkomyślności wypaść z Bożej Łaskawości,
+I być sądzonym!
+                                                                                                                                                      Ch. Royówna
+`},
+{ numer: "G159", tytul: "Gdy spojrzę Jezu", zrodlo: 'goldy', album: "Przyjdź", autor: "nieznany", tekst: `
+e                                                D
+ Gdy spojrzę Jezu na Twój krzyż
+a                                       H7
+  Miłości w sercu czuję żar,
+
+ Lecz widzę też jak grzeszny ja,
+     Jak wielkich godzien jestem kar!
+
+      O ,Panie mój, ja widzę Cię,
+      Wyciągasz wszerz ramiona swe,
+      Przygarnąć chciałbyś cały świat,
+      Miłością zmiękczyć serca złe
+
+Gdy patrzę na krew z Twoich ran,
+Gdy widzę ślady srogich mąk,
+O, jak mym grzechem brzydzę się;
+Tyś skonał Chryste , z moich rąk
+
+O, daj nam, daj nam wiary moc,
+By widok Twój nas dźwignął wzwyż,
+By tajemnica śmierci Twej
+Podniosła ludzkość na Twój krzyż
+`},
+{ numer: "G160", tytul: "Ilekroć", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+      e                                                 D                          e
+Ilekroć chciałem cię zwać, jak kokosz woła kurczęta;
+       G                                              D
+Tyś duszy nie chciał  Mi dać, by była w łasce przyjęta!
+         e
+Me serce krwawi się łzą,
+      D                            e
+Że gardzisz miłością mą.
+
+Ilekroć radbym cię znajść, do serca twego pukałem;
+Byś w zgubę nie musiał zajść, na krzyżu męki cierpiałem.
+Ach, gdzież to skarby twe są,
+Że gardzisz miłością mą?
+
+Ilekroć ściska mnie żal, boleśnie nad tobą płaczę;
+A ty uganiasz się w dal i już nie możesz inaczej;
+Do grzechu myśli twe lgną,
+Bo gardzisz miłością mą!
+
+Ilekroć stał się Mój cud, twe oko nieraz widziało,
+Jak szczerze korzył się lud, twe serce zimnym zostało,
+Dziś tajne grzechy cię żrą,
+Boś gardził miłością mą!
+
+Jak długo będę cię zwać i płakać nad tobą jeszcze?
+Czy zechcesz serce mi dać, nim straszne sądy obwieszczę?
+Dziś słowa Moje cię zwą,
+Nie pogardź miłością mą                 P. S.
+`},
+{ numer: "G161", tytul: "Co się stanie", zrodlo: 'goldy', album: "Przyjdź", autor: "Karol Golda", tekst: `
+d
+Co się stanie gdy w tym stanie
+Przyjście Pańskie cię zastanie,
+F                        G                     d
+Co się stanie, co się stanie, co?
+     Tak jak złodziej, przyjdzie w noc
+     Nikt się nie spodzieje Go
+     Kto zostanie, kto zostanie, kto?
+Znanym kaznodzieją był
+Dobrze mówił, słabo żył
+Kto zostanie, kto zostanie, kto?
+     Inny pięknie modlił się,
+     W niebo wznosił ręce swe…
+     Kto zostanie, kto zostanie, kto?
+Czule śpiewał, pięknie grał;
+Gardził braćmi , żył jak chciał…
+Kto zostanie, kto zostanie, kto?
+     Dobry ojciec, dobry mąż,
+     Wkoło bracia giną wciąż…
+     Kto zostanie, kto zostanie, kto?
+Piękną żonę ,dzieci miał,
+Zawsze dla nich dobrze chciał…
+Kto zostanie, kto zostanie, kto?
+     Wciąż pieniędzy, wciąż ich brak,
+     Prac ,etatów nabrał sto…
+     Kto zostanie, kto zostanie, kto?
+W pracy spędzał noc i dzień,
+Stracił z oczu Boży cel…
+Kto zostanie, kto zostanie, kto?
+     Wciąż dla Pana czasu brak;
+     Praca ,wnuki ,dzieci ,dom…
+     Kto zostanie, kto zostanie, kto?
+W trosce o swych bliskich byt
+Zatopiona w życia wir…
+Kto zostanie, kto zostanie, kto?
+     Fitness, fryzjer, dieta , film…
+     Ciało, z nim rozrywek sto…
+     Kto zostanie, kto zostanie, kto?
+Zagrzeb, Bejrut, Praga ,Rzym;
+Ona też chce być tam z nim…
+Kto zostanie, kto zostanie, kto?
+     Cóż w tym złego żeby chcieć
+     Kolorowe życie mieć?
+     Kto zostanie, kto zostanie, kto?
+Życie tak jak w telewizji;
+Chorych twórców, chorych wizji.
+Kto zostanie, kto zostanie, kto?
+     Cóż że innych zmaltretuje,
+     Ważne to jak ja się czuję!
+     Kto zostanie, kto zostanie, kto?
+Może jeszcze jedno auto,
+Może jeszcze jeden dom?
+Kto zostanie, kto zostanie, kto?
+     Trzeba sprawić większy wóz,
+     Żeby więcej śmieci wiózł.
+     Kto zostanie, kto zostanie, kto?
+Nic więcej do powiedzenia…
+„apetyt w miarę jedzenia…”
+Kto zostanie, kto zostanie, kto?
+     Wielki spisek, świata rząd …
+     Wszyscy mnie oszukać chcą!
+     Kto zostanie, kto zostanie, kto?
+Mówisz :”prawda wyswobodzi,”
+To nie o tą prawdę chodzi!
+Kto zostanie, kto zostanie, kto?
+     Chrześcijańskie życie śnił,
+     A stan podły jest jak był.
+     Kto zostanie, kto zostanie, kto?
+Pozór życia realnego
+Kościoła wirtualnego.
+Kto zostanie, kto zostanie, kto?
+     Tu kazanie, uwielbienie;
+     Biblia poszła w zapomnienie.
+     Kto zostanie, kto zostanie, kto?
+Kto z Nim do weselnych sal ? ,
+A kto nie rozpozna Go?
+Kto zostanie, kto zostanie, kto?
+     Kto oliwę w lampie miał?
+     Kto na zewnątrz będzie stał?
+     Kto zostanie, kto zostanie, kto?
+Kto zawoła: ” wreszcie Panie!”
+A kto na zewnątrz zostanie?
+Kto zostanie, kto zostanie, kto?
+     Kto zawoła: ” wreszcie Panie!”
+     A kto na zewnątrz zostanie?
+     Kto zostanie, kto zostanie, kto?
+
+Co się stanie gdy w tym stanie
+Przyjście Pańskie cię zastanie,
+Co się stanie, co się stanie, co?
+`},
+{ numer: "G162", tytul: "Z tej biednej ziemi", zrodlo: 'goldy', album: "Przyjdź", autor: "nieznany", tekst: `
+ a                         C           d            a
+ Z tej biednej ziemi, z tej łez doliny,
+C                d        F                a
+W niebo unosi się tęskny dźwięk.
+a           C         d              a
+O, Boży Synu, Zbawco jedyny
+C                         d            F                    a
+Grzesznych wysłuchaj serc naszych jęk.
+C                   G           d                    a
+Nie chciej odrzucić nam prośby tej,
+C               d             F               a
+Bowiem błagamy o litość w niej.
+     C            G         d           a
+     O, Boży Synu, nasza ucieczko,
+   C                  d          F                a
+     Zmiłuj się, zmiłuj i lud nasz zbaw!
+
+Wielką ufnością wciąż zlane łzami
+Oczy zwrócone ku Tobie są,
+Ty się zlitujesz pewnie nad nami,
+Bo Ty pokuty nie gardzisz łzą.
+Błagalny ślemy ku Tobie głos,
+Od nas karania, ach odwróć cios.
+     O, Boży Synu, nasza ucieczko,
+     Zmiłuj się, zmiłuj i lud nasz zbaw!
+
+Panie to prawda że zgrzeszyliśmy
+Że zadaliśmy wiele Ci ran
+I na Twą litość nie zasłużyliśmy,
+Aleś Ty dobry Ojciec i Pan.
+Tyś przelał za nas Swą świętą krew,
+Obmyj nią, obmyj wielki nasz grzech.
+     O, Boży Synu, nasza ucieczko,
+     Zmiłuj się, zmiłuj i lud nasz zbaw!
+
+Z Ciebie o, Jezu, Króla naszego,
+Świeci nadziei błogich nam blask,
+Ty nie odrzucisz ludu Twojego,
+Tyś niezgłębionym zdrojem wszech łask.
+A naszą nędzę tak dobrze znasz,
+My bardzo biedni , o Panie nasz.
+     O, Boży Synu, nasza ucieczko,
+     Zmiłuj się, zmiłuj i lud nasz zbaw!
+`},
+{ numer: "G163", tytul: "Zmartwychwstał Chrystus", zrodlo: 'goldy', album: "Przyjdź", autor: "nieznany", tekst: `
+                                   a                          F
+Zmartwychwstał Chrystus, rzucił grób,
+                  C                           G
+Mogilny strząsnął z siebie głaz,
+                 a                          F
+Podeptał śmierć i piekło zmógł,
+                  C                      G
+Do nieba bram podążył wraz.
+                  a                    F
+Tam wita Go aniołów chór,
+                C                          G
+Tysiącem ech ta pieśń ich brzmi :
+                     a                            F
+„Padnijcie szczyty wiecznych gór,
+                    C                        G
+Otwórzcie się już niebios drzwi”.
+
+„Kłaniajcie się wierzchołki bram,
+Podnieście się wierzeje wrót,
+Bo wchodzi niebios Władca sam,
+Skończywszy w chwale walki trud.
+Któż wchodzi to? Któż jest ten Król?
+Co zdziałał On, jak On jest zwan?
+Ten Władca zwalczył grzech i ból,
+Tym Królem-Jezus, Chrystus Pan”!
+
+Patrz, już anielski czeka chór
+I słychać pieśń tryumfu tam
+„Uniżcie się wierzchołki gór,
+Kłaniajcie się wierzchołki bram!
+Któż wchodzi to? Kto jest ten Król?
+To Pan, to Król , On władzę ma,
+On zwalcza grzech, On leczy ból
+I w wiekuistej chwale trwa!”
+`},
+{ numer: "G164", tytul: "Kto los swój oddał", zrodlo: 'goldy', album: "Przyjdź", rel: ["SP342"], tekst: `
+e                        D           G        a
+Kto los swój oddał w ręce Boga,
+        e                           D         H7
+Kto w Nim nadzieję złożył swą,
+ e                     D        G             a
+Nie przyjdzie nań przenigdy trwoga,
+     e                          D         e
+I pomoc znajdzie w dolę złą.
+H7                                    e
+Kto sercem się z swym Bogiem zrósł,
+          D                               H7
+Ten na opoce dom swój wzniósł.
+
+Niech serce twe więc bacznie słucha,
+Co Bóg ci karze, czego chce,
+I przyjmuj to w pokorze ducha,
+Co Mądrość ci najwyższa śle.
+Ten, który stworzył, wyniósł nas,
+Wie, czego brak nam w każdy czas.
+
+Gdy ból ci z piersi wydrze łkanie,
+Nie mniemaj, że Bóg rzucił cię,
+Że tylko o tym ma staranie,
+Któremu los uśmiecha się;
+Bo nie zna nikt tych czasów zmian,
+Ni celów, które przejrzał Pan.
+
+Skinieniem jednym strącić z wyżyn
+Pysznego w nicość mocen Bóg,
+Maluczkich zaś wywyższyć z nizin
+I wyrwać z wszelkich cierpień, trwóg,
+O, nieraz możny pada w pył,
+A wstaje , kto poniżon był.
+
+Więc Bogu powierz życie swoje,
+I w sercu zawsze Boga miej,
+On na cię ześle łaski zdroje
+I mieć cię będzie w pieczy swej!
+Choćby ci groził zguby cios,
+Nie spadnie z głowy twej ni włos.
+                                                            Georg Neumark
+`},
+{ numer: "G165", tytul: "Mój Zbawca rzekł", zrodlo: 'goldy', album: "Przyjdź", autor: "nieznany", tekst: `
+                        a
+.Mój Zbawca rzekł: ”Ja przyjdę znów!”
+                   G                     a
+On zawsze dotrzymuje słów.
+Choć słońce blask utraci swój,
+             G                             a
+Mnie nie zawiedzie Jezus mój.
+                                                 G
+      Czy będzie noc, czy to za dnia
+      Mój Jezus przyjdzie znów,
+                                    a
+      Czy tylko płonie lampa moja
+                                                    G
+      Czy będzie noc, czy to za dnia
+     Mój Jezus przyjdzie znów,
+                                a
+      Nadziei pełna dusza ma.
+
+Nie wiem godziny, nie wiem dnia,
+Kiedy rachunek dusza zda.
+On wie, jak będzie to i gdzie,
+Na Jego łaskę zdaję się.
+
+On po imieniu wezwie mnie
+W ten dzień gdy zbierze trzody swe.
+Że ujrzę Go to pewnie wiem,
+To jest nadzieją, światłem mym.
+`},
+{ numer: "G166", tytul: "Nad górami, nad gwiazdami", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+C                     a
+Nad górami, nad gwiazdami
+F                  C
+Zielenieje rajska niwa;
+C                            a
+Westchnieniami ,modlitwami,
+F                          C
+Tam się dusza ma dobywa.
+G                          a
+Tam podnoszę swoje dłonie,
+F                             C
+Gdy mi serce się zachwieje,
+G                            a
+Stamtąd czerpie swe nadzieje,
+F                     C
+Które teraz noszę w łonie.
+
+    Od samego życia rana
+    Ciężko w świecie duszy było;
+     Była często spracowana,
+     Ciernie często ją raniło.
+     Przez pokusy i zawody
+     Serce grzechem pokalałem,
+     Ale w sercu tym zbolałym
+     Pan mi przecież sprawił gody.
+
+Wiem ja dobrze że na świecie
+Nie ma wzięcia dusza szczera,
+Nie ma miejsca Boże dziecię,
+Gdzie obłuda się rozpiera.
+Chętnie zawsze świat podchodzi,
+Chętnie chce być okłamany.
+Mnie z Ojczyzny zdrój źródlany
+Wiekuistej prawdy chłodzi.
+
+     O, poznałem że u świata
+     Ulgi ni spoczynku nie ma;
+     Tylko ucisk serca zgniata,
+      Świat obczyzną dla pielgrzyma,
+     Więc uciekam w namiot krzyża,
+     Bo niebieski tam Posłaniec,
+     Sam bezdomny i wygnaniec
+     Do Ojczyzny mnie przybliża.
+
+Kiedyż, kiedyż się odsłoni
+To przecudne rajskie rano?
+Kiedyż na ojczystej błoni
+Me strudzone stopy staną?
+Tam anielskie błyszczą straże,
+Na mym sercu widzę plamy,
+Jakże ja przed aniołami
+Z takim sercem się pokażę?!
+
+     Pomóż Jezu świętych Głowo
+     Co grzeszników zewsząd wzywasz
+     I najdroższą krwią perłową
+     Te największe grzechy zmywasz,
+     Pomóż, abym bez przestania
+     Wierzył, cierpiał i miłował
+     I tak wiernie pielgrzymował
+     Do Ojczyzny już z wygnania!
+                                                                P.S.
+`},
+{ numer: "G167", tytul: "Wiem dobrze", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+                             C
+Wiem dobrze w kogo uwierzyłem,
+                                           G
+Syn Boży gruntem wiary mej.
+                     C
+Z ran Jego pociech dostąpiłem,
+                                               G
+Na własność swoją przyjął mnie.
+              a
+U boku Swego mnie posadził
+F                                         G
+I śmiercią przewinienia zgładził
+
+Prawdziwie teraz już poznałem,
+Czym to w Jezusie stałem się.
+Gdy na bezdrożach się błąkałem
+On drogę w niebo wskazał mi.
+W Jezusie znajdę łaskę Boga,
+Przeminie bojaźń pierzchnie trwoga.
+
+W Jezusie jestem doskonały,
+Bom przezeń wolny jest od win;
+W Nim duch mój wesół jest i śmiały,
+Jam przezeń jako Boga Syn.
+Cóż jeszcze mi zaszkodzić może,
+Gdym wliczon między dzieci Boże?!
+
+W Jezusie znowu narodzony,
+Do czynu przysposobion w Nim
+I mocą Jego uzbrojony,
+Bym złość zwyciężył w sercu swym.
+A gdy mi odejść z świata przyjdzie,
+Do nieba dusza moja wejdzie.
+
+Jak drogie są te skarby wiary!
+Tak długo nie poznałem ich,
+Już radość moja jest bez miary,
+Pan nie poczyta grzechów mych.
+Już teraz będzie ,wieczna skało,
+Me serce Ciebie się trzymało!
+                                                               Kanc. Oleśnicki
+`},
+{ numer: "G168", tytul: "Uzbrój Panie", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+             a                       d
+Uzbrój Panie swoje dzieci,
+             G                  a
+Uzbrój z nieba siłą lwią!
+                                       d
+Złośnik swe rozciąga sieci
+              G                         a
+By nas w moc zagarnąć swą
+                       C                    d
+     Kłamstwo śmiele się podnosi,
+                G                  a
+     Tryumfuje złość i brud;
+                                        d
+     Lud Twój o ratunek prosi
+                  G               a
+     Objaw się i okaż cud!
+
+Długo spała sprawa święta,
+Długo duch spętany spał,
+Rozbudź go ,rozerwij pęta,
+Aby z Tobą zmartwychwstał!
+     Idź na czele, idź przed nami
+     Bojujących siły zdwój,
+     Kiedy Twoje walczy ramię,
+     Będzie to zwycięski bój.
+
+Co się z Ciebie narodziło,
+Przezwyciężyć musi świat;
+Uzbrojeni Twoją siłą,
+Pójdziem w Twój zwycięski ślad!
+     My przy Twojej tylko sprawie
+     Zawsze wiernie chcemy stać,
+     Przyznaj do nas się łaskawie,
+     Pomóż do żywota wstać!
+                                                                  P.S.
+`},
+{ numer: "G169", tytul: "Stań na chwilę", zrodlo: 'goldy', album: "Przyjdź", autor: "Karol Golda", tekst: `
+D                         A
+Stań na chwilę i spójrz
+G                         D
+Jaki dzisiaj twój stan;
+D                               A
+Czy wciąż czekasz u drzwi…
+G                                  D
+Może przyjdzie twój Pan?
+
+     I gdy zapuka On,
+     Ty wnet otworzysz mu.
+     Czy ty znasz Jego głos,
+     I czy On zna głos twój.
+
+Szczerze zapytaj się:
+w jakim dziś jesteś stanie?
+Czy zapierasz się aż do krwi?
+Czy tylko: ”Panie ,Panie…”
+
+     Może wmówił ci ktoś:
+     „Wątpić nie masz powodu
+     Bo uniosłeś swą dłoń
+     Lub wyszedłeś do przodu”
+
+Może radzono ci;
+„Po co ci te rozterki
+Co niedziele tu przyjdź
+I śpiewaj z nami piosenki”
+
+     Może z oczu twych łzy
+     Popłynęły nie raz?
+     Gdy uniósł cię religii szum…
+     A twe serce jak głaz.
+
+Może chodzisz od lat
+W miejsce które nazywasz zbór.
+Ale w serce swe spójrz czy to
+Nie twej wyobraźni twór.
+
+      Bo gdzieś w głębi to wiesz,
+      Że tu coś jest nie tak,
+      Bo wciąż żyjesz jak chcesz
+      I wciąż czegoś ci brak.
+
+Ciągle opierasz się,
+Na zrywach i uniesieniach,
+A wytyczne twe to:
+Odczucia i wyobrażenia.
+
+     Zadaj sobie już dziś,
+     To podstawowe pytanie:
+     „Czy Chrystus jest Panem Mym,
+     I kocham Jego panowanie?”
+
+Stań na chwilę i spójrz
+Jaki dzisiaj twój stan…..
+Czy wciąć czekasz u drzwi,
+może przyjdzie twój Pan
+
+I gdy zapuka On,
+Ty wnet otworzysz Mu
+Czy ty znasz Jego głos
+I czy On zna głos twój  3x
+`},
+{ numer: "G170", tytul: "O Jezu ja pragnę", zrodlo: 'goldy', album: "Przyjdź", rel: ["SP280"], tekst: `
+    a            C           G                  a
+O Jezu ja pragnę omyty być z plam;
+      C              G                                  a
+Zamieszkaj i króluj że Ty we mnie sam!
+a                          C                G
+Dopomóż, bym pozbył się bożków i zrzekł,
+a                     C                G                  a
+Krwią Twoją omyty jam bielszy niż śnieg!
+             C               G                                a
+     Tak bielszy niż śnieg, o bielszy niż śnieg!
+                 C              G                                a
+      Krwią Twoją omyty jam bielszy niż śnieg!
+
+Nie zostaw grzesznego w mym sercu już nic,
+By szczęście zbawionych jaśniało z mych lic,
+By obraz Twój w sercu wyryty mnie strzegł,
+I świecił białością wspanialszą niż śnieg.
+
+      Tak bielszy niż śnieg…
+
+O, Jezu ochotnie w ofierze Ci dam
+I siebie samego, i wszystko co mam.
+Ty tylko sam kieruj i sprawuj mój bieg
+I daruj mi szatę, co bielsza niż śnieg.
+
+     Tak bielszy niż śnieg…
+
+Jezusie ja czepiam się wiernie Twych słów:
+„Chcę, abyś był czysty, grzeszniku i zdrów!”
+Ja ufam że wiedziesz na zbawczy mnie brzeg,
+Wśród wielkich ucisków wybielisz nad śnieg.
+
+         Tak bielszy niż śnieg…
+                                            H. V.  Niebour
+`},
+{ numer: "G171", tytul: "Ja przyjdę wnet!", zrodlo: 'goldy', album: "Przyjdź", rel: ["SP557"], tekst: `
+                     a                                      F
+Ja przyjdę wnet!- to głos Bożego Syna,
+                   C                                         G
+Ja przyjdę wnet, zatrzymaj więc co masz!
+                   a                               F
+Ja przyjdę wnet, ostatnia już godzina,
+                    C                                       G
+Ja przyjdę wnet, czy w gotowości trwasz?
+                               a                                     F
+     Przyjdź, Panie Jezu, amen, przyjdźże rychło
+                            C                                 G
+     I weź mnie z sobą do ojczystych stron!
+                              a                                F
+     Przyjdź Panie Jezu, by me serce ścichło,
+                                C                                  G
+      Przyjdź ,Panie Jezu, zbuduj chwały tron!
+
+Ja przyjdę wnet, lecz tylko dla zwycięzców!
+Ja przyjdę wnet, ucisków skończę znój!;
+Ja przyjdę wnet, na postrach dla ciemiężców,
+Ja przyjdę wnet, czy masz weselny strój?
+     Przyjdź Panie Jezu, grzechów zgładzicielu,
+     Przyjdź, Panie Jezu, chwała Twojej krwi!
+     Przyjdź, Panie Jezu ,wszyscy się weselą,
+     Przyjdź, Panie Jezu, serca płoną Ci!
+
+Ja przyjdę wnet, oczekuj mnie w cichości!
+Ja przyjdę wnet, ty zawsze gotów bądź!
+Ja przyjdę wnet, o, wytrwaj w gotowości;
+Ja przyjdę wnet, by złote kłosy zżąć!
+     Przyjdź, Panie Jezu, chętnie czekać będę!
+     Przyjdź, Panie Jezu, pełno wszędzie bied!
+     Przyjdź, Panie Jezu, niechaj z Tobą siędę;
+     Przyjdź, Panie Jezu, amen, przyjdź już wnet!
+                                                                                                            Traubówna z Chin.
+
+O ,Jezu! Wszak to sprawa Twa
+
+a(DGD)a(DGD)
+      a                          D                          G                   a
+O ,Jezu! Wszak to sprawa Twa, coś ją powierzył nam,
+        a                      D                        G                     a
+A że Twa sprawa wiecznie trwa, oręduj za nas Sam.
+       a                        D                            G                     a
+Jak ziarnu przeznaczyłeś skon, nim wyda swój obfity plon ,
+         a                         D                              G                      a
+Tak każ dla świętej łaski Twej naturze naszej umrzeć złej,
+               C
+Naturze złej,
+D                         a
+I każdej chęci złej!
+
+Tyś Panie szedł przez krwawy znój w niebiańską chwałę Swą,
+Niechajże w ślad wstępują Twój, co zmartwychwstania chcą.
+Daj mężnie przetrwać ciężkie dni i w radość zmień pokuty łzy.
+Ach, prowadź nas, by każdy miał w Twym krzyżu i w królestwie dział.
+W Twym krzyżu dział
+I w Twym królestwie dział!
+
+Tyś umarł Sam i zasiał grób nadzieją przyszłych żniw.
+To samo, Panie, z nami zrób, by zmarły powstał żyw.
+Umierać musi ,co ma żyć, a więc przed hufcem Swoim idź;
+Przez bramę śmierci prowadź nas, żebyśmy żyli z Tobą wraz.
+Ach, z Tobą wraz,
+Na wieki z Tobą wraz!
+                                                       1-2 Samuel Preiswerk, 3 Felicjan Zaremba
+`},
+{ numer: "G172", tytul: "Jakże jest miła", zrodlo: 'goldy', album: "Przyjdź", autor: "nieznany", tekst: `
+                    e       G           A
+Jakże jest miła, i Bogu przyjemna
+                 e             G            A
+Braterska zgoda i miłość wzajemna!
+Nad wszystkie cnoty Duch Boży ją wznosi
+I o niej głosi, i o niej głosi;
+
+     Miłość jest związką tej doskonałości,
+     Co człeka zdobi odrzekłszy się złości,
+     Co go połączą z Bogiem w jednej woli
+     W szczęściu, w niedoli/:
+
+Miłość przewyższa i umiejętności,
+Wiarę i wszystkie dobre uczynności;
+Te tylko przez nią ceny dostępują,
+Błogo skutkują/:
+
+     Miłość zakonu jest ci wypełnieniem,
+     Kto nią przejęty jak Boskim natchnieniem,
+     Ten nie zaniedba powinności żadnej
+     Nawet niesnadnej/:
+H
+
+Boga nad wszystko kocha, za bliźniego
+Gotów poświęcić i siebie samego,
+Kłamcą ,kto twierdzi, że Boga miłuje,
+A brata psuje/:
+
+     Miłość nie zajrzy i jest dobrotliwa,
+     Nie nadyma się ,jest długo cierpliwa,
+     Nie czyni nigdy nic nieprzystojnego,
+     Nie szuka swego/:
+
+Nie jest porywcza do gniewu i złości,
+Nie raduje się z niesprawiedliwości,
+Cierpi i wierzy, wszego się spodziewa,
+Wszystko okrywa/:
+
+H
+
+Jeśli miłości nie masz ku bliźniemu,
+Nie masz jej ani ku Bogu swojemu;
+Bóg ci jest miłość; kto w miłości mieszka,
+Ten w Bogu mieszka/:
+
+     Miłość przykazał Chrystus ukochany,
+     Aby z niej uczeń jego był poznany,
+     A Bóg obiecał takich błogosławić
+     I wiecznie zbawić/:
+
+Przetoż miłością ku bliźnim pałajmy,
+Przez dobre czyny tak ją objawiajmy,
+Żeby miał Pan Bóg w nas upodobanie.
+Niech się tak stanie/:
+
+H
+`},
+{ numer: "G173", tytul: "Znalazłem już ten port", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+                                               a
+Znalazłem już ten port bezpieczny,
+F                                               C
+Gdzie Bóg mą łódź uwiązać dał
+                                               G
+Ten port-to Boży Syn przedwieczny,
+                                                      a
+Co przed stworzeniem świata trwał
+                                            C
+-I będzie trwał bez liczby lat,
+G                                                       a
+Choć wstrząśnie się w posadach świat.
+     Któż zgłębić jest pojąć w stanie,
+     Przedziwną mądrość Bożych dróg?
+     To wieczne Pańskie zmiłowanie,
+     Że grzesznych ludzi kocha Bóg?
+     Że choć w uporze krnąbrnym tkwią,
+     On darzy ich miłością Swą?
+
+Bóg pragnie zbawić ludzkie plemię
+I jego zguby nie chce On,
+Więc Syna zesłał nam na ziemię,
+By przed niebieski wiódł nas tron;
+Dlatego do serc naszych bram
+Kołacze wciąż Zbawiciel sam.
+
+      Przez śmierć Chrystusa wszystkie grzechy
+      Zostały wymazane w nas,
+     Ach czyli nie dość tej pociechy,
+     Że potępienia minął czas?
+     Że Chrystusowa święta krew
+     To dla nas łaski Bożej zew?
+To niechaj będzie wiarą moją,
+
+Niech  stąd nadzieja płynie ma,
+Że gdy mnie grzechy niepokoją,
+Sam Bóg mi Swoją pomoc da;
+Że Jego litość w próbny czas
+Gotowa zawsze wspierać nas.
+
+     Gdy w bólu serce się załamie
+     I zasób się wyczerpie sił,
+     Gdy grzech najlepsze czyny splami,
+     Ma chluba się rozpryśnie w pył.
+     Zostanie mi pociecha ta:
+     Bóg miłosierny o mnie dba.
+
+Doskonałości gdy nie widzę
+W najlepszych nawet czynach mych,
+Gdy sobą samym już się brzydzę,
+Gdy pełno we mnie pokus złych
+-Ta jedna we mnie ufność trwa,
+Że w Bogu jest ucieczka ma.
+                                                                    J. A. Rothe
+`},
+{ numer: "G174", tytul: "Chwała Tobie Wiekuisty!", zrodlo: 'goldy', album: "Przyjdź", tekst: `
+e                          D       e      D                            e
+Chwała Tobie Wiekuisty! Twe oblicze jako słońce,
+e                  D            e          D                                       e
+Twoje usta miecz ognisty ślą na wszystkie świata końce.
+Słowo Twoje, możny Panie, jako wód głębiny szumi.
+Któż uwielbić Ciebie w stanie, któż Cię pojmie, wyrozumie?
+
+   G                     C                         D                                         e
+     Ozdobiony gwiazd koroną, między siedmiu świecznikami,
+     G                             C                    D                                         e
+      Spojrzyj z niebieskiego tronu, gdy Cię w prochu uwielbiamy.
+
+Byłeś niegdyś Ty umarły, lecz na wieki znów ożyłeś,
+Piekła bramy się rozwarły, władzę śmierci obaliłeś.
+Poglądamy w górne strony, w jasne morze kryształowe,
+Kędy narodów miliony Tobie pienia wznoszą nowe.
+
+       Ozdobiony gwiazd koroną...
+
+Godzien chwałę wziąć Baranek, który dla nas szedł w męczeństwo,
+Oblubieniec ukochany godzien wziąć błogosławieństwo!
+Przyjdź już Panie, na tę ziemię w majestacie chwały Bożej!
+My z wszystkimi wybranymi wyglądamy Cię w pokorze.
+
+       Ozdobiony gwiazd koroną...
+                                                                                           P. S
+`},
+{ numer: "G175", tytul: "Przebudź się duszo", zrodlo: 'goldy', album: "Psalm 98 cz 2", rel: ["SP552"], autor: "nieznany", tekst: `
+Przebudź się duszo ze snu ciężkiego,          a C G
+Byś oglądała Pana swojego!
+Długa noc dobiega końca,
+Dnia nowego widać gońca;
+Niespodzianie u nas stanie
+Nasz Oblubieniec miły.
+
+Sam Pan oświadcza świętymi słowy,
+Że błogo temu kto jest gotowy;
+Komu w lampie olej płonie,
+Kogo senność nie pochłonie,
+Ten pospołu z Nim do stołu
+W niebieskiej siądzie chwale.
+
+Zbliża się, zbliża dzień Chrystusowy,
+Znaki wołają: Bądźże gotowy!
+Latorośle już pękają,
+nowe lato oznajmiają;
+pokój trwały, doskonały
+wierzącym już zakwita.
+
+Gdy zaś w dzień przyjścia Twojego Panie,
+Dusza ma z ziemi przed Tobą stanie,
+A głos trąby archanioła
+Żywych i umarłych zwoła,
+Okaż Panie, zmiłowanie,
+Bym stanął po prawicy!
+`},
+{ numer: "G176", tytul: "Nic nie może szczęścia odjąć", zrodlo: 'goldy', album: "Psalm 98 cz 2", autor: "Z francuskiego / autor nieznany", tekst: `
+a                                                   G
+Nic nie może szczęścia odjąć mojej duszy,
+a                                              G
+Nic spokoju serca odtąd  nie naruszy;
+a                                              G
+Moim przyjacielem Sędzia sprawiedliwy,
+a                                             G
+Ducha dał mi Swego Jezus litościwy.
+    C                                                         G
+     Duch ten mnie pociesza, kiedym zatrwożony,
+     d                                                    E
+      Daje mi tę pewność, żem jest wybawiony.
+     C                                                    G
+     Gdy cierpienia dotkną, On me łzy łagodzi,
+     d                                                  E
+      Swoją obecnością boleść moją słodzi.
+Mimo burz i gromów Jezus, co mną włada,
+Owcy nie odłączy od Swojego stada.
+Choćbym wszystko stracić miał dla Mistrza swego,
+Doń ja chcę należeć, nie odstąpię Jego.
+     Gdy pokusy złudne oczom świat rozściela,
+     Z wiarą ja na Swego patrzę Zbawiciela.
+     Choćby anioł z nieba wiódł mię w pokuszenie,
+     Trwać przy Bogu moim chcę nieporuszenie.
+Świętych ja radości w Panu swym doznaję,
+Na zbawiennej drodze w Jego mocy staję.
+Jezus jest światłością w sercu mym świecącą,
+Jasną mą jutrzenką, noc rozpraszającą.
+`},
+{ numer: "G177", tytul: "Błogosławieni", zrodlo: 'goldy', album: "Psalm 98 cz 2", tekst: `
+e              G         D                e
+Błogosławieni, którzy są w pokorze,
+                    C          D                      e
+Albowiem takich jest królestwo Boże,
+Błogosławieni, którzy łzy tu leją,
+Wnet się zaśmieją, wnet się zaśmieją.
+
+Błogosławieni cichych ludzi plemię,
+Albowiem ono odziedziczy ziemię;
+Błogosławieni co są miłosierni,
+Słudzy to wierni ,słudzy to wierni.
+
+Błogosławieni, co sprawiedliwości
+Łakną i pragną z serca i w szczerości,
+Obficie bowiem nasyceni będą,
+W niebie zasiądą ,w niebie zasiądą.
+
+Błogosławieni ,co w pokoju trwają,
+Synami Boga się nazywać mają,
+Błogosławieni, którym czystość droga,
+Bo ujrzą Boga, bo ujrzą Boga.
+
+Błogosławieni, co dla Ciebie, Panie,
+Znoszą cierpienia i prześladowanie;
+Niech się radują, bo zapłatę w niebie
+Znajdą u Ciebie, znajdą u Ciebie.          k. Kraus
+`},
+{ numer: "G178", tytul: "Panie, coś z ojcowskich rąk", zrodlo: 'goldy', album: "Psalm 98 cz 2", tekst: `
+e                        D               e
+Panie, coś z ojcowskich rąk
+e                          D           e
+Za mnie spełnił kielich mąk,
+a                           D
+Proszę, smutny sługa Twój,
+e                           D       e
+Otwórz mi Swej łaski zdrój,
+G                      D
+Aby trwożne serce me
+a                      H7
+W Tobie ucieszyło się,
+G                          D
+Gdy je skropisz własną krwią,
+e                        D        e
+Coś tak hojnie wylał ją!
+
+     Ach ,sumienie boli mnie,
+     W mym strapieniu prawie schnę;
+     Zewsząd mnie otacza strach,
+     Często w gorzkich tonę łzach,
+     Gdyż sąd Boży, pełen gróz,
+     Zguby mi wyznacza los
+     A rozliczne grzechy me
+     Zawsze jeszcze mnożą się.
+
+Ach, mój Jezu, Panie mój,
+Pomóż nieść doczesny znój!
+Ty, coś za Swój biedny lud
+Krwawy kiedyś wylał pot,
+Abym ja w zasłudze Twej
+Znalazł pomoc w nędzy swej,
+Pomóż mi, o Panie, zwlec
+Szatę mych grzechowych nędz!
+
+     Dla mnieś skazan jest na śmierć,
+     Abym mógł swobodę mieć;
+     Dla mnieś ukrzyżowan był,
+     Abym z Tobą wiecznie żył!
+     Przeto już na pewno wiem,
+     Ześ Ty jest zbawieniem mym,
+     A gdy minie życia dzień,
+     Wejdę do królewskich sień!              Kancjonał Trzanowskiego
+ Niechaj zabrzmią
+e                               G
+Niechaj zabrzmią hymny chwały,
+D                                 e                               GD
+Zmartwychwstania niech brzmi śpiew
+Smutek bóle już ustały, bo przeminął Boży gniew.
+Chmury wszędzie już pierzchają, burze czasu cichną już,
+Ludzie Boga znów poznają, pokój spływa do ich dusz.
+
+Wieczne życie! Wieść radosna:
+Jezus śmiercią zbawił nas!
+W sercach naszych uczuć wiosna
+Już nadziei nastał czas.
+Patryjarchów szereg długi całe wieki tęsknił doń
+Skroń każdego swego sługi teraz wieńczy Boga dłoń.
+
+Wieczne życie! Jakież dziwy
+Wiara nasz głosi nam:
+Człowiek grzeszny nieszczęśliwy
+Do niebieskich przyjdzie bram.
+Niech więc każdy się spodziewa, że go czeka przyszłość ta,
+Niechaj hymn radości śpiewa, kto Chrystusa kocha ,zna!
+                                                                                                       Henry von Dyke
+`},
+{ numer: "G179", tytul: "O wspaniały", zrodlo: 'goldy', album: "Psalm 98 cz 2", autor: "J. Neander", tekst: `
+               e                    G
+O wspaniały Królu chwały,
+                       D                       e
+Przed Twym tronem kładę się,
+                     e                         G
+Z rzewnym pieniem, z utęsknieniem,
+          D                           e
+Jezu Chryste, szukam Cię.
+              G                         D
+Daj się znaleźć, daj się znaleźć,
+               a                    e
+Choć ja tylko marny proch.
+
+     Patrz tez na mnie nieustannie,
+     Swoim okiem Ty mnie wiedź!
+     Panie w niebie, tylko Ciebie,
+     Ciebie pragnę w sercu mieć!
+     Daj się znaleźć, daj się znaleźć,
+     Abym wiecznie Twoim był.
+
+Ja wyglądam i pożądam
+Tylko łaski dla mych win,
+Tę darujesz ,tam gdzie czujesz,
+Że miłuję Cię przez czyn.
+Daj się znaleźć, daj się znaleźć,
+Kto Cię posiadł-wszystko ma!
+
+     O światłości z wysokości,
+     Jak zbawienny mi Twój blask!
+     Pragnę szczerze doznać w wierze,
+     Zbawicielu, Twoich łask.
+     Daj się znaleźć, daj się znaleźć!
+     Królu z Dawidowej krwi.
+
+Czcze marności doczesności,
+Skarby ,żądze ,świecka cześć
+Wciąż w rozterce wiążą serce,
+Które wzwyż się pragnie wznieść.
+Daj się znaleźć, daj się znaleźć,
+Boże oczekuję Cię!
+`},
+{ numer: "G180", tytul: "Mój Boże naucz", zrodlo: 'goldy', album: "Psalm 98 cz 2", autor: "nieznany", tekst: `
+                    e             G                       D                     e
+Mój Boże naucz mnie poznawać obłudę i oszukaństwo,
+     e                       G                                   D                                  e
+że nie dość jest imię dostawać, a nie wmyśleć się w chrześcijaństwo.
+
+                     G                      D
+Ach spraw we mnie ,Boże święty,
+                                               e
+Bym chrześcijaństwem był przejęty.
+
+O pomóż, bym się oddał Tobie, a siebie zrzekł się samego!
+Chcąc Tobie żyć niech umrę sobie, Panie odnów mnie całego!
+
+Ach spraw we mnie ,Boże święty…
+
+Oderwij serce me od ziemi, wszystko grzeszne oddal z niego;
+Niech jednym duchem się stajemy, daj mi zmysł Zbawcy mego!
+
+Ach spraw we mnie ,Boże święty…
+
+Bądź mi rządcą duszy i ciała, bym Chrystusa naśladował,
+I by mi cześć się z Nim dostała ,wąską drogą postępował;
+
+Ach spraw we mnie ,Boże święty…
+
+Niech ciało z pożądliwościami umartwiam a żyję Tobie,
+Niech świat z grzesznymi uciechami ukrzyżuję mężnie w sobie;
+
+Ach spraw we mnie ,Boże święty,…
+
+Czyń mą wiarę, miłość, nadzieję żywą, mocną i skuteczną,
+Tak się w chrześcijaństwie nie zachwieję, ani w chwilę ostateczną.
+
+Ach spraw we mnie ,Boże święty….
+
+Tak już mam na tej biednej ziemi, co mię będzie cieszyć wiecznie:
+Mam błogość z niebios zbawionymi, z tobą złączon tak serdecznie.
+
+Ach spraw we mnie ,Boże święty…
+`},
+{ numer: "G181", tytul: "Przyjmij o Panie", zrodlo: 'goldy', album: "Psalm 98 cz 2", tekst: `
+a
+Przyjmij, o Panie, naszych serc wyznanie,
+Ku nam się łaskawie skłoń!
+d
+Bądź nam puklerzem, wiernym pasterzem,
+a
+Weź nas w ojcowską Swoją dłoń!
+e                    d                       a
+Weź nas w ojcowską Swą dłoń!
+
+     Uchowaj, Boże, by nas na bezdroże
+     Nie mógł uwieść złośny świat;
+     Uchowaj serca gdy w nie morderca
+     Pragnie zepsucia wszczepić jad!
+     Weź nas w ojcowską Swą dłoń!
+
+Posil nas, Panie! Bo my niezachwianie
+Przy Twej prawdzie chcemy stać,
+Ochotnie, szczerze, w dziecinnej wierze
+Chcemy Ci swoje serca dać.
+Weź nas w ojcowską Swą dłoń!
+
+     A jeśli, Boże, zejdziemy na bezdroże,
+     Obudź, upamiętaj nas!
+     Niech nigdy, Panie, to się nie stanie,
+     By płomień święty w sercu zgasł!
+     Weź nas w ojcowską Swą dłoń!
+`},
+{ numer: "G182", tytul: "Wskaż nam o Chryste, zdrój radości czystej,", zrodlo: 'goldy', album: "Psalm 98 cz 2", akordy: false, tekst: `
+Wskaż nam Swej miłości zdrój,
+Bym w każdej dobie, w krzyżu, chorobie,
+Nosili w sercach pokój Twój!
+Weź nas w ojcowską Swą dłoń!
+
+     Daj nam, o Panie, Ducha pomazanie
+     Zawsze nam zwycięstwo daj!
+     Byśmy wytrwali, wciąż pamiętali,
+     Że nas przecudny czeka raj.
+     Weź nas w ojcowską Swą dłoń!
+                                                                             P.S
+`},
+{ numer: "G183", tytul: "Nie znajdziesz rozumu", zrodlo: 'goldy', album: "Psalm 98 cz 2", autor: "A.Knapp", tekst: `
+       D                                        A
+Nie znajdziesz rozumu, co zbadał i zgadł,
+       G                                  D
+Którędy do domu, w niebieski wejść świat:
+         D                                 A
+Gdy gniotą ciężary, omdlewasz już z ran,
+      G                            D
+O uchwyć się wiary: Opatrzy cię Pan!
+
+     W udręce i znoju, gdy ziemski cię zmysł
+     Pozbawił pokoju, przygnębił i ścisł,
+     Tam nieś swe błagania, gdzie pokój ci dan;
+     Ku tobie się skłania, opatrzy cię Pan.
+
+Rozumie twe bóle i serce twe zna,
+Twą waży niedolę, gdy trudną się zda;
+Z pokus wyprowadzi i błogi to stan,
+Wszystkiemu zaradzi, opatrzy cię Pan.
+
+     Twe oko poznaje niebieską już błoń,
+     Jezus podaje łaskawie ci dłoń;
+     Przez noc i przez trwogi, wśród skał i wśród ścian
+     Nie zbłądzą twe nogi, opatrzy cię Pan.
+`},
+{ numer: "G184", tytul: "O Boże, proszę", zrodlo: 'goldy', album: "Psalm 98 cz 2", rel: ["SP190"], autor: "M.Royówna", tekst: `
+a
+O Boże, proszę, spójrz na mnie z nieba,
+   F                            E
+Z jasnego tronu wszechmocy Swej!
+a
+Tonę w ciemnościach, pośpiesz, ach pośpiesz,
+  F                               E
+Zdroje Swej łaski w mą duszę zlej!
+C
+Oczy me były łzą się okryły,
+ G
+W bólu okrutnym serce me drży;
+  a
+W nocy strapienia, nigdzie ulżenia,
+   F                                 E
+Boże wszechmocny, dopomóż Ty!
+
+Żem łaski Twojej wielce niegodzien,
+Wyznam pokornie, wyznaję rad.
+Tyś Panie święty, grzechy me wielkie,
+Jam do głębokiej przepaści wpadł.
+Czeka mnie strata, śmierci zapłata,
+Duszę mą czeka straszliwy sąd;
+W nocy strapienia, nigdzie ulżenia,
+Zmiłuj się ,Boże, miej na mnie wzgląd!
+
+Wiem żeś nam Syna Swego miłego
+Zesłał w ten padół bolesnych łez.
+Mękę okrutną znieść Mu kazałeś,
+Nim głowę schylił, nim nastał kres.
+Umarł ten Święty, ciężar już zdjęty,
+Piekło zadrżało, anielska dłoń
+Z nocy skonania jeńcom odsłania
+Wolność i łaskę, ojczystą błoń!
+
+Więc ja do tego światła jasnego
+Duszę zbolałą przyniosę swą.
+Spójrz na nią Boże, w łaskę obfity,
+Boć pokropiona jest Pańską krwią!
+Dla Jego znoju przyjm duszę moją,
+Otwórz łaskawie niebieskie drzwi;
+W nocy strapienia Swego ulżenia
+Zawsze mój Panie, użyczaj mi!
+`},
+{ numer: "G185", tytul: "Jezus cicho puka rano", zrodlo: 'goldy', album: "Psalm 98 cz. I", autor: "J. Stip", tekst: `
+a
+Jezus cicho puka rano,
+C
+Gdy różowe zorze wstaną,
+G
+Wchodzi tam gdzie Go błagano:
+a                          G          a
+Przyjdź, o Jezu, gościu nasz!
+
+Przed każdymi drzwiami staje,
+Nigdy pukać nie przestaje
+Wszędzie dary Swe rozdaje;
+Przyjdź więc, Jezu, gościu nasz!
+
+Niechaj żaden się nie wzbrania
+Wpuścić Go do serc mieszkania,
+Nućcie pieśni powitania:
+Przyjdź Jezusie, gościu nasz!
+
+Racz codziennie z nami bywać,
+Skrzydły swymi nas okrywać,
+Z grzechów ciężkich nas wyrywać,
+Dobrym nam pasterzem być!
+
+Wiedź nas na zielone pasze,
+Sam napawaj dusze nasze,
+Od złośnika broń nas zawsze,
+Trzymaj nas na ręku Swym!
+
+Amen, pewnie już ufamy,
+Jezus dzisiaj pójdzie z nami,
+To z radością wyznawamy,
+Że On nie opuści nas.
+`},
+{ numer: "G186", tytul: "Wstań, duszo ma", zrodlo: 'goldy', album: "Psalm 98 cz. I", tekst: `
+      C
+Wstań, duszo ma , niech wzlata
+        d
+Twa pieśń do Stwórcy świata,
+     F
+Co wszystkim dobrem darzy
+   C
+I ludzi ma w Swej straży.
+               C
+     Dziś, kiedy cienie nocy
+          B
+    Trzymały mnie w swej mocy
+        F
+     I szatan mnie pożądał,
+            C
+     Jam pomoc Twą oglądał.
+
+Tyś rzekł:”śpij moje dziecię,
+Ja strzegę ciebie przecie;
+Śpij nie bój się niczego,
+Doczekasz dnia nowego.”
+     Twe Słowo się spełniło
+     I słońce mię zbudziło
+     Mnie ominęła trwoga,
+     Doznałem mocy Boga.
+
+Gdy za to chcesz ofiary,
+Więc składam Ci swe dary:
+Modlitwy me i pienie
+To me całopalenie
+     Tym darem się nie brzydzisz,
+     Wszak moje serce widzisz,
+     Że nie mam nic innego
+     Już Tobie dać lepszego.
+
+Na domiar łaski Twojej
+Racz do obrony mojej
+Anioła zesłać Swego,
+By dziś mnie strzegł od złego.
+     Błogosław mi, mój Panie,
+     Niech serce me się stanie
+     Mieszkaniem Twego słowa,
+     Aż zorza wzejdzie nowa!
+                                                          Paweł Gerhardt
+`},
+{ numer: "G187", tytul: "Jezu o tarczo walczących", zrodlo: 'goldy', album: "Psalm 98 cz. I", autor: "Kancjonał Wileński  - nieznany", tekst: `
+G                             D
+Jezu o tarczo walczących,
+C                             G
+Jezu ochłodo wierzących,
+G
+Nikt nie ustanie,
+D
+Kto w Tobie Panie,
+C              D           G
+Swoje pokłada ufanie.
+     Choć się świat jako chce sroży,
+     Choć śmierć i piekło mię trwoży,
+     Ja się nie boję
+     O sprawę swoją
+     Chryste przy Tobie gdy stoję.
+Niech mię świat ma w nienawiści,
+Niech w nim nie doznam korzyści,-
+-Dla Twej miłości
+Wszystkie przykrości
+Zmienią się w chwile radości.
+     Gdyby Ci się spodobało
+     Karać tu grzeszna me ciało;
+     W sprawiedliwości,
+     Ale w miłości
+     Karz, Panie wszystkie me złości.
+A gdy nastanie po boju
+Czas radosnego pokoju,
+Upodobanie
+Miej we mnie Panie,
+Wola Twa niechaj się stanie.
+     Twa obietnica litości
+     Jest mi pociechą w żałości,
+     Że dnia onego
+     Sądu walnego
+     Uznasz za sługę mnie swego.
+`},
+{ numer: "G188", tytul: "Od wzdętych fal", zrodlo: 'goldy', album: "Psalm 98 cz. I", tekst: `
+D                      G           A             D
+Od wzdętych fal spienionych mórz,
+G                                        A
+Od wrzawy walk wśród krwawych pól,
+D                             G       D
+Od łkań rozpaczy, losu burz.
+G                    A                  D
+Ujść możesz łatwo, goić ból.
+     Na piersi Zbawcy przystań masz,
+     Bo ci Jezusa święta dłoń
+     Osuszy z łez i potu twarz,
+     Balsamem łaski skropi skroń .
+
+G                                     D
+O ,pośpiesz, pośpiesz rychło doń,
+A                            D
+Do Niego myśli swoje zwróć,
+G                                    D
+Z swym Przyjacielem sam na sam
+A                              G             D
+Rozmowy słodkie będziesz snuć.
+
+     On prawdy wiecznej słowo zna
+     Nauczy cię gdzie mocy zdrój,
+     Zadatek trwały szczęścia da,
+     On zleje na cię pokój swój.
+Jak wonie róż, jak blaski zórz
+Jest szept przedziwny Jego słów;
+Więc skroń na piersi Jego złóż
+I słuchaj Go, do Niego mów.
+
+O, pośpiesz, pośpiesz rychło doń,…
+                                                               Hugh Stowell
+`},
+{ numer: "G189", tytul: "O, chwalcie Pana", zrodlo: 'goldy', album: "Psalm 98 cz. I", autor: "Kancjonał Trzanowskiego - nieznany", tekst: `
+ C                   G                    a         F
+O, chwalcie Pana! Dobry jest zaiste.
+C                    G                       a       F
+Dobrze jest śpiewać Łasce wiekuistej;
+C                   G                               a           F
+Chwała to wdzięczna, pieśń niewyczerpana;
+     C             G   C        G
+O, chwalcie Pana!
+śpiewajcie społem! Dzięki Mu składajcie,
+Na harfach Jemu wdzięcznie wygrywajcie,
+Przed Panem mocnym skłońcie swe kolana;
+O, chwalcie Pana!
+    a                                        G         a
+     On się nie kocha ani w mocy koni,
+   a                                          G        a
+     Ani w goleniach, ani w silnej dłoni;
+     a                                                  G       F
+     W sercach pokornych miłość ta rozlana;
+        C                 G  C         G
+     O, chwalcie Pana!
+
+Okrył niebiosa gęstwą ciemnej chmury,
+Na rozkaz Jego kropią deszcze z góry,
+Przez Niego trawą niwa jest ubrana;
+O, chwalcie Pana!
+On to wszelkiemu ciału pokarm dawa,
+Także robaczkom zgotowana strawa,
+I prośba kurcząt młodych wysłuchana;
+O, chwalcie Pana!
+
+     On się nie kocha ani w mocy koni…
+
+Chwalcież z weselem swego Stworzyciela,
+On pokój czyni, wiernych rozwesela,
+Radość zbawienia przezeń darowana;
+O, chwalcie Pana!
+Do Ciebie Chryste, modły zasyłamy;
+Niech łaska Twoja wiecznie mieszka z nami,
+Dla chwały Twego wielebnego miana;
+O, chwalcie Pana!
+
+     On się nie kocha ani w mocy koni…
+`},
+{ numer: "G190", tytul: "Jam Twą własnością", zrodlo: 'goldy', album: "Psalm 98 cz. I", rel: ["SP226"], tekst: `
+D                                    A             D
+Jam Twą własnością! Dzięki Ci Panie!
+G                      A
+O Zbawicielu przyjm to wyznanie:
+D                      A                     D
+Ja Cię miłuję, czczę Cię z radością,
+G              D
+Ciebie uwielbiam;
+A                    D
+Jam Twą własnością!
+
+O mój pasterzu, w Swoje ramiona
+Bierzesz owieczkę, tuląc do łona;
+Przeto do Ciebie śpiesząc z wdzięcznością,
+Wołam szczęśliwy:
+Jam Twą własnością!
+
+W Tobie, o Jezu, dobra mam wszelkie,
+Z Ciebie mi płynie szczęście to wielkie;
+Spocznę na łonie Twym z bezpiecznością
+W błogim pokoju:
+Jam Twą własnością!
+
+Nikt mnie ze świętych ksiąg nie wymaże,
+Nikt mi już innej drogi nie wskaże;
+Pod Twoim okiem żyć jest błogością,
+Umrzeć mi zyskiem;
+Jam Twą własnością!
+
+Póki na ziemi dajesz mieszkanie,
+Jam Twą własnością, Zbawco i Panie!
+Kiedyś zaś w niebie, odzian świętością,
+Wiecznie zaśpiewam:
+Jam Twą własnością!
+                                         Z francuskiego  Śpiewnik KE-A w PRL W-wa 1956
+`},
+{ numer: "G191", tytul: "Gdy spojrzę w Twe oczy", zrodlo: 'goldy', album: "Psalm 98 cz. I", tekst: `
+        a                                          F
+Gdy spojrzę w Twe oczy mój Panie,
+         G
+Gdy cudom napatrzę się Twym,
+a                                     F
+Dobywa się z piersi wyznanie,
+       G
+Żem człekiem jest grzesznym i złym.
+
+     Lecz proszę nie odchodź mnie Panie,
+     Choć widzę, żem grzeszny i zły,
+     Przede mną głębokie otchłanie,
+     Ulituj się, ratuj mię Ty!
+
+Przede mną jest wieczność daleka,
+Pode mną otwiera się grób,
+A we mnie sumienie dopieka,
+Ty wyjście ze zgrozy tej zrób!
+
+     Nie pójdę od Ciebie, jak żyję,
+      Choć palcem wskazuje mnie świat,
+     Ja łzami Twe stopy obmyję
+     I wszędzie odnajdę Twój ślad.
+
+Chcę Ciebie ukochać, mój Panie,
+Choć wiele miłości tej brak
+I skargą to moje wyznanie,
+Więc patrzę, gdzie łaski Twej znak.
+                                                             P.S.
+`},
+{ numer: "G192", tytul: "Bliżej do Zbawcy", zrodlo: 'goldy', album: "Psalm 98 cz. I", autor: "J.H.Clements / Tłum.A.Rymkiewicz", tekst: `
+a               F                          G
+Bliżej do Zbawcy pieśni ma,
+a              E                    a
+Bliżej do Niego lecieć masz,
+a              F                    G
+Ufam że ześle wiele łask
+a                 E                          a
+Nim Go zobaczę twarzą w twarz.
+
+                  C
+     Wciąż bliżej do Zbawcy,
+                   G
+      Wciąż czeka twój Pan,
+    a                           E
+     Bliżej do Tego co dźwigał krzyż,
+                 C
+     Wciąż bliżej do Zbawcy,
+                   G
+      Wciąż czeka twój Pan,
+     a          E            a
+     Bliżej do Jego ran.
+
+Bliżej do Zbawcy jeszcze dziś,
+Niech nas uśmiechem darzy Swym.
+Zanim rozbłyśnie wreszcie świt
+Pracuj śpiewając Bogu hymn.
+
+     Wciąż bliżej do Zbawcy…
+
+Bliżej do Zbawcy, bliżej wciąż,
+Bliżej, gdy życia zgaśnie blask,
+Będzie nam świecił wieczny dzień,
+Kiedy przygarnie w niebie nas.
+    Wciąż bliżej do Zbawcy…
+`},
+{ numer: "G193", tytul: "Pan nasz króluje", zrodlo: 'goldy', album: "Psalm 98 cz. I", tekst: `
+a                              G                a
+Pan nasz króluje, swych opatruje,
+a                           G             a
+Siedzi na tronie Pan na Syjonie.
+G                    a         G           a
+Jemu cześć dajcie, o wysławiajcie
+C           G      a       C            G        a
+Święte imię Jego z serca uprzejmego!
+
+Król ten najwyższy widzi i słyszy,
+Jak się kto rządzi; każdego sądzi;
+Według miłości w sprawiedliwości;
+Dobrym błogosławi, złym zaś koniec sprawi.
+
+W pokorze tego Boga naszego
+Wiernie słuchajmy, Jego wyznajmy,
+On chce zbawienia nie zatracenia,
+Tak od wieków czynił, w niczym się nie zmienił.
+
+Lud Swój wybawił, iż go wysławił.
+Z domu niewoli, z ciężkiej niedoli;
+Był miłościwy, długo cierpliwy,
+Kiedy karał złości, pełny był litości.
+
+Przetoż samego Boga naszego
+Czcząc, wywyższajmy, kornie wzywajmy.
+On nas miłuje, wszystko daruje,
+Czego nam potrzeba,przyjmie nas do nieba.
+                                                                                                          Jerzy Heczko
+`},
+{ numer: "G194", tytul: "Zbawienia z łaski", zrodlo: 'goldy', album: "Psalm 98 cz. I", rel: ["SP426"], autor: "L.Schneitt", tekst: `
+                    a
+Zbawienia z łaski mam dostąpić,-
+                       G                      a
+Czy wierzysz w to, o serce mów!
+a
+Dlaczego nie przestajesz wątpić,
+                        G                       a
+Gdy prawdą księga Bożych słów?
+                       C                       G
+Więc prawda to, nie żaden kłam:
+                          d                     a
+(:Bóg „z łaski” niebo otwarł nam:)
+                          d           E        a
+(:Bóg „z łaski” niebo otwarł nam:)    d E a
+
+Gdy „z łaski”, milcz o swej godności
+I nie wspominaj własnych cnót.
+Bóg ,co się ciałem stał z miłości,
+On drogą nam do nieba wrót.
+Przez śmierć zbawienie zjednał Pan,
+(:Więc „łaska” płynie z Jego ran:)
+
+To słowo „z łaski” dla sumienia
+Balsamem jest ,gdy serce twe
+Zapragnie grzechów odpuszczenia
+I z bólem wspomni winy swe.
+Któż zgłębi tajnie Bożych dróg,
+(:Że świat ten „z łaski” zbawia Bóg:)
+
+Tak słowa „z łaski” świat przetrwają,
+Jak wiecznie wiernym Pan Bóg Sam.
+Co słudzy Pańscy zalecają
+I co Bóg stwierdza w Piśmie nam,
+W czym wiary grunt na wieki tkwi,
+(: To „łaska” dla Baranka krwi:)
+
+Tak „z łaski mnie też strwożonemu
+Otwiera serce wielki Bóg,
+Gdy zbrakło sił mnie, zwątpiałemu
+Wśród walk życiowych, trosk i trwóg.
+I któż podporę trwalszą zna
+(: Nad „łaskę”, która wiecznie trwa!:)
+
+Snem błogim „z łaski” w Panu zasnę,
+Radości pełne serce me;
+Choć z trwogą grzech wspominam własny,
+Znam Tego, który zbawił mię.
+Więc, duszo, śpiewaj w każdy czas:
+(: Jedynie „łaska” zbawia nas.:)
+`},
+{ numer: "G195", tytul: "Z modłami, ze łzami", zrodlo: 'goldy', album: "Psalm 98 cz. I", tekst: `
+          a
+Z modłami, ze łzami wołamy do Pana;
+       G                                            a
+On prawy, na krwawy gotuje się sąd.
+a
+Nie będzie oddana przemocy tyrana
+        G                                       a
+Sług Pańskich drużyna; Pan w ręku ma rząd.
+          C
+Pan w boju ostoją i silną podporą,
+         G
+Z wiernymi na ziemi On strzeże Swych praw;
+    a
+Okaże się skoro, że Pańscy są górą.
+    G                                       a
+Tyś Boże, był z nami, nad nami się wsław!
+
+Mocarzu, Włodarzu zwyciężaj Sam wroga,
+Swe męże w oręże do walki Sam zbrój!
+Niech zgaśnie już sroga męczeńska pożoga;
+Sławimy Twe Imię, bo hufiec my Twój!
+
+Znękani, skalani wieloma grzechami,
+Co ciążąc i wiążąc, spychają nas w dół,
+Do Pana wołamy, by litość miał z nami,
+Przebaczył nam winy i z serca je zdjął.
+
+Pan cieszy, rozgrzeszy sumienie co mdleje,
+Związanym, skazanym da wolność od win;
+Wypełni nadzieję i szatę przywdzieje
+Weselną swych gości On Sam, Boży Syn.
+
+Wygrywać i śpiewać będziemy radośnie,
+Co rano już Panu będziemy, co dnia.
+I w Bożej tej wiośnie zwycięstwo urośnie;
+Krzyż naszym sztandarem, Pan siły nam da.
+                                                                                                                Z pieśni niderlandzkich. „Harfa Syjońska”  Cieszyn 1949
+`},
+{ numer: "G196", tytul: "Wesprzyj nas Panie", zrodlo: 'goldy', album: "Psalm 98 cz. I", tekst: `
+a                       F           G               a
+Wesprzyj nas Panie, bo my bez sił,
+F               C                     d                   E
+Moce ciemności chcą sprawę Twą zgnieść;
+a                  F         G               a
+Objaw się światu, coś jest i był,
+F                C                   d            E
+Objaw narodom Swą chwałę i cześć!
+
+Pomóż się modlić w tę czarną noc;
+Słowo modlitwy na wargach nam mrze.
+Czy jest daremna błagania moc?
+Nie daj nam zwątpić, ach pomóż, bo źle!
+
+Ukój nas Panie, Swe myśli zjaw,
+Bo nad Twym ludem panoszą się źli,
+Naród bezbożny szydzi z Twych praw,
+A wiernym serce drętwieje i drży.
+
+Odpuść nam, Panie! Wielki nasz grzech,
+Lecz Tyś jest Bogiem pociechy i łask;
+Na wargach wrogów niech zamrze śmiech,
+A szczerym rozświeć nadziei Swej brzask!
+
+Objaw się Panie, z niebieskich wyż,
+W sprawiedliwości narodom się zjaw!
+Tyś miłościwy, lecz krzywdy mścisz,
+Jeśli Twa wola, wyswobodź i zbaw!
+                                                                              P.S.
+`},
+{ numer: "G197", tytul: "Bądź pasterzem naszym", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP431"], autor: "J. Stransky", tekst: `
+ a                          C          E
+Bądz pasterzem naszym Panie,
+d                           E        a       E
+Stadem Twym pragniemy być;
+a                                  C         E
+Wiedz je przez świat, aż tam stanie,
+d                           E            a
+Gdzie ma z Tobą wiecznie żyć.
+           G
+Żadna owca stada Twego
+                  a
+Wpaść nie musi w zguby toń,
+                G
+Bowiem z boju je każdego
+               E
+Mocna Twa wyrywa dłoń.
+
+W kogo Jezu, jak nie w Ciebie mamy wierzyć, wszak Ty Sam,
+Opuściwszy tron Swój w niebie,Darowałeś Siebie nam.
+Pomoc Twa dla wszystkich wszędzieDana jest w ofierze tej,
+Więc i my w Twych wiernych rzędzieChcemy iść po drodze Twej.
+
+Chociaż Ciebie nie widzimy Dzisiaj jeszcze twarzą w twarz,
+Jednak imię Twe wielbimy,Że nam twarz Swą ujrzeć dasz,
+Gdy przed tronem Twym staniemy,A Ty Bogu oddasz nas.
+Spraw , niecz lepiej poznajemy, Żeśmy Twoi w każdy czas
+`},
+{ numer: "G198", tytul: "Brzmi radosna ta wieść", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP564"], tekst: `
+                a
+Brzmi radosna ta wieść,
+         d                 a
+Że cudowny kraj jest,
+      G                              a
+Opisany przez Biblię tu nam.
+             a
+W kraju tym nie ma łez,
+              d               a
+W kraju tym złego kres,
+   G                                 a
+A każdy szczęśliwy jest tam.
+                 C
+Tam gdzie cudny ten kraj,
+               d                 a
+Wiecznie kwitnie tam maj,
+  F                                 G
+A burzy nie dojdzie tam huk.
+   a
+Ulice tam są,
+       d            a
+Od złota się lśnią;
+              G                            a
+Słońcem jego Sam wieczny Bóg.
+
+Tam nie więdnie liść drzew,Miły wiatru tchnie wiew,
+Złoty owoc uśmiecha się nam;Cudne harfy dla nas
+W ziemi pełnej tych kras,A każdy szczęśliwy jest tam
+    Tam gdzie cudny ten kraj...
+
+Tam ojcowski nasz dom,Boże dzieci w nim są,
+Jezus życiem, radością jest Sam.Wiecznej wiosny tu wiew.
+Uwielbienia brzmi śpiew,A każdy szczęśliwy jest tam.
+    Tam gdzie cudny ten kraj...
+                                                                                                             F.A.F. White
+`},
+{ numer: "G199", tytul: "Chcę przy Tobie", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP433"], tekst: `
+                 a  E                a   E                  a   E                 a   E
+Chcę przy Tobie zostać, Panie, stanąć w rzędzie Twoich sług.
+              G                                                   E
+Nic mię odwieść nie jest w stanie od Twej prawdy, z Twoich dróg.
+Tyś jest życiem mego życia, Tyś krynicą moich sił;
+Jak latorośl, od powicia, w Ciebiem ja wszczepiony był.
+
+Czy gdzie indziej szczęścia więcej, niż u Ciebie znalazłbym,
+Który tyle mi tysięcy niesiesz darów w ręku Swym?
+Gdzie, jeżeli nie u Ciebie, mógłbym znalezć pociech zdrój,
+Coś na ziemi i na  niebie już tron ugruntował Swój?
+
+Gdzież takiego znajdę Pana, który tak się zajął mną,
+Że mnie wyrwał z rąk szatana Swoją własną, drogą krwią?
+Mam-li takiej to miłości nie położyć się do stóp?
+Nie zaprzysąc Jej wierności aż do śmierci, aż po grób?
+
+O ,przy Tobie pozostanę, Jezu, w szczęściu, w chwili prób;
+Z Tobą serce jest związane już na wieki, aż za grób.
+Twego tylko czekam słowa i wezwania z kraju mąk;
+Dusza odejść jest gotowa, która z Twoich żyła rąk.
+                                                                                                     K..J.F.Spitta
+`},
+{ numer: "G200", tytul: "Czekaj duszo moja", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["184", "SP375"], tekst: `
+e                      D           C              e
+ Czekaj duszo moja , w pokornej czci!
+e                         D      C        D       e
+Zbytnia żałość twoja, Pan pomoże ci!
+Wnet zniknie cień i nastanie dzień,
+Słńce znów zaświeci, tylko uwierz Weń!
+Z ucisków toni i z mnóstwa trwóg
+Pewnie cię obroni twój wierny Bóg.
+
+Czekaj duszo mija w pokornej czci!
+Zbytnia żałość twoja Pan pomoże ci!
+Większy jest Pan niż twej nędzy stan-
+-On ci dopomoże i wyleczy z ran.
+W wiecznej miłości wiele ci dróg
+wskaże do radości twój wierny Bóg.
+
+Czekaj duszo mija w pokornej czci!
+Zbytnia żałość twoja Pan pomoże ci!
+Skończy się bój i pielgrzymki znój;
+Wnet ustaną skargi,Pan lud przyjmie Swój.
+Gdy miną złości, gdy zniknie ból,
+Poczną się radości wieczystych pól..
+                                                                            J.F. Raeder
+`},
+{ numer: "G201", tytul: "Dziecino Boża", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP438"], autor: "nieznany", tekst: `
+           a         E       a E            d                      E
+Dziecino Boża ,cicho cierp, choć ścieżkę pokrył mrok,
+            a         E           a  E             d     E       a          G
+I Temu się z ufnością zwierz ,co zna tysiące dróg!
+                 C     G                C G         d                         E
+A gdy się chmur ulewnych czerń nad górski wzniesie grzbiet.
+                 a       E       a E           d         E          a
+Za Panem tylko ufnie krocz, a światło błyśnie wnet.
+
+O śmiało się na Ojca pierś, dziecino Boża rzuć,
+Wszak tyś własnością Jego jest, więc doń się ufnie zwróć!
+A choćby się nie wiedzieć jak przewlekła długa noc.
+Zwycięży przecie ranny blask, więc się nie pozwól zmóc!
+
+A gdy z ufnością poddasz się pod Jego święty wpływ,
+On towarzyszem będzie twym wśród cichych błogich niw!
+Więc ufaj Mu i cicho bądź, choć wszędzie nocne mgły,
+Na Wodza swego tylko patrz, a światło wzejdzie ci!
+`},
+{ numer: "G202", tytul: "Gdy nazbyt", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP442"], autor: "A. Tosio", tekst: `
+e  G   D
+Gdy nazbyt stromą zda tobie się droga, w trudzie pielgrzymki pot spływa ci z czoła.
+Tak ciężką walka, tak wielką jest trwoga, że nie wiesz czy twa słabość podoła,
+-Panu to powiedz ;twój Zbawiciel stoi pośród strudzonych, krzepi ich i koi.:/
+
+Panu to powiedz, gdy wkoło twej łodzi srożą się wichry i piętrzą się fale,
+Kiedy cię własne twe ramię zawodzi, próżne wysiłki daremne twe żale,
+Wśród fal spienionych twój Zbawiciel stoi, burzę ucisza i twą trwogę koi.:/
+
+Gdy cierpisz nad tym żeś skuty w łańcuchy grzechu twojego i twojej niemocy,
+Ześ na głos Zbawcy swojego tak głuchy i zamiast światła obierasz cień nocy,
+-Panu to powiedz; spójrz , pod krzyżem stoi Ten, co cię zbawi, twe cierpienia koi.:/
+
+Panu to powiedz, żeś duchem ubogi, gdy się z Nim modlić, gdy czuwać z Nim trzeba;
+Ze mało łakniesz wśród ciężkiej swej drogi manny niebieskiej i żywota chleba.
+Patrz tam w ogrójcu twój Zbawiciel stoi, dla ciebie walczy i twój smutek koi.:/
+
+Kiedyś wśród walki pozostał samotny, kiedy najbliżsi już cię opuścili,
+Gdfy dzielisz Zbawcy los ciężki, sromotny, boś tak opuszczon, jak On w śmierci chwili,
+-Panu to powiedz; Ten w pobliżu stoi, co łzy twe liczy i twój smutek koi.:/
+`},
+{ numer: "G203", tytul: "Jako gołębica", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP380"], autor: "nieznany", tekst: `
+A          E        A         D                               E    A
+Jako gołębica chyża, kiedy burzy grom się zbliża,
+D                 E              A
+Kryje się w szczeliny skał.
+Tak mój pragnie duch stroskany w Jezusowe skryć się rany,
+/Aby pokój trwały miał/
+
+Gdy cierpienia na mnie spadną, w duszę sięobawy wkradną,
+Któż schronienie dla mnie ma?
+W Tobie jednym, Chryste Panie ,składam całe swe ufanie,
+/Bo Twa śmierć mi żywot da/
+
+We dnie w nocy w każdej porze duch mój szuka Cię w pokorze,
+Skało moja, Panie mój,
+Gdyż, o Jezu, Twe cierpienie, to ma chluba pocieszenie,
+/Mą ochroną krzyż jest Twój/
+`},
+{ numer: "G204", tytul: "Jezu Zbawco", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP391"], tekst: `
+          a          d          a        d             a         F          G
+Jezu, Zbawco  mojej duszy, do Swej pierśi przytul mnie,
+           a          d            a         d         a             G       a
+Coraz głośniej   wody szumią, burze bardziej srożą się.
+     Chroń nas pośród burz żywota ,póki trwa pielgrzymki trud,
+     I do pewnej wiedź przystani w łasce swej  Twój wierny lud.
+
+           a       G     C      d          a         G         C       G
+O, jak błogo ufać Tobie, ja się już na Ciebie zdam,
+           a        G           C        d              a        G           a
+Błogo Ciebie ujrzeć w górze, być przy Tobie wiecznie tam.
+
+Nie mam innej tu ucieczki, Tyś opoką wiary mej;
+Nie pozostaw mnie samego, od przygody chroń mnie złej.
+
+     A gdy Tobie ufam Panie, nie przemoże mnie już wróg,
+     Bo ja w cieniu skrzydeł Twoich spocznę cicho u Twych nóg.
+
+O, jak błogo ufać Tobie,...
+W Tobie łaska, odkupienie, poświęcenia zdroje są
+Niech zbawienie na mnie spływa, weź mnie czystym w radość Swą.
+
+     Źródłem Tyś wiecznego życia, źródłem nowych, wiecznych sił;
+     Nigdy pragnąć ten nie będzie, kto ze źródła tego pił.
+
+O, jak błogo ufać Tobie,...
+                                                                                                                                     Ch. Wesley
+`},
+{ numer: "G205", tytul: "Najlepszy z wszystkich", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP401"], autor: "B. Schmolke", tekst: `
+e                 D                             C                          D                 e        D C D
+Najlepszy z wszystkich przyjacieli jest w niebie tu ich mało mam.
+e                       D                 C                  D                    e       D C D
+Swiat mej szczerości nie podzieli, obłudę jego zdawna znam,
+         e                                 D     C                    D                 e       D C D
+Lecz Jezus mi z szczerości znan, najlepszym przyjacielem Pan!
+
+Wiat jest podobny chwiejnej trzcinie-mój Jezus to opoka ma.
+Choć wszystka ma nadzieja zginie, On zawsze przy mnie wiernie trwa;
+Prowadzi mnie na jasny łan.Najlepszym przyjacielem Pan!
+
+Swiat temu miłość swą sprzedaje , z którego ciągnąć może zysk,
+A przyjażń jego wnet ustaje, ilekroć zgasnie szczęścia błysk.
+Niech świata zaszczyt pryśnie zwian; Najlepszym przyjacielem Pan!
+
+Sam dał się ukrzyżować i przelał za mnie własną krew;
+W ucisku gotów mię ratować, On już prebłagał Ojca gniew.
+Me szczęśćie płynie z Jego ran;Najlepszym przyjacielem Pan!
+
+Przyjaciel ten mi serce daje, więc On jest mój a Jegom ja!
+Tak wiernie zawsze mię miłuje, do mego ostatniego dnia.
+Ach ,czy to nie jest błogi stan? Najlepszym przyjacielem Pan!
+`},
+{ numer: "G206", tytul: "O wstań", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP525"], autor: "M. Brasch", tekst: `
+     a                                                                                          E
+O, wstań już!Twa senność niech zniknie, uchodzi i znika już noc;
+                                                                                                        a
+O, wstań już!Patrz, Król nasz jest blisko, już zorzy porannej lśni moc;
+                                                                                            d
+O, wstań już i spojrzyj na drogę, po której tu Pan wiedzie nas,
+                                                a                  E                                          a
+Wszak stać się zwycięzcą tak błogo; Król idzie wprzód, pójdź z nami wraz!
+
+Do Swego nas dzieła powołał, więc wszystkie swe siły Mu złóż!
+Lecz czuwaj, byś w ręku miecz trzymał, bo wieczny nasz wróg stoi tuż!
+Ocućmy się stańmy do boju, niech własny nie zwodzi zysk nas,
+Podnieśmy swe czoła w pokoju, wnet olśni królewski nas blask.
+
+O, wstań już!Niech świat cię nie łudzi, co on czyni jest zgubą twą,
+Więc czuwajwciąż, bo chce zwieść ciebie, wszak cel twój nad ziemią jest tą.
+Zapragnij wieść życie z Jezusem, z radością je złóż mu pod krzyż,
+I serce twe oddaj skalane, a On powiedzie cię wzwyż.
+`},
+{ numer: "G207", tytul: "Owieczką jam Jezusa", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP593"], autor: "nieznany", tekst: `
+E                     A           H                   E
+Owieczką jam Jezusa, On dobry pasterz mój,
+                         A              H                 E
+uwielbia Go ma dusza, bo dał mi żywot Swój,
+                                  A              H                  E
+On za mnie niósł cierpienie, na krzyżu srogą śmierć,
+                                   A
+Swej przelał krwi strumienie,
+    H                             E
+By dług mych grzechów znieść  ,
+    A               H             E
+by dług mych grzechów znieść.
+
+Owieczką jam Jezusa, On dobry pasterz mój,
+ moc grzechu mnie nie trwoży, bo w Nim mam życia zdrój.
+Oczyścił mię z wszystkiego przez moc Swej świętej krwi,
+Bym wolny tu od złego,
+Otworzył prawdzie drzwi:/
+
+Owieczką jam Jezusa, On dobry pasterz mój,
+Na znak przymierza Swego, nim śmierci poniósł znój,
+Chleb , wino błogosławił, wziął je i uczniom dał,
+Tak śmierć im Swą obiawił,
+Że w niej ich życia dział:/
+
+Owieczką jam Jezusa, On dobry pasterz mój,
+W Nim dusza choć strwożona, ma odpoczynek swój.
+On duszę mą napawa Miłości winem Swym,
+Chleb żywy jej podawa
+I wiedzie w świecie złym:/
+
+Owieczką jam Jezusa, On dobry pasterz mój,
+W Nim mam ja pokrzepienie i żywej wody zdrój.
+Na pasze wciąż zielone, na żyzne błonia Sam
+Prowadzi moją duszę,
+Da wieczny pokój tam:/
+`},
+{ numer: "G208", tytul: "Spojrzeniem przenikaj mnie Swym", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP286"], autor: "S. Stock", tekst: `
+  e                   H7             e       H7  e               H7        G
+Spojrzeniem przenikaj mnie Swym,Wybadaj mą duszę i zważ!
+      a                       D                 G
+Że próżna i lekka to wiem, więc kornie się zbliżam,
+   a                                      D            H7      e       H7
+Pokornie się zbliżam przed Twą świętą twarz.
+
+Cóż marny obchodzi mnie świat? Wszak nie da pokoju ni krzty;
+O, wyżej prowadzi mój ślad, mój klejnot najdroższy,
+Mój klejnot najmilszy, mój Jezu- toś Ty!
+
+Co sercu najmilsze, toć dam, ma własność na ziemi jest Twą!
+Czy za nią uganiać się mam? Tyś Sam, Panie Jezu,
+Tyś Sam, Panie Jezu, własnością jest mą.
+
+W tej wierze chcę Ciebie się jąć, żeś odiął i zgładził mój grzech
+I serce złe raczył mi wziąć, boś Panie łaskawy,
+Obrońco wszechmocny, ratunkiem jest wszech!
+
+Cześć Tobie ,o Jezu mój, cześć, Ty jesteś krynicą mych sił,
+Sam trzymać mnie raczysz i wieść, Ty możesz ratować
+I chcesz mię ratować, jam z Tobą się zżył!
+`},
+{ numer: "G209", tytul: "Tak wkrótce", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP558"], autor: "K. Brózda", tekst: `
+a                                                                  G                      a
+Tak, wkrótce, wkrótce przyjdzie dzień chwał pełen i radosnych pień.
+                                                     G                              a
+Ten który był za Zbawcę dan, wnet przyjdzie jako Pan.
+    Czuwajcie ,wszyscy wierni wciąż i stańcie wraz jak jeden mąż!
+     By w bratniej wciąz miłości trwać i odpór diabłu dać.
+Gdy Boża miłość będzie w nas, zwycięsko przejdziem w każdy czas,
+ I witać Pana możem iść, Choć przyszedłby już dziś.
+C                           G                      d                               a
+On przyjdzie jako królów Król, wnet zniknie wszelki trud i ból,
+C                 G                               d             E       a
+O, alleluja!-śpiew mój brzmi, bo blisko są te dni.
+
+Kto zło zwycięży i wśród mąk, koronę przyjmie z Pańskich rąk.
+Królować będzie  z Panem on i wielbić łaski tron.
+     O ,ludu Pański, w wierze stój, by przejść zwycięsko poprzez bój;
+     W moc Bożą całkiem uzbrój się, by móc pieśń śpiewać tę:
+
+Cześć, chwała Barankowi wciąż, że w Jego krwi zbawienie dusz,
+To Laska,która chwałą lśni,-o, blisko są te dni!
+
+On przyjdzie jako królów Król, wnet zniknie wszelki trud i ból,
+O, alleluja!-śpiew mój brzmi, bo blisko są te dni.
+`},
+{ numer: "G210", tytul: "Tyś ucieczką moją", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP364"], tekst: `
+e                                            D
+Tyś ucieczką moją, Panie! Tego nie powstydzę się.
+C                                                 H7
+Tyś jest mocą Swoją w stanie chronić od przygody mię.
+e                                            D
+Przeto ufność swą położę w łasce i litości Twej;
+C                                                      H7                           e
+Ty mnie wesprzesz dobry Boże, pośród trosk i doli złej.
+
+Od grzeszników mnie obronisz i od nieprzyjaciół mych,
+Od ich złości mię ochronisz i od zdradnych sideł ich.
+Niech nie mówią, żeś porzucił wiernych Swych na pastwę im;
+Obyś umysł ich odwrócił od służenia żądzom złym!
+
+Będą wówczas zawstydzeni, hańba dotknie duszy ich
+I odstąpią zniewoleniod zamiarów niecnych swych.
+W Tobie szukam swej obrony, bo ja nic nie zdołam sam,
+W Tobie tylko z każdej strony pomoc i osłonę mam.
+
+Boże mocny, Boże cudów, Przenajświętszy Ojcze nasz,
+Co dla szczęścia wszystkich ludów dobroć, moc i łaskę masz,
+Który widzisz serca drgnienie i najskrytsze myśli znasz,
+Racz wysłuchać me westchnienie, Przenajświętszy Ojcze nasz!
+                                                                                                                  Spleszyński
+`},
+{ numer: "G211", tytul: "Ułaskawienia dostąpiłem", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP249"], autor: "P. Hiller", tekst: `
+G               C                  G         D                                 G
+Ułaskawienia dostąpiłem, któregom nie był godzien ja.
+G                        C            G    e             C               D            G
+Czym w pysze swojej pogardziłem,    to uczyniła łaska Twa.
+C                D                      G  e      C               D                     D
+Że dziś szczęśliwe serce me       wysławia miłosierdzie Twe
+C                 D                    G
+ wysławia miłosierdzie Twe
+
+Grzechami wszak nie zasłużyłem na łaskę ,lecz na Boży gniew,
+A mimo to jej dostąpiłem przez Chrystusową świętą krew.
+Więc któż mi dziś zbawienie śle? /: nikt, tylko miłosierdzie Twe:/
+
+To głosząc światu, nie przestaje pokornych hołdów Bogu nieść,
+I łaski Jego moc wyznaję, jako najgłębszą wiary treść.
+Radości pełen korzę się /: i wielbię miłosierdzie Twe:/
+
+Nikt z niego już mnie nie wyzuje, bo ono wiary mojej rdzeń,
+I na nim modły me gruntuje, i ono treścią moich pień.
+Więc w smutku tę pociechę mam, /:że Boże miłosierdzie znam:/
+`},
+{ numer: "G212", tytul: "Za Jezusem pójdę", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["178", "SP471"], tekst: `
+     e                       a           D                   e                     a            D
+Za Jezusem pójdę w życia drogę,tylko w Nim radości dział mi dan,
+               e                      a            D                          e                   a       D
+Tylko w Nim cel dążeń znależć mogę, w dom mój radość wnosi tylko Pan.
+            G         D         e                       a                          D
+Lasem polem i doliną ciemną, pójdę, kiedy ujmie moją dłoń;
+           G                       D            e                a                               D
+Gdyby Pan mój nie był zawsze ze mną, nie trafiłbym na ojczystą błoń.
+
+On mnie strzeże gdy się do snu kładę, rano On rozprasza chmury trwóg.
+Na bezdrożach zbawczą daje radę, On mię cieszy wśród ciernistych dróg.
+
+Lasem polem i doliną ciemną,....
+
+Tylko w Nim chcę w życiu mym obcować, On mym życiem, w Nim swą radość mam.
+Jego łaska raczy mnie zachować, Jemu ciało, duszę chętnie dam.
+
+Lasem polem i doliną ciemną,....
+
+Gdy się kiedyś życia dzień nachyli, Jezus w Ojca mię wprowadzi dom,
+Odziedziczę niebo ja w tej chwili, będzie koniec troskom ,koniec łzom.
+
+Lasem polem i doliną ciemną...,
+                                                                                                                                     J.P. Schuck
+`},
+{ numer: "G213", tytul: "Znam imię", zrodlo: 'goldy', album: "Tyś ucieczką moją", rel: ["SP319"], tekst: `
+                     C                F                C
+Znam imię nad imiona największe w świecie tym;
+                     G                                    C
+Zeń błogość niezgłębiona i pokój w sercu mym.
+ F          C                             F              C
+To imię światla blaski na drogę życia śle;
+                   G                                 C
+Bóg zdroje świętej łaski na ziemię zlał przez nie.
+F           C       F            C                                 G                                C
+To imię Jezus na wieki trwa, w nim moja dusza zdrój szczęścia ma;
+F          C         F  C                           G                                   C
+To imię Jezus, Jezus, wspaniałe imię Jezus! Tak cudnie w sercu gra.
+F                C...
+W imieniu tym zbawienie dla wszystkich dane dusz,
+A słodkie jego brzmienie ucisza wichry burz;
+Z nim nowa wchodzi wiosna, gdzie serca dręczył grzech,
+Wdzięczności pieśń radosna dlań z ust wypływa wszech.
+To imię Jezus...
+Twór wszelki niechaj głosi Imienia tego treść;
+Niech mocny hymn się wznosi, by oddać jemu cześć!
+Bo choćby wszechświat cały wciąż nowym pieniem brzmiał,
+Nie odda dosyć chwałyza to co w nim Bóg dał.
+To imię Jezus....                                                                          J. Kajfosz
+`},
+{ numer: "G214", tytul: "Co Bóg ci obiecał", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP371"], autor: "J. Paul", tekst: `
+    Co Bóg ci obiecał, na pewno też da,             e  D  e
+    Co rzekł nie ulegnie już zmianie.                  e  H7
+    Choć rzeczą tak trudną to często się zda,      e  D  e
+    Bóg wierny Swym słowom zostanie.            G H7 e
+
+ref.   O, nie wątp więc nigdy, z ufnością doń śpiesz
+					         Tu szkodzi niewiara i chwianie !
+         Usłuchaj i wierz, Za słowo Go bierz,
+		         On wierny swym słowom zostanie.
+
+2. Świat wierzy w znikomość, miłuje swą złość,
+    Na blasku on czczym poprzestanie
+    Zaś Pan w obiecaną wprowadzi cię włość,
+    On wierny Swym słowom zostanie.
+
+ref.   O, nie wątp więc nigdy…
+
+3. O, Bóg nie zawiedzie, choć runie i świat !
+    Jak błogo gdy w nim masz ufanie !
+    On słyszy twe prośby, pomoże ci rad;
+    On wierny Swym słowom zostanie.
+
+ref.   O, nie wątp więc nigdy…
+
+4. Wnet dojdziesz do celu, ukończysz swój bieg;
+    Pan da ci u siebie mieszkanie
+    I w szatę oblecze cię bielszą niż śnieg –
+    - On wierny Swym słowom zostanie !
+
+ref.   O, nie wątp więc nigdy…
+`},
+{ numer: "G215", tytul: "Gdy się zakończą cierpienia i łzy", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["134", "SP568"], tekst: `
+ Gdy się zakończą cierpienia i łzy,                    a E
+ Gdy Pan niebieskie otworzy mi drzwi             E a
+ Wtedy Zbawiciel i On tyko Sam                      a E
+  Będzie przedmiotem radości mej tam.            E a
+
+ ref.: Będzie to dzień, weselnych pień,                  a E
+      Będzie to dzień, weselnych pień                  E a
+      Gdy Jezus nasz Swą objawi nam twarz,       d a
+      Gdy Jezus nasz Swą objawi nam twarz        E
+
+2. Gdy łaska która zakryła mój grzech
+ Tam do ojczystych wprowadzi mnie strzech
+ Wtedy Zbawiciel i On tyko sam
+		  Będzie najmilszym przybytkiem mi tam
+
+ref.: Będzie to dzień…
+
+3. Kiedy niebieska otoczy mnie błoń
+ Miłych przyjaciół uścisnę ja dłoń
+ A jednak Jezus i On tylko sam
+ Będzie kochaniem najmilszym mi tam
+
+ref.: Będzie to dzień…
+                                          Ch. H. Gabriel
+`},
+{ numer: "G216", tytul: "Gdy u boku Zbawca mój", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["108", "SP381"], tekst: `
+		 Gdy u boku Zbawca mój                      e
+/nie potknę się/ ×3                              a / H7/e
+ W Nim mam moc i światła zdrój         e
+       /On wesprze mnie/ ×3                        a/H7/e
+
+ ref.:  Jezus jest dziś i każdy dzień           G a
+       	   Droższy nad cały świat mi ten;       H7  e
+          Odkąd Jego głos ja znam,               e
+          W Nim mój skarb mam,                 a
+   W Nim mój skarb mam,                 H7
+   W Nim mój skarb.                             e
+
+		2. Gdy na stromej ścieżce sam,
+    	/Strudzony już/ ×3
+    W Nim ja pomoc, radę mam,
+			    	 On /drogą mi wciąż/ ×3
+
+ref.:  Jezus jest dziś i każdy dzień …
+
+3. Choć skorupą jestem ja
+   	/I nie wart nic/ ×3
+    serce moje błogość ma
+    	/Z przecudnych lic/ ×3
+  ref.:  Jezus jest dziś i każdy dzień…
+
+4. Głos zbawionych w niebie dusz
+   	/tak cudnie brzmi/×3
+    Ale głos Jezusa już
+    	/nad wszystko mi/×3                        J. Oatman
+`},
+{ numer: "G217", tytul: "Nie mogę i nie chcę", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["176", "SP275"], autor: "J. Meyer", tekst: `
+aE
+ Nie mogę i nie chcę żyć samemu sobie
+ Me serce pyszne, pełne złudnych mar.
+ Oddaję się Jezusie cały Tobie!
+ Przyjmij serca skruszonego, biedny dar.
+
+2. Ach, długo, tak długo, serce się wzbraniało,
+ Dziś już stanowczy zamiar mój, Ty wiesz!
+ Poświęcam Ci me serce, duszę całą,
+ Me życie, moją miłość, wszystko, wszystko bierz!
+
+3. Ja wierzę, że się do mnie w łasce skłonisz,
+ Choć takiej łaski ja nie jestem wart,
+ Że jeszcze większe cuda mi odsłonisz
+ I zmażesz wszystek brud z mojego, życia kart.
+
+4. Chcę podług Twojej woli, pędzić życie,
+ Jak dziecię Tobie chcę, posłusznym być
+ Ty tylko zawsze serce me obficie,
+ Żywota siłą Swą i Swoim słowem syć.
+
+5. Ty możesz mię, i ty chcesz zachować, Panie,
+ Chcę Ciebie, tylko Ciebie wiecznie mieć.
+ Niech moja miłość nigdy nie ustanie,
+		     Pogłębiaj tylko ją i moje życie święć.
+`},
+{ numer: "G218", tytul: "Znam kraj", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP808"], tekst: `
+  Znam kraj gdzie radość wiecznie trwa         a E
+  Gdzie jest nieznany ból i łza                        E a
+  Gdzie wiecznie lśni Chrystusa moc             a E
+		  Jak jasny dzień - tam mija noc.                    E a
+
+   ref.: O kraju mój, o kraju mój                     d a
+   	    Wnet skończę ziemski życia bój          E  a
+  	    O kraju szczęścia złotych zórz            d  a
+   	    Ja tęsknię już, ja tęsknię już               E  a
+
+		2.  Tam mnie wprowadzi Zbawca Sam
+ Do kryształowych wiecznych bram,
+ Pokaże mi wszechświata krąg
+ To wielkie dzieło Swoich rąk
+
+		3.  Tam kwiaty sieją balsam swój
+ wesoło dzwoni ptasząt rój
+ Tam płynie wieczny życia zdrój
+ Za tobą tęsknię kraju mój
+
+		4.  Radosne hymny wokół brzmią
+ Oblicza wiernych szczęściem lśnią
+ A chór aniołów śpiewa pieśń
+ Na chwałę Zbawcy Jego cześć
+
+                                    Edgar Page
+`},
+{ numer: "G219", tytul: "Po bezbrzeżnym oceanie", zrodlo: 'goldy', album: "Uliczne cz. I i II", autor: "nn.", tekst: `
+ Po bezbrzeżnym oceanie                          e
+ My do domu płyńmy wraz,                      a
+ Cudne już słyszymy granie,                     e
+ Bo tam oczekują nas.                               C7 H7
+
+ref.: My się nie lękamy gromu                  e
+Wkrótce już będziemy w domu,       a
+Po bezbrzeżnym oceanie                   e
+my do domu płyńmy wraz.                C7 H7
+Cudne już słyszymy granie,               C7 H7
+Bo tam oczekują nas.                          e H7 e
+
+2. Wszak miliony już dotarły,
+     Do ojczystych niebios bram,
+     Lecz dla wszystkich żeglujących
+ Wolne miejsce będzie tam.
+
+ref.:  My się nie lękamy gromu……
+
+3. Gdy kotwicę zarzucimy
+ Zaśpiewamy : troskom kres!
+		 Cudne miasto wnet ujrzymy,
+ Tam nie będzie smutku, łez.
+
+ref.:  My się nie lękamy gromu……
+`},
+{ numer: "G220", tytul: "Weźmij, Jezu, życie me", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP215"], tekst: `
+Weźmij, Jezu, życie me,                     a  E
+W ręce Twe oddaję je!                        E  a
+/Wszystkie chwile, wszystkie dni       d a
+Niechaj służą Twojej czci./ ×2                E a
+
+2. Oto ręce moje masz,
+Gdzie Ci służyć mogę, wskaż!
+/Oby nogi moje szły
+Tam, gdzieś mi przykazał Ty./ ×2
+
+3. Weź mój głos i uczyć chciej
+Mówić, śpiewać ku czci Twej;
+/Weź, o Panie, wargi me,
+Racz Swe słowa włożyć w nie!/ ×2
+
+4. Moją majętnością chciej
+Podług woli rządzić Swej,
+/Weź me siły, rozum mój,
+Bom ja, Mistrzu, cały Twój!/ ×2
+
+5. Moją wolą, Panie, rządź,
+ Racz w nią Ducha Swego tchnąć;
+/Weź me serce, Panie, weź
+I już tu w nim tron Swój wznieś!/ ×2
+
+6. Wszystko to, coś Ty dał mi,
+Bez zastrzeżeń oddam Ci,
+/Niech Ci żywot służy mój,
+Bom ja, Panie, cały Twój/×2
+                                                   F. R. Havergal
+`},
+{ numer: "G221", tytul: "Z Panem dnia każdego", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP369"], autor: "nn", tekst: `
+(eDCH7 eDcH7)
+			 eH7…...
+			 Z Panem dnia każdego chodź
+   Jako dziecię ufaj Jemu,
+   Miejsce Panu zrób świętemu,
+		   Własny rozum, siłę rzuć !
+
+ref.:  /Z Panem chodząc, każdy dzień,
+         	   Czerpiesz zawsze życie Zeń./ ×4
+
+2.  Z Panem dnia każdego chodź !
+   Wszak ci dojdą z pośród wielu,
+   Których wodzem Pan, do celu,
+   Przeto własne drogi rzuć !
+
+ref.:   Z Panem chodząc, każdy dzień…×4
+
+3.  Każdy dzień chodź tylko z Nim
+   Gdy we wszystkim Doń się zwrócisz,
+   Ducha życiem nie zasmucisz,
+   Prawda, światłość tylko w Nim.
+
+ref.:   Z Panem chodząc, każdy dzień…×4
+`},
+{ numer: "G222", tytul: "Za ojczyzną zatęskniła", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP589"], tekst: `
+ Za ojczyzną zatęskniła,                   e a
+ Spracowana dusza ma.                    e H7
+		 Tam mnie czeka cisza miła,            e a
+ Radość tam bez końca trwa.            e H7 e
+
+ref.: Z obcych krajów do ojczystych
+    Do ojczyzny spieszyć chcę
+    Gdzie w promieniach gwiazd złocistych
+    Bramy niebios błyszcza się
+
+2. W mej ojczyźnie, pokój wieczny,
+ Pokój którym gardzi świat.
+ Nawet Seraf go słoneczny,
+ W hymnach swoich wielbi rad.
+
+ref.: Z obcych krajów do ojczystych…
+
+3. W tej ojczyźnie, radość czysta,
+ Nikt nie może zgłębić jej.
+ Bez cierpienia, wiekuista
+ Tak jak wieczny dawca jej.
+
+ref.: Z obcych krajów do ojczystych…
+
+                                                                                  R. F. Magenau
+`},
+{ numer: "G223", tytul: "O, wróć, o, wróć!", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP161"], autor: "J. Paul", tekst: `
+1. O, wróć, o, wróć!                       e
+Wróć do domu z swych dróg!        a  e
+Zbiegłeś precz, w obcy kraj,          a  e
+Zwiędnął ci szczęścia maj.            H7
+O, wróć, o, wróć!
+Jeszcze czeka cię Pan;
+Niech w pokorze już raz
+Serca skruszy się głaz.
+
+Ref. / Do domu Ojca wróć,
+Zgubione dziecię, wróć!
+Wróć już, do domu wróć!  /2x
+
+2. O, wróć, o, wróć!
+Porzuć straszny ten kraj,
+Gdzie w ciemności wróg zły
+W serce jad sączy ci!
+O, wróć, o, wróć!
+Ojciec przyjmie cię rad.
+Mile woła On cię,
+Przebaczenie dać chce.
+
+Ref. Do domu Ojca wróć...
+`},
+{ numer: "G224", tytul: "Czy znasz to imię", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP104"], autor: "nn", tekst: `
+1.  Czy znasz to imię, w którym jest zbawienie,             e H7
+     Dane nam przez Bożą moc?                                       H7 e
+     Tchnie ziemia, morze cudnym tym pragnieniem       e H7
+     Wielbić je i w dzień i w noc.                                      H7 e
+
+     ref.: Imię Jezus, cudne imię Jezus!                       G D
+          Czyż kto zacniejsze nad nie zna?                 D  e
+         Wszak nad imiona wszystkie imię Jezus       G D
+          Głośnym echem w niebie gra.                     D H7 e
+
+2. To imię Jezus zawsze jasno świeci
+W pośród nocy, bólów, bied.
+Wciąż tli nadziei promyk Bożych dzieci,
+W nim odwagę wzmocnisz wnet.
+      ref.: Imię Jezus, cudne imię Jezus!
+
+3. Gdy się złamane serce w nim zanurzy,
+Znajdzie tam cudowny lek,
+Choć głębią miota orkan strasznej burzy,
+Pan uciszy wichru jęk.
+        ref.: Imię Jezus, cudne imię Jezus!
+
+4. Gdy przyjdzie czas, imiona sławne zgasną,
+Imię Jezus będzie żyć;
+Jak purpurowy odblask zorzy jasnej
+Będzie we wieczności lśnić.
+            ref.: Imię Jezus, cudne imię Jezus!
+`},
+{ numer: "G225", tytul: "Kto przezwycięży", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP521"], tekst: `
+eDe……
+1.Kto przezwycięży, ten pożywał będzie z zieleniejących wiecznie rajskich drzew; Tam koniec śmierci, koniec ziemskiej biedzie, Tam wyzwolony wzniesie chwały śpiew.
+e                                                     D                  H7               (e)
+/ Pan da mu z nieba żywota chleba i czego trzeba by radość miał / 2x
+
+2. Kto przezwycięży, nie ugodzi tego, ni wtóra śmierć, ni plaga z Pańskich czasz; Pan wzbudzi nowe pienia w duszy jego,
+Gdy da oglądać Świętą swoją twarz.
+/ Po mężnym boju, rany się zgoją, wzniesie w pokoju dziękczynienia hymn. / 2x
+
+3. Kto przezwycięży, kto przy Słowie stanie do końca życia, temu zawierzy Pan nad poganami, zwierzchność, panowanie,
+Ich wodzem i pasterzem będzie zwan.
+/ Wtedy skruszeni, upokorzeni z grzechowych cieni dadzą się wieść. / 2x
+
+4. Kto przezwycięży wdzieje, szaty białe, Pan nie wymaże go z żywota ksiąg; Co On zapisał, pozostanie stałe, i co On posiadł już nie puści z rąk.
+/ U niebios tronu Pan mu koroną, skroń uwielbioną ozdobić chce. / 2x
+
+5. Kto przezwycięży, stanie się filarem, w Bożym kościele stojąc nocą, dniem. Będzie nań imię Boga napisane, Imię nowego też Jeruzalem.
+/Pana też Imię nowe on przyjmie, w górnej krainie od Niego tam. / 2x
+
+6. Ach, pomóż Panie, pomóż do zwycięstwa, przyjdź rychło z mocą, rozpędź wrogów rój! Tu szatan, ciało, świat i wrogie księstwa – przewyższa siły me ten straszny bój.
+/ Mój duch Ci w górze w niebieskim chórze zwycięstwa, chwały zanuci psalm / 2x
+
+                                                                                    F. B Sinold
+`},
+{ numer: "G226", tytul: "Przyjdź Panie Jezu", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP553"], tekst: `
+a G
+
+1. Tak długo, Panie, czeka Cię
+    Już Twa oblubienica;
+    O, kiedyż przyjdziesz, kiedy jej
+    Rozjaśnisz tęskne lica?
+  {Swą obecnością pokrzep nas!
+    Ach, kiedyż przyjdzie błogi czas?} 2 x
+   [Przyjdź rychło, Panie Jezu! ]x8
+		2. Obecnyś wprawdzie jest i dziś, Codziennie między nami          I pokrzepienie z Twoich słów, I pokój odbieramy;
+		    {My byśmy jednak, Panie nasz,
+    Oglądać Twą pragnęli twarz;}2x
+    [ Przyjdź rychło, Panie Jezu! ]x8
+ 3. Daj czujność nam i przy nas bądź,
+    Abyśmy nie posnęli,
+    Do naszych olej wlany lamp
+     Niech płonie w jasnej bieli.
+    { Przy głosie archanielskich trąb
+    Po Swą wybraną z nieba zstąp} 2 x
+    [Przyjdź rychło, Panie Jezu! ] x8
+4. Więc tęsknie i radośnie drżym,
+     Ubrani w szaty Twoje;
+     Czekamy, aż wprowadzisz nas
+     W weselne Swe pokoje.
+     {Radośnie patrzym w górę wprost,
+      Wciąż głośniej się wyrywa z ust:} 2x
+     [ Przyjdź rychło, Panie Jezu! ]x8                      D. Rappard
+`},
+{ numer: "G227", tytul: "Zaśpiewaj Bogu serce me", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP744"], autor: "nn", tekst: `
+Zaśpiewaj Bogu serce me                      e a
+Pieśń uwielbienia, czci:                         H7 e
+O Jego łasce świadczyć śmiem,             a e
+Pan grzech przebaczył mi!                     H7
+Ref. Jezusa krew oczyszcza mnie 2x      e H7…..
+      Odnawia życie me.                           a Gis G
+      Nowym już, nowym już!                   Fis H7
+2. Jak smutną była dusza ma,
+    Gdy grzech obciążał ją,
+    A teraz pieśń w mym sercu gra:
+    Obmyty jestem krwią!
+Ref. Jezusa krew oczyszcza mnie…
+
+3. Tak bardzo miłowałem świat:
+    Dostojność, sławę, cześć;
+    Dziś kroczę już za zbawcą w ślad,
+    Chcę życie święte wieść.
+Ref. Jezusa krew oczyszcza mnie
+`},
+{ numer: "G228", tytul: "O, zaśpiewaj ty z radości", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP116"], tekst: `
+           e
+1. O, zaśpiewaj ty z radości, Jezus poniósł twe słabości.
+                 H7                                                  e               H7
+Patrz, jak cały krwią On broczył, Niech łzy wdzięczne leją
+e
+oczy! On za ciebie oddał życie, Byś w Nim żywot miał
+                             H7                                           e           H7
+obficie, Więc Mu wyznaj grzechy swoje — On oczyści serce
+e
+twoje
+           G                                           D
+2. Zguby grzesznik, nie ominie; Bez Jezusa każdy zginie.
+            e                                          H7
+Cnoty twe — przed Bogiem winy, Grzechem są najlepsze
+                   G                                                  D
+czyny. Twe zasługi — złudzeń mara; Za nie też cię czeka kara.
+           e                                    H7                  e
+Ni na ziemi, ani w niebie Inny nikt nie zbawi ciebie.
+
+3. Czujesz, jak ci grzechy ciążą, Jak twą biedną duszę wiążą, Jak sumienie twe cię męczy, Jak cię nędza twoja dręczy? Otóż pójdź z kajdany swymi! — Nie poradzisz sobie z nimi. Gdy krew Zbawcy na cię spłynie, Odziedziczysz ty zbawienie.
+
+4. Jezus tylko zbawić może! On i tobie dopomoże Do pokuty
+i do wiary, Bo posiada łaski dary. Kto zbawienia chce pewności, Niech się chwyci tej ufności. Łaska z ran płynąca Pana Może być i tobie dana.
+
+5. Uwierz tylko słowu Pana, Wnet się zgoi grzechu rana, Bo   w Jezusa krwi przelanej Dług twych grzechów jest zmazany.  Gdy grzech będzie z ciebie zdjęty, Będziesz mógł wieść  żywot święty, Przy czym łaski sprawowanie Da ci siłę i  wytrwanie.
+
+6. Oddaj serce Jezusowi, Jego chwałę to stanowi. On na krzyżu zbawił ciebie; Nikt nie wyrwie z grzechu siebie. Więc wysławiaj Go za rany, Że w nich pokój z Bogiem dany,
+I wyznawaj aż do grobu: Chrystus mnie odkupił Bogu.     nn
+`},
+{ numer: "G229", tytul: "Jezus żyje z Nim i ja", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["159", "SP61"], tekst: `
+1. Jezus żyje, z Nim i ja!                     e H7
+Śmierci, gdzież twej grozy cienie?      H7 e
+Jezus żyje, więc mi da                         e H7
+Zmartwychwstanie i zbawienie.          H7 e
+/Do Swej chwały przyjmie mię,           a e
+Tej ufności trzymam się./×2                  H7e  /e H7 e
+
+2. Jezus żyje! Jemu dan
+Wszystek świata rząd całego.
+Jegom sługą, On mój Pan,
+Dział mieć będę w chwale Jego.
+/Dał mi obietnicę tę,
+Tej ufności trzymam się./×2
+
+3. Jezus żyje, wątpi ktoś
+Bogu bluźni, czci uwłacza.
+Łaski woła słodki głos
+I grzesznika Doń nawraca.
+/Bóg w Chrystusie zbawia mię,
+Tej ufności trzymam się./×2
+
+4. Jezus żyje! Jemu ja
+Żyć chcę, mieć też w Nim zbawienie;
+Niech nie mieszka żądza zła
+W sercu mym, lecz święte chcenie.
+/On słabego wesprze mię,
+Tej ufności trzymam się./×2
+                                                     Ch. F. Gellert
+`},
+{ numer: "G230", tytul: "O wpuść w głębinę duszy", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP160"], autor: "E. Rect", tekst: `
+O wpuść w głębinę duszy, wpuść          a C D a
+Promienie jasne Bożych słów!               C D E
+Dlaczego chcesz światłości ujść?           a C D a
+Dlaczego dziś nie masz być zdrów?       C D Ea  (E)
+
+/ Więc idź już dziś ze skruchy łzą, On wyratuje duszę twą! / ×2
+
+2. Nie marnuj drogich łaski chwil!
+Strwonione raz, nie wrócą znów.
+O, wstań, przed Panem czoło schyl
+I uwierz Weń, a będziesz zdrów!
+
+ref.: Więc idź już dziś ze skruchy łzą…
+
+3. Niczego więcej nie ma świat,
+Jak tylko chwilę złudnych snów.
+Na łono Zbawcy pośpiesz rad,
+A będziesz dziś szczęśliwy, zdrów!
+
+ref.: Więc idź już dziś ze skruchy łzą …
+
+4. Nikomu Pan nie broni przyjść,
+Przyjm więc i ty zew Jego słów!
+Kto szczerze chce do Niego iść,
+Ten będzie dziś zbawiony, zdrów.
+
+ref.: Więc idź już dziś ze skruchy łzą…
+
+5. Ostatni raz Pan woła: Chodź!
+Ten wdzięczny głos w swe serce złów!
+O, zbudź się dzisiaj ze snu, zbudź,
+Pójdź jeszcze dziś — a będziesz zdrów!
+`},
+{ numer: "G231", tytul: "Cudnego mi Zbawcę", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP757"], autor: "nn", tekst: `
+ Cudne mi Zbawcę w Jezusie Bóg dał,            e
+ On dobrym pasterzem jest mi,                        a H7 e
+ On kryje mą duszę w zaciszu wśród skał,      e
+		 Tam słońce przez chmury mi lśni.                  A H7 e
+
+    ref.: On kryje mą duszę w zaciszu wśród skał    e
+        Tam w upał cień chłodzi mą skroń.             a e
+        On kryje me życie w miłości bez miar        a e
+            I chroni mnie wciąż Jego dłoń                H7 e
+           I chroni mnie wciąż Jego dłoń                 a H7 e  (H7)
+
+2. Cudnego mi Zbawcę w Jezusie Bóg dał,
+    On nieść mi pomaga mój krzyż.
+		On radość i pokój do serca mi wlał,
+Sił daje w wędrówce mej wzwyż.
+
+    ref.: On kryje mą duszę w zaciszu wśród skał…
+
+3. Dzień w dzień błogosławi mnie hojnie mój Pan,
+ Miłością otacza mnie swą
+ I kiedyś do siebie zabierze hen tam,
+ Gdzie gwiazdy u stóp Jego lśnią
+
+    ref.: On kryje mą duszę w zaciszu wśród skał…
+`},
+{ numer: "G232", tytul: "Mój jest Zbawiciel", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["146", "SP307"], autor: "R. Saillens", tekst: `
+  Mój jest Zbawiciel, ustały już żale!                  a d
+  W Nim radość, wytchnienie, On koi me łzy.    E a  (E)
+  O Jego ja muszę powiedzieć ci chwale,            a  d
+		  Gorąco cię wezwać: o pójdź doń i ty!               E
+
+ref.: / On wszystkich miłuje, w ofierze się dał           C G
+        Bo wyrwać cię śmierci i zbawić cię chciał./×2   aE /aEa
+
+2. Moim jest Ojciec, zaufam mu śmiele;
+  Że mnie ta nadzieja nie zwodzi, to wiem.
+  Zobaczę Go kiedyś w chwalebnym już ciele.
+  I ciebie bym znaleźć tam w świetle chciał tym.
+
+3. Moim jest niebo, tam stanę ubrany.
+  W jasności słoneczne mieniących się szat.
+  Ten klejnot ci, bracie, też może być dany,
+  I ty możesz kiedyś w niebieski wejść świat.
+
+4. Moim jest pokój w burzliwym żywocie,
+  Me bóle On koi, odwilża mi skroń.
+  Nie kupisz go w świecie za skarby i krocie,
+  Pan dać go chce darmo, więc śpiesznie idź doń.
+
+5. Moim jest wszystko przez gorzką śmierć Pana.
+  Wierz tylko, On wszystko i tobie chce dać.
+  Czyż krew Jego próżno za ciebie wylana,
+  Czyż wiecznie byś w rzędzie zgubionych miał stać?
+`},
+{ numer: "G233", tytul: "W drodze już jesteśmy", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP843"], autor: "nn", tekst: `
+  1.W drodze już jesteśmy        a
+     Do niebieskich stron.           E
+    Poprzez ciemność burzy      E
+    Lśni nam Ojca tron.              a
+    Tam w tym kraju światła      a
+     Nie ma cierpień, łez;           E
+    Wszelkiej nieprawości         E
+     Położony kres!                     a
+Ref. Panu i Bogu                      d
+ wznieś chwałę i cześć,             a
+  Wznieś chwałę i cześć,           E
+ wznieś chwałę i cześć,            a
+       Panu i Bogu                     d
+ wznieś chwałę i cześć,            a
+        On wszystkim Swą pomoc chce nieść.       E a
+2. Jezus na nas czeka, z pereł brama lśni,
+    Tam nikt nie narzeka, pieśń aniołów brzmi.
+      Lśniąca Zbawiciela uśmiechnięta twarz
+     Serce rozwesela, wszyscy nucą wraz.
+
+Ref. Panu i Bogu wznieś chwałę i cześć,
+
+3. Jeszcze pielgrzymuję przez ten ciemny świat,
+    W sercu radość czuję, Zbawcy śpiewam rad.
+    Wszystkim dzisiaj głoszę o tym grodzie łask,
+    Chwałę Panu wznoszę za przyszłości blask.
+
+Ref. Panu i Bogu wznieś chwałę i cześć,
+`},
+{ numer: "G234", tytul: "Ojczyzna w górze już otwarta,", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP157"], autor: "nn", akordy: false, tekst: `
+eDeGH7
+
+1. Ojczyzna w górze już otwarta,
+    A ty nie zważasz na nią nic;
+   Czy myślisz, że niewiele warta,
+   / Że lepiej jest gdzie indziej biec? / 2x
+Ref. O, przyjmij Zbawcy zaproszenie,
+        On Sam dopomóc tobie chce;
+        I  darmo z łaski dać zbawienie;
+       / Więc pośpiesz Doń, On ciebie zwie! / 2x
+
+2. Gdy cię tęsknota stąd kieruje
+    W ojczysty dom, w kraj górny ten,
+    To wiedz, że Ojciec wyczekuje,
+    / Czy się zgubiony wraca syn. /2x
+
+Ref. O, przyjmij Zbawcy zaproszenie...
+
+3. Czy chciałbyś w grzechach wiecznie zginąć,
+    Gdy kochasz świeckie żądze złe,
+    I z niebem rozstać się i minąć -
+    / Lub odziedziczyć szczęście twe? / 2x
+
+Ref. O, przyjmij Zbawcy zaproszenie...
+`},
+{ numer: "G235", tytul: "Patrz, kto stoi u twych drzwi!", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP165"], tekst: `
+1. Patrz, kto stoi u twych drzwi! Wpuść Go dziś!   EGA  EGA
+    Słodko woła: Otwórz mi!                                     EGA
+ Wpuść Go w serce dziś dziś!                                   H7
+    Jezus stoi u twych drzwi,                                      EA
+    Łaskę chce darować ci;                                         EA
+    Wpuść Go, nim przeminą dni!                              EA
+ Wpuść Go w serce dziś dziś!                                   H7
+
+2. Czy ty słyszysz Jego głos?Wpuść Go dziś!
+    Szczęsny ci zgotuje los,
+    Wpuść Go w serce dziś!
+    Radość niesie taki Gość,
+    Chce do stołu z tobą siąść;
+    Gdy masz Jego, to masz dość. Wpuść Go w serce dziś!
+
+3. Dawno stoi smutny tam. Wpuść Go dziś!
+    To Syn Boży, Jezus Sam.
+    Wpuść Go w serce dziś!
+    Jakim zacnym gościem Pan!
+    On oczyści z grzechu plam,
+    Da ci wieczną radość tam. Wpuść Go w serce dziś!
+
+4. Patrz, On stoi jeszcze wciąż, Wpuść Go dziś!
+    Póki blisko, Z Nim się zwiąż!
+    Wpuść Go w serce dziś!
+    Chętnie tobie pomóc chce,
+   Lecz gdy ty Mu powiesz: nie,
+   Słowo to osądzi cię.
+   Wpuść Go w serce dziś!                       J. B. Atchinson
+`},
+{ numer: "G236", tytul: "Pójdźcie wszyscy", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP166"], autor: "T. Kubler", tekst: `
+1. Pójdźcie wszyscy po zbawienie,                eH7eH7…...
+    Pójdźcie wszyscy grzeszni wraz!
+    Jezus daje odpuszczenie,
+    Dziś przyjemny łaski czas.
+    Pójdźcie wszyscy biedni, słabi,
+    Obarczeni winą swą,
+    Jezus chce i was posilić; Pójdźcie, tu radości są!
+    Pójdźcie wszyscy po zbawienie,               D
+    Pójdźcie wszyscy grzeszni wraz!              e
+    Jezus daje odpuszczenie,                           D
+    Dziś przyjemny łaski czas.                        H7
+2. Pójdźcie, Żydzi i poganie,
+    Do weselnych pójdźcie gód!
+    Pójdźcie i wy, chrześcijanie,
+    Zaspokoić duszy głód!
+    Oto Ojciec was wygląda,
+    Wszystkim chce odpuścić dług;
+    Szaty, pierścień i obuwie podaruje wam wasz Bóg.
+    Pójdźcie, Żydzi i poganie,
+    Do weselnych pójdźcie gód!
+    Pójdźcie i wy, chrześcijanie,
+    Zaspokoić duszy głód!
+3. Pójdźcie, biedni i bogaci!
+    Czemu chcecie z dala stać?
+    Dłużej już nie odkładajcie,
+    Dziś Mu serce chciejcie dać!
+    Idźcie tylko, gdy was wezwie,
+    Idźcie, bo On zbawi was,
+    Chromi, ślepi, starzy, młodzi -Dziś dla wszystkich łaski czas!
+     Pójdźcie, biedni i bogaci!
+    Czemu chcecie z dala stać?
+    Dłużej już nie odkładajcie,
+    Dziś Mu serce chciejcie dać!
+4. Pójdźcie i wy, pokalani,
+    Niech was nie wstrzymuje wstyd -
+    By usłyszeć wieść zbawienia,
+    By niebieski ujrzeć świt.
+   Oto świata noc nadchodzi
+   I już się nachylił dzień,
+   Ale póki Jezus blisko,
+   Póki czas, uwierzcie Weń!
+   Pójdźcie i wy, pokalani,
+    Niech was nie wstrzymuje wstyd -
+    By usłyszeć wieść zbawienia,
+    By niebieski ujrzeć świt.
+`},
+{ numer: "G237", tytul: "Cóż to w cichych chwilach nocy", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP126"], tekst: `
+1. Cóż to w cichych chwilach nocy        e
+    / W tobie puka tak? /x3                         e H7 e
+    Bez przestanku ciągle puka.               e
+    / Czegoż jest to znak? /x3                     e H7 e
+    Nie mów, że to pulsu bicie,                e G
+    Musisz głębiej iść;                             G D
+    Zbawca twój kołacze, prosi:              D a
+    Pozwól w serce wejść!                     H7
+2. Szybkim krokiem śmierć przychodzi
+    / Do pałaców, chat; / 3x
+    Nie pukając, nie pytając,
+    / Zrywa życia kwiat. / 3x
+    Ale Jezus czeka, czeka,
+    Aż otworzysz drzwi,
+    Wreszcie smutny idzie dalej,
+    Wtenczas biada ci!
+3. Będziesz ty na dworze wzywał,
+   / Prosił: "Wpuść mię, wpuść!" / 3x
+    Ręce będziesz załamywał,
+    / Rozpacz będzie róść. / 3x
+    Czyś zapomniał, kto na dworze
+    Musiał długo stać?
+    Pan, co z tobą chciał się złączyć,
+    Już cię nie chce znać!
+                                                                 A.C. Coxe
+`},
+{ numer: "G238", tytul: "Przyjacielu, patrz", zrodlo: 'goldy', album: "Uliczne cz. I i II", rel: ["SP155"], autor: "nn", tekst: `
+1. Przyjacielu, patrz, jak marne              e
+    Twoje życie pełne zgub.                    G H7
+    Pośpiesz dzisiaj do Jezusa,                e
+    Serce złóż do Jego stóp!                    G H7 e
+Ref. On cię zbawi i obmyje,                   e
+       Wszystkie winy twe zakryje / x2     G H7 / e
+
+2. Przyjacielu, patrz, jak pyszne
+    Serce twe, obfite w złość.
+    Wyznaj grzechy Jezusowi,
+    W serce Go otwarte wpuść!
+3. Przyjacielu, słysz, jak głośno
+    Jezus woła ciebie, słysz!
+    Śpiesz z ufnością do Jezusa.
+    Jego imię w serce wpisz!
+4. Przyjacielu, na Golgotę
+    Obróć już spojrzenie swe!
+    Tam za ciebie zmarł Syn Boży;
+    On i ciebie zbawić chce
+`},
+{ numer: "G239", tytul: "Kraj przecudny w górze znam", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", rel: ["SP802"], autor: "nieznany", tekst: `
+d                                         g
+Kraj przecudny w górze znam,
+C                                   d
+Jawny tęsknym moim snom;
+d                                     g
+Na złocistych brzegach tam
+C                              d
+Ojciec mi zgotował dom.
+
+                 C                             d
+Do domu fale szumiące  mnie niosą,
+                 C                             d
+Do domu niebian rzesze mnie wiodą,
+                 C                                d
+Do domu, do cudnych brzegów ojczystych
+            g             C        d
+Rzesze aniołów wiodą mnie.
+
+Tu w tym boju pełnym zmian
+Często duszy pytam się,
+Czyli zechce święty Pan
+Przyjąć mnie w przybytki Swe.
+
+I mnie dane będzie wejść
+W obiecany, błogi świat,
+Jeślim dbał o Pańską cześć
+I strzegł wiernie Jego rad.
+
+Pójdę tam przed jasny tron,
+Gdzie kupieni Pańską krwią,
+Wieńcem chwały będę czczon,
+Umęczony da mi go.
+`},
+{ numer: "G240", tytul: "Do Ciebie wznosi się", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", autor: "nieznany", tekst: `
+                  C                                 F            C
+Do Ciebie wznosi się dziś nasze dziękczynienie,
+                          C                                     F            C
+Wszechwładny Ojcze nasz, za wszelkie ziemskie mienie,
+             G                            F          C
+Bo Ty użyźniasz łan, obfity dajesz zbiór,
+               G                                 F        C
+Zasilasz chlebem lud, oddalasz głód i mór.
+
+Bez łaski ,Panie, Twej nie wyda plonów niwa,
+Twej dłoni darem są pomyślne nasz żniwa,
+Bo choćby rolnik wciąż pracował, w dzień i noc,
+Daremny byłby trud, jeśliby nie Twa moc.
+
+Na rozkaz Twój nam deszcz, użyźniał chlebne pola,
+I zawsze z woli Twej dość słońca miała rola,
+Tyś cennych plonów strzegł od gradu i od szkód,
+Nie chciałeś Boże nasz, by w nędze wpadł Twój lud.
+
+O Boże, Tobie cześć należy się i chwała
+Za dary, które nam Twa dobroć hojnie dała!
+Pragniemy przeto dziś, na Twoją Boże cześć,
+Z serc wdzięcznych chwały pieśń i modły szczere nieść!
+`},
+{ numer: "G241", tytul: "Gdzież serce, gdzie", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", rel: ["SP758"], tekst: `
+G                                 a
+Gdzież serce, gdzie ojczyzna twa?
+C                                    G    C     G
+Tam, tam gdzie wiosna wiecznie trwa,
+Gdzie gwiazdy już nie stoją w łzach,
+Umilkły skargi, minął strach.
+
+Gdzie z piersi pierzchnął żal i ból
+Jak łzawa rosa z rannych pól;
+Gdzie z ziemi już jest zdjęty lęk
+i w radość się zamienił jęk.
+
+Ach, kiedy ujrzę luby próg,
+Gdzież kres zasłanych cierniem dróg,
+Gdzie wieczny promienieje blask,
+Gdzie zdrój bezdennych Bożych łask?
+
+Tam w niebie, tam ojczyzna ma!
+Tam tchnienie wiosny wiecznie trwa,
+Tam luby mój ojczysty kraj,
+Tam, tam jest upragniony raj!
+
+Zaprawdę, tam wskroś gór i rzek
+Ojczyzny drogiej widzę brzeg,
+Już skroń orzeźwia drzew jej cień,
+Już słyszę chóry słodkich pień.
+
+Promiennym słońcem Jezus tam,
+Chrystusa Ojciec-Ojcem nam,
+Rodziną niebian święty zbór,
+Przybytkiem- szczyt Syjońskich gór.
+
+Tam wiecznym blaskiem gwiazdy lśnią,
+Weselne pienia wiecznie brzmią.
+Na widok ten z radości drga
+Stargana walką dusza ma.              R.Gundlach
+`},
+{ numer: "G242", tytul: "Panie zsyłasz łaski deszcze", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", rel: ["SP695"], autor: "E.Codner", tekst: `
+         F                     C
+Panie zsyłasz łaski deszcze,
+            G               a
+Budzisz serca tu i tam,
+Lecz mnie nie zrosiły jeszcze,
+Choć w pragnieniu biedny łkam.
+     Zroś i mnie! Zroś i mnie!
+     Obmyj grzechów brud i kłam!
+
+Ojcze czy mnie chcesz pominąć,
+Kiedy w nędzy grzechu schnę?
+Słysz me prośby, nie daj zginąć,
+Z łaski Swej nie puszczaj mnie!
+     Nie puszczaj mnie, nie puszczaj mnie!
+     Z łaski Swej nie puszczaj mnie!
+
+Jezu czy się nie zmiłujesz
+Nad zgubioną duszą mą?
+O, ja wiem, Ty poratujesz,
+wyrwiesz i oczyścisz ją!
+     Oczyść mnie! Oczyść mnie!
+     Czystą, żywą wodą Swą!
+
+Duchu, czyli nie zaradzisz
+Wielkiej ospałości mej?
+W niebo tylko Ty prowadzisz,
+Swoją siłę we mnie wlej!
+     Posil mnie! Posil mnie!
+     Zaradź ospałości mej!
+
+Panie, Ty rad błogosławisz,
+I mnie z Sobą mocno spój;
+Ty w narodach się rozsławisz,
+Błogosław mnie ,bom ja Twój!
+     Daj i mnie! Daj i mnie!
+     Swoich łask, bym został Twój!
+`},
+{ numer: "G243", tytul: "Tu ciało ma kres", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", tekst: `
+d            C           F           G
+Tu ciało ma kres, tu ciało ma kres,
+          d                 C                 d            C
+Proch musi być z prochem złączony,
+         d                    C             F          G
+Lecz będzie wzniesiony z padołu i z łez
+         d                C                d         C
+Lecz będzie z padołu wzniesiony
+
+Duch uniósł się wzwyż, duch uniósł się wzwyż,
+Ta wiara łzy nasze ociera
+I cieszy i wspiera, gdy dojmie nam krzyż,
+Gdy dojmie krzyż cieszy i wspiera.
+
+Ujrzymy się tam, ujrzymy się tam!
+Boleści się zmienią w pląsanie.
+Wprowadzisz nas, Panie, do niebios Swych bram,
+Do niebios wprowadzisz nas Panie.                          J.Heczko
+`},
+{ numer: "G244", tytul: "O Ty najlepszy", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", autor: "John Greenleaf Whittier / tłum.Władysław Dropiowski", tekst: `
+a                                  E
+O Ty najlepszy Ojcze nasz,
+     d          E          a
+Miłościw dla nas bądź,
+a                                   E
+Ty nasze myśli, czyny znasz,
+      d       E                   a
+Ty nasze losy w dłoni masz,
+             d           E      a
+     Jak dziećmi nami rządź!
+
+Mów do nas Ojcze drogi ,mów
+Tajemnie szepcz do dusz,
+Przedziwną mocą swoich słów
+Sumienia spokój daj nam znów,
+     Daj ciszę podczas burz!
+
+Za ręce Ty nas, Ojcze wiedź,
+Każdego kroku strzeż,
+Szatańskich pokus zrywaj sieć,
+Obliczem swym wśród mroków świeć
+     Ty Sam nas ucz i ciesz.
+
+A jeśli krnąbrne dziecię znasz,
+Co oprzeć Ci się chce,
+Ty groźną mu ukazuj twarz,
+Swojego gniewu rózgą karz,
+     Lecz kochaj, kochaj je!
+`},
+{ numer: "G245", tytul: "W pogodną noc usłyszał świat", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", autor: "Edmund H.Sears / tłum. Ewa Zycieńska", tekst: `
+C                                      G       F                        C
+W pogodną noc usłyszał świat cudownej pieśni ton,
+C                                   G        F                           C
+Aniołów spłynął jasny chór z trącaniem złotych strun.
+G                                        a        F                     C
+„Dziś ludziom dobrej woli Bóg przysyła dobrą wieść”,
+G                                   a        F                        C
+I w ciszy płynie ponad świat aniołów Bożych pieśń.
+
+Z fioletu nieba wciąż i wciąż, zstępuje skrzydeł biel
+I niesie się niebiański ton nad smutkiem wszystkich ziem,
+Omiata ziemskich nizin cień anielskich skrzydeł wiew.
+I nad skłócony ludzki gwar aniołów leci śpiew.
+
+O, wy co pod ciężarem prac schylacie nisko grzbiet
+I w stromej drogi pylny szlak lejecie znoju pot,
+Podnieście wzrok, gdyż dobra wieść na skrzydłach szybko mknie,
+I czas wam spocząć, słuchać czas, anielskich jasnych pień.
+
+Czas znany nam z proroczych słów skrzydlaty dziś ma lot
+I złoty wiek zawiąże wnet spełnionych wieków krąg.
+Okryje pokój ziemski glob przepychem Swoich szat
+I z aniołami chwały pieśń zaśpiewa cały świat.
+`},
+{ numer: "G246", tytul: "Wśród wrzawy świata", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", autor: "nieznany", tekst: `
+a                                    G      a
+Wśród wrzawy świata, jego spraw,
+G                                  a
+Wśród błędnych życia tego dróg,
+a                                   G        a
+Gdzie nie ma prawdy, nie ma praw,
+G                                a
+Słyszymy głos:”Jam jest wasz Bóg!”
+
+I mimo zbrodni, nędzy, krwi,
+Łez ,znoju, cierpień, troski trwóg,
+Świadomość ta w nas ciągle tli:
+„Nad nami Bóg, nad nami Bóg!”
+
+Na darmo świat zapomnieć chce
+I szuka wciąż rozkoszy strug-
+-Sumienia dzwon przestrogę śle:
+„Nad nami Bóg, nad nami Bóg!”
+
+Ludzkości rzuć szaleńcze sny,
+Bo gdy przekroczysz śmierci próg,
+Za późno wtedy poznasz ty,
+Że celem twym był tylko Bóg!
+`},
+{ numer: "G247", tytul: "Witaj Zorzo", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", tekst: `
+              a                     C
+Witaj , Zorzo nam radosna,
+            G                   a
+Duchu mocy, przebudzenia!
+                   a                            C
+Niech się w martwych sercach wiosna
+            G            a
+Nową siłą rozzielenia.
+                        d                      a
+     W ciężkich grzechach my posnęli,
+                        G                        a
+      Ciemno w sercach, ciemno było;
+                    d                    a
+     Chcemy zbudzić się z pościeli,
+                     G
+       Światło wieczne nas olśniło.
+
+Duchu Boży ,Cię błagamy,
+Abyś oczy nam otworzył;
+Jarzmo grzechów porzucamy,
+Byś Ty w życiu naszym ożył.
+     Tyś nadzieją naszą zawdy,
+     Gruntem wiary , posilenia;
+     Wiemy ż nam świadków prawdy
+     Wzbudzić możesz i z kamienia.
+
+Zbawicielu, Twa Prawica
+Dokonała wiele cudów;
+Ciebie ziemi tej dziedzica,
+Przyjmą rzesze wszystkich ludów.
+     Wieczna zorza już powstaje,
+     Wstańcie z grobu, wy umarli!
+     Pan idący radę daje,
+     Byście się Go nie zaparli.
+                                                         P.S
+`},
+{ numer: "G248", tytul: "Wiekuistemu cześć", zrodlo: 'goldy', album: "Wiecznie zielone drzewo  cz. 2", tekst: `
+      D             A
+Wiekuistemu cześć!
+      G                        D
+To prawda ma, mój dział:
+      D                       A
+Zbawienie duszom ludzkim nieść,
+       G              A             D
+Do wiecznych wieść je chwał!
+
+Ludzkości ze wszech sił
+Mi kazał służyć Mistrz,
+By świat uratowany był
+Przez Jego święty krzyż.
+
+Łask ,Panie, otwórz zdrój,
+Bym zawsze w wierze trwał,
+Bym jako wierny sługa Twój,
+Rachunek z życia zdał!
+
+W modlitwie daj mi hart
+I czujność we mnie wzmóż-
+-Bez Ciebie , Panie, com ja wart?
+Zgubiony byłbym już!                          Karol Wesley
+`},
+{ numer: "G249", tytul: "Daj Panie życie duszy mej", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", rel: ["195"], tekst: `
+a             G                 C
+Daj Panie, życie duszy mej,
+           F                         C             G
+Stwórz we mnie serce, myśli czyste,
+a              G                          C
+Darować wszystko możesz mi,
+      F                   C                    G
+Na nędzę moją, spójrz, o, Chryste!
+        a                     G           C
+   Bezradny jestem nie mam sił,
+         F                                C          G
+   Ty spraw bym wciąż dla Ciebie żył.
+
+Daj Panie, życie duszy mej,
+Weź ją na własność Swą na wieki,
+Krwi nie pożałowałeś Swej,
+Zniżyłeś się, cierpiałeś męki.
+   Więc niech zbawiona dusza ma
+   Twa będzie wiecznie, cześć Ci da.
+
+Daj, Panie, życie duszy mej,
+Daj do zwycięstwa wiele siły,
+Nie dopuść do mnie mocy złej,
+Bym był Ci wierny do mogiły.
+   Chcę w społeczności Twojej żyć,
+   Na wieki z Tobą w niebie być.
+`},
+{ numer: "G250", tytul: "Kiedy w serce w grzech wplątane", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", rel: ["SP185"], tekst: `
+Kiedy w serce w grzech wplątane       D
+Padnie światło Bożych słów,                  h
+Tobie ono jest zesłane,                           G
+Przyjm je, zbudź się z grzechu snów.     A
+
+Słyszę, słyszę tak ja słyszę,
+Słyszę, jak Pan wzywa mnie.
+Słyszę, słyszę ,tak ja słyszę,
+Jak mnie On do siebie zwie.
+
+Jezus cichym głosem woła,
+Wzywa cię do siebie wciąż.
+Serce oprzeć się nie zdoła,
+Gdy zrozumie głos ten już.
+
+Swego słowa prawdę jasną
+Chce nam w serca nasze tchnąć,
+Że bez Niego lampy zgasną,
+Gdy nas z ziemi zechce wziąć.
+
+Duszo, ciebie Jezus z nieba
+Woła błogim głosem Swym.
+Odkupienia tobie trzeba;
+Pójdź, a On uzdrowi cię!
+
+     W.S.Marshall
+`},
+{ numer: "G251", tytul: "Mą drogę znasz", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", autor: "nieznany", tekst: `
+a                 d                          a             d
+Mą drogę znasz, choć ja jej nie znam wcale,
+a                  d                       E
+Ta pewność pokój wlewa w serce me,
+a           d                        F          a
+Ucisza serca wszystkie trwogi ,żale,
+G                                           E
+Ty drogę znasz, więc czego lękać się?
+
+Mą drogę znasz, Ty znasz też wszystkie czasy,
+Wytknąłeś dawno mego życia plan,
+Chcę chwalić Cię za wszystkie Twoje łaski,
+Tyś moja pomoc, balsam dla mych ran.
+
+Ty wszystko wiesz: skąd groźne wiatry wieją,
+Ty w czasie burzy błogą ciszę dasz,
+Więc choć w nieznane idę, lecz z nadzieją,
+Żeś Ty jest ze mną, Ty mą drogę znasz!
+`},
+{ numer: "G252", tytul: "Gdzieżeś był", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", autor: "nieznany", tekst: `
+a                                  E                   a
+Gdzieżeś był, gdy na krzyżu konał Pan?
+a                                E
+Gdzieżeś był, gdy na krzyżu konał Pan?
+a                                           E
+Ach! Truchleje moje serce ,słabe moje serce,
+a                              E                       a
+Gdzieżeś był, gdy na krzyżu konał Pan?
+
+Gdzieżeś był, gdy przybito Go na krzyż?
+Gdzieżeś był, gdy przybito Go na krzyż?
+Ach! Truchleje moje serce ,słabe moje serce,
+Gdzieżeś był, gdy przybito Go na krzyż?
+
+Gdzieżeś był, gdy Mu włócznię wbito w bok?
+Gdzieżeś był, gdy Mu włócznię wbito w bok?
+Ach! Truchleje moje serce ,słabe moje serce,
+Gdzieżeś był, gdy Mu włócznię wbito w bok?
+
+Gdzieżeś był, kiedy słońca blask się śćmił?
+Gdzieżeś był, kiedy słońca blask się śćmił?
+Ach! Truchleje moje serce ,słabe moje serce,
+Gdzieżeś był, kiedy słońca blask się śćmił?
+
+Gdzieżeś był, kiedy Go kładziono w grób?
+Gdzieżeś był, kiedy Go kładziono w grób?
+Ach! Truchleje moje serce ,słabe moje serce,
+Gdzieżeś był, kiedy Go kładziono w grób?
+
+Nieznany / tłum.Ewa Zycieńska
+ Dlaczego pierś
+
+a                               d
+Dlaczego pierś twa wzdycha tak,
+G                         a
+Dlaczego z oczu płyną łzy?
+a                     d
+Patrz oto jest zbawienia znak,
+G                                 a
+Czy Chrystus cierpiał mniej niż ty?
+
+a                                    d
+Cierpliwym bądź,wzrok kieruj wzwyż,
+G                               a
+Bez jęków skarg swój dźwigaj krzyż,
+a                              d
+Ten, który swej nie  szczędźił krwi
+G                          E              G
+Pociechę wkrótce ześle ci.
+
+Z ufnością się do Niego zwróć,
+Bo choć burzliwa życia noc,
+Choć tonąć zda się twoja łódź,
+Ocali cię Chrystusa moc.
+
+Każdemu Chrystus pomoc da,
+Kto szczerze się oddaje Mu
+On twe cierpienia dobrze zna,
+Więc wzywaj Go ostatkiem tchu.
+
+Więc smutek wszelki porzuć już,
+Przy tobie stoi Zbawca twój,
+U stóp Chrystusa brzemię złóż,
+A szczęścia ci znów spłynie zdrój.
+`},
+{ numer: "G253", tytul: "Kto spojrzy na Pana", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", tekst: `
+Kto spojrzy na Pana, kto spojrzy na krzyż,     a F
+Ten z grzechów podniesie się zdrów;                 C G
+Więc spojrzyj na Pana, do Niego się zbliż,
+Usłuchaj wezwania tych słów.
+
+Spójrz, spójrz, grzeszny spójrz!
+Kto spojrzy na Pana ,kto spojrzy na krzyż,
+Spójrz, spójrz, grzeszny spójrz!
+Ten z grzechów podniesie się zdrów!
+
+Czy Jezus do krzyża nie przybił twych win?
+Czy święty nie dotknął Go gniew?
+Czy dla nas kosztowny nie polał się płyn,
+Polała się woda i krew.
+
+Ni modły gorliwe, ni rzewny twój płacz
+Nie wniosą w ojcowski cię dom;
+Krew Pańska zbawienie ci zjedna-o bacz!
+Krew koniec położy twym łzom.
+
+O, nie wątp, lecz wiarą tej łaski się chwyć,
+Do której powołał cię Pan;
+Twój Jezus pomostem do nieba chce być,
+On tobie na pomoc jest dan!
+
+Weź dar ten Jezusa i raduj się zeń,
+Żywota podaje ci dział;
+Dziś przyjmij Go wiarą, na własność swą zmień,
+A będziesz na wieki Go miał.
+
+       A.M. Hull /  tłum. Paweł Sikora
+
+Upadło ziarno
+
+Upadło podle drogi cenne ziarno,      a G
+Co je tak hojnie z nieba rozsiał Pan
+I praca siewców Jego zda się marną,
+Daremny pot i krew płynąca z ran;
+     Gdyż ojciec złego z serca płochego
+     Do ostatniego wybiera je.
+
+Na glebę opoczystą padło ziarno
+I wkrótce wschodzi rozzielenia się,
+Aliści tknięte gorącością skwarną,
+Uwiędłe żółknie, gubi się i schnie;
+     Bo przez cierpienie, przez doświadczenie
+     Boże nasienie przechodzić ma.
+
+W ciernistą rolę Boże padło ziarno,
+Gdzie chwasty się do końca chciwie pną;
+Wnet ciernie bujne zewsząd je ogarną,
+W bujności wielkiej uciśnione źdźbło.
+     Gdzie tylko ciało się rozbujało,
+     Tam miejsca mało dla Bożych spraw.
+
+Na ziemię dobrą złote padło ziarno,
+Co je tak hojnie porozsiewał Pan;
+Robota siewców przecież nie jest marną,
+Już w słońcu złoci się bogaty łan.
+     Pójdźcie anieli, w słonecznej bieli,
+     Byście sprzątnęli stokrotny plon!
+
+                                                           P.S.
+`},
+{ numer: "G254", tytul: "Strumieni pięć", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", rel: ["SP54"], autor: "Nieznany", tekst: `
+       a         G       d        a
+Strumieni pięć i źródeł pięć
+    a           G          a
+Z jednego tryska zdroju.
+      a           G            d          a
+Mój bracie przyjdź ze zdroju pić,
+    a       G          a
+A rany twe się zgoją!
+        C         G        d        a
+Ten czysty zdrój, o Jezu mój,
+      a             G     a
+Toś Ty z Swoimi rany!
+          C             G           d        a
+W strumieniach tych zostanie grzech
+   a         G        a
+I żywot mój skalany.
+
+Strumieni pięć mą grzeszną chęć
+I myśli zmieni płonne.
+Przez świętą krew jam jednym z drzew,
+Co wiecznie są zielone.
+
+Tyś czysty zdrój, o Panie mój,
+Baranku Boży, Chryste!
+Me grzechy zmyj, w mym sercu żyj,
+Przez Ciebie ono czyste!
+
+Strumieni pięć i źródeł pięć
+Na nowej ziemi płynie.
+U jasnych wód, tam Boży lud,
+Tam zgaśnie me pragnienie.
+
+Ten czysty zdrój, o Jezu mój,
+Toś Ty z Swoimi rany!
+W strumieniach tych zostanie grzech
+I żywot mój skalany.
+`},
+{ numer: "G255", tytul: "Będziemy tu nad brzegiem czekać", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", rel: ["SP562"], autor: "nieznany", tekst: `
+d                                           C         G
+Będziemy tu nad brzegiem czekać
+d                        C       G
+I nadzieje ciche snuć,
+d                            C           G
+Aż dobije z nami wreszcie
+d                              C       G
+Do ojczyzny nasza łódź!
+
+W blaskach słońca,w Bożej chwale
+Promienieje wieczny gród;
+O, porzućcie gorzkie żale,
+Wnet ojczysty ujrzymy ląd!
+
+Miłych braci już tak wielu
+Przeszło na ojczysty łan
+I my wkrótce dopłyniemy
+W obiecany Kanaan.
+
+Wprawdzie ciemność jest dokoła,
+Wiara nasza jeszcze mdła,
+Ale oto Zbawca woła,
+Aby za Nim rzesza szła.
+
+Gdy nas Jego trzyma ramię,
+Wejdźmy śmiało w śmierci dół,
+Potem ujrzeć kraj ojczysty,
+Gdzie Bóg skazę wszelką zdjął.
+
+Będziemy czekać więc nad brzegiem
+I nadzieje ciche snuć,
+Aż do brzegów, do niebieskich
+Już dobija nasza łódź.
+`},
+{ numer: "G256", tytul: "Wesel się duszo ma", zrodlo: 'goldy', album: "Wiecznie zielone drzewo cz. 1", autor: "J. Oatman / tł. Ewa Życieńska", tekst: `
+D                                            A
+Wesel się duszo ma, chwałę głoś,
+G                               D
+Serce raduje się,leci pieśń,
+D                                      A
+Pan mi okazał Swej łaski moc,
+       G              A            D
+        Jezus przygarnął i mnie.
+
+Jam jest, powiedział On, żywy zdrój,
+Jeśli żywota chcesz , czerp i pij.
+Wdzięczna się chwały pieśń z serca rwie,
+       Jezus przygarnął i mnie.
+
+Nocą i dniem nas przyzywa Bóg,
+Anioł zawraca z nieprawych dróg.
+W domu u Ojca dość miejsca jest,
+       Jezus przygarnął i mnie.
+
+Wesel się serce bo szczodry Pan,
+Wzbijaj się pieśni do nieba bram,
+Gdy miłosierdzie na ziemię śle.
+       Jezus przygarnął i mnie.
+`},
+{ numer: "G257", tytul: "Ogłaszać chcę", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Ogłaszać chcę dziś Panie Twoje cnoty          DCG
+Boś dobry Bóg, i dobry pasterz mój.
+Jesteś ten sam czy radość, czy kłopoty,
+I w dziele Twoim wiem, że jestem Twój.
+     Ty Panie Sam wskazałeś która droga
+     Wiedzie do Ciebie, znaczona Twoją Krwią.
+     Dałeś uchwycić się Twojego Słowa,
+     Prawdę zobaczyć w nim i wciąż poznawać ją.
+
+W Tobie tajemnic ukrytych nie ma żadnych,
+Ty Sam na krzyżu dałeś rozpiąć się.
+Dziś w Twoich ranach skryć się może każdy,
+Zobaczyć łaskę Twą i życie czerpać z niej.
+
+Stwórcą wszechświata jesteś i Bogiem Wszechpotężnym
+Ty jednak pragniesz ze słabym spotkać się.
+Pochylasz się w miłości nad grzesznikiem nędznym,
+doświadczam tego wciąż, dlatego o tym wiem.
+     Upodobania nie masz by jakiś człowiek zginął,
+     Wyraźnie na Golgocie pokazałeś w Nim.
+     Sprawiłeś by ten fakt nikogo nie ominął,
+     Że w Synu Twoim jest uwolnienie z win.
+
+Panie chcę jeszcze głębiej, głębiej, głębiej, głębiej,
+Miłość poznawać Twą i zanurzać się w niej.
+By w życiu moim było więcej, Ciebie, więcej
+Byś wszystkim moim był, a mnie by było mniej.
+`},
+{ numer: "G258", tytul: "Uciekaj stąd", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Wypuszczono mnie wczoraj na wolność          aGD
+i już nie dam pozbawić się jej,
+Pan okazał mi łaski Swej hojność,
+Kiedy za mnie poszedł na śmierć.
+       Wypuszczono mnie wczoraj z niewoli,
+       teraz wracam tam gdzie mój dom.
+       Pan mój przyszedł i mnie wyzwolił
+       spłacił winy moje, Swą Krwią.
+Opuściłem wczoraj mury więzienia
+i jak najdalej od niego chcę zbiec.
+Nie mam tutaj nic do stracenia,
+i nie będę oglądał się wstecz.
+
+Uciekaj stąd, uciekaj stąd
+
+Wyrok śmierci ciążył nade mną,
+po kajdanach mam jeszcze ślad;
+Rzekł Król gdy wszedł w mą cele ciemną:
+„Nie dosięgnie twej głowy kat,
+       Zapłaciłem człowieku za ciebie,
+       wiarą możesz dziś łaskę brać.
+       Dawne życie wyrzuć za siebie,
+       Moim sługą możesz się stać”
+Uciekaj stąd…
+Akt mojego wyzwolenia mam w dłoni,
+który Pan mój podpisał Swą Krwią.
+On mnie wyrwał z tyrana niewoli.
+Piętno grzechu Sam ze mnie zdjął.
+        Choć dobiegają głosy z oddali
+       tyrana gończych psów skowyt wciąż,
+       jedno wiem że Pan mnie ocali
+       bo On okupił mą wolność Swą Krwią.
+Uciekaj stąd…
+
+Do domu biegnę tu prostą drogą.
+Serce w piersi z radości mi drga.
+Otwarte Niebo nad moją głową,
+a w ustach cudny wolności smak.
+       Dni niewoli już zakończone,
+       teraz biegnę do domu co tchu,
+       przez doliny i łąki zielone;
+       -„proszę, już nie zatrzymuj mnie tu”
+Uciekaj stąd…
+`},
+{ numer: "G259", tytul: "Być jak drzewo", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Być jak drzewo zasadzone nad strumieniami wód,      dC
+co korzenie w czystych źródłach ma.                            A
+Stale jego liść zielony, słońce, wiatr czy chłód,
+dobry owoc w swoim czasie da,
+       Być jak dom zbudowany na najtwardszej z skał,
+       żadne burze nie zagrożą mu.
+       Choć żywioły weń uderzą, dalej będzie stał,
+        bo na pewnej skale jego grunt.
+
+Wykonawcą Twego Słowa, Panie pragnę być,               gF
+wciąż przeglądać się od nowa w nim.                           Cd
+Bym mógł z wiary sprawiedliwym życiem tutaj żyć,
+i gotowym być u końca dni.
+
+Niech pochodnią, Twoje Słowo, ścieżce będzie mej,
+bym do łąk zielonych dotarł tam.
+Wyzbył całkiem się nieprawdy, pozbył myśli złej,
+rozpoznawał jaki jest mój stan.
+
+Być jak dobry sługa który, gdy wyjechał Pan,
+w zaleceniach Jego wiernie czeka.
+Dba o sługi, pielęgnuje, pomnożony stan,
+z wypełnieniem zadań swych nie zwleka.
+       Być jak rola z żyzną glebą i gotową na
+       ziarno Słowa zasiewane w nią.
+       Co otuli swoim ciepłem, pozwoli dać wzrost
+       by obfity mogło wydać plon.
+Być jak panna która czeka na Oblubieńca głos
+w gotowości ciągle czuwa swej.
+Lampę ma przygotowaną, gdy zawoła On,
+i nie braknie jej oliwy w niej.
+
+Wykonawcą Twego Słowa,…
+`},
+{ numer: "G260", tytul: "i gdy zaczynam", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Gdy nagle gniew ogarnie moją duszę,        aF
+i zdeformuje całkiem umysł mój.               Ga
+Że swojej racji ja teraz dopiąć muszę,
+Potrząśnij mną, że Panie, jestem Twój.
+
+I gdy zaczynam myśleć jak morderca,
+ucz Panie, że jesteś łagodnego serca
+
+I kiedy ktoś, tak w zwykłej złośliwości,
+będzie jak wąż chciał sprowokować mnie.
+To proszę Cię, byś w Swojej łaskawości,
+Słowem zatrzymał i wlał w serce je.
+
+I gdy zaczynam myśleć jak morderca...
+
+I gdy zobaczę że może ktoś tam błądzi,
+jakoś inaczej przyzywa Imię Twe.
+Zatrzymaj mnie, nim serce to osądzi,
+Jak Berejczycy daj zbadać sprawy te.
+
+I gdy zaczynam myśleć jak morderca...
+
+Nim moje ja,wewnętrznie eksploduje,
+przed sercem i ustami postaw straż.
+Wiem, oszukuje często to co czuję,
+i czystą myśl w człowieku nowym spraw.
+
+I gdy zaczynam myśleć jak morderca...
+
+A kiedy złość wypala moje oczy,
+i tak jak ślepca chce prowadzić mnie.
+Potrząśnij mną, by zły mnie nie zaskoczył;
+lew czyhający by pożreć stada Twe.
+
+I gdy zaczynam myśleć jak morderca...
+
+A gdy pokażesz, że czas by się uniżyć,
+mimo że ja tu pełną rację mam.
+To pomóż mi do Ciebie się przybliżyć,
+i ugiąć choć to nieprzyjemny stan.
+
+I gdy zaczynam myśleć jak morderca,
+ucz Panie, że jesteś pokornego serca.
+`},
+{ numer: "G261", tytul: "Jedno wiem, ja nie wiem", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Czarny las, wkoło zmrok,             a
+obce rozstaje dróg.                        C
+W którą z nich stawiać krok.        G
+Ta niepewność jak wróg,               a
+idzie za mną jak cień;
+wtedy w głos krzyczeć chcę:
+„Jedno wiem, ja nie wiem,
+ale Ty, Panie wiesz.”
+
+Kiedy u kresu dróg
+dalej nie wiem jak iść.
+I gdy przede mną mur,
+nie mam siły go przejść…
+pozostaje mi tu
+chwycić się treści tej:
+„Jedno wiem, ja nie wiem,
+ale Ty, Panie wiesz”.
+
+Kiedy wyborów sto,
+i w nich opcji nie mniej.
+Jakby wiatrak mi ktoś
+w głowie rozkręcił mej…
+i na myśl że już czas,
+chwytam się treści tej:
+„Jedno wiem, ja nie wiem,
+ale Ty Panie wiesz.”
+
+Jak to stało się że,
+dzisiaj mogę tu stać,
+przez Twą Krew, to już wiem,
+wolny jestem jak ptak.
+I gdy spyta mnie kto,
+wtedy mówię mu tak:
+„Jedno wiem, ja nie wiem,
+ale Pan mój wie jak”.
+
+Kiedy myślę jak tam
+do wieczności mam dojść…
+patrzę na siebie sam…
+„to że wiary nie dość”
+ryczy wróg że:  „ci brak”;
+chwytam słów wtedy się:
+„Jedno wiem, ja nie wiem,
+ale Pan mój to wie.”
+
+Myślę czasem że jak
+wiele splotło się dróg,
+by ktoś taki jak ja
+Twoim dzieckiem być mógł.
+Jak to wszystko by spleść?..
+Chcę wyśpiewać tą treść:
+„Jedno wiem ,ja nie wiem,
+ale Ty Panie wiesz.”
+
+I dlaczego to tak,
+tak musiało się stać…
+Że Ty czysty jak łza,
+za grzesznika jak ja…
+Panie Jezu na krzyż,
+zamiast mnie, hańba ,śmierć
+„Jedno wiem, ja nie wiem,
+ale Ty Panie wiesz.”
+
+Nie rozumiem ja tu,
+wiele spraw, wiele dróg…
+że tu tak, a tu nie,
+kto przyjaciel, kto wróg?
+I odpowiedź tę mam:
+chwycić się treści tej:
+„Jedno wiem, ja nie wiem,
+ale Pan mój to wie.”
+
+I gdy spojrzeć chcę wprzód,
+Jak to będzie i co?
+Jak mój syn, żona ,ja,
+parę lat, czy też sto?
+I gdy serce mi drży,
+chwytam się treści tej
+„Jedno wiem, ja nie wiem,
+ale Ty Panie wiesz.”
+`},
+{ numer: "G262", tytul: "Ludzka pycho", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Ludzka pycho przyodziana w strój pobożny,                 aGa
+choć strącono cię do piekła dawno temu,                       aGC
+wśród wierzących tron twój wciąż całkiem wygodny,   da
+choć wnoszony i stawiany po kryjomu.                          aGa
+
+Pycho ludzka, która skrywasz się w Kościele,
+choć na ciebie wyrok dawno już wydano.
+Chcesz uczynić braci swoim przyjacielem,
+by w niewinność racji strój cię przyodziano.
+
+Która pościsz tak by każdy o tym wiedział,
+by znał datę, godzinę i miejsce.
+Lśniący strój pokutny twój też każdy widział
+I jałmużny twojej pełne obie ręce.
+
+Pycho w pobożności szaty przyodziana,
+która nęcisz ludzi swoim pięknym strojem,
+i cytujesz często nawet Słowa Pana,
+ale oddech twój, wiedz, mocno trąca gnojem.
+
+Pycho, która ciągle pragniesz być chwalona,
+doceniana i uznana przez podobnych sobie,
+by włączyli ciebie do swojego grona,
+by jak oni leżeć w pobielanym grobie.
+
+Ludzka pycho, która zawsze chcesz mieć racje
+czerpiąc z siebie jedynie słuszną wiedzę.
+Uniżenia wkładając nowe dekoracje,
+bo ty na najwyższej grzędzie chcesz siedzieć.
+
+Kiedy depczesz sobą braci, siostry, dzieci
+i wypaczasz obraz „Dobrego Pasterza”.
+W których sercach Chrystus ogień Swój rozniecił;
+ty chcesz ciągle zamknąć im drogę do Nieba.
+
+Ludzka pycho odziana w klejnoty,
+zasłużonych działań, w służbach i posługach.
+Gardząc tymi, co pragną prostoty,
+swe słabości ukryć w Chrystusa zasługach.
+
+Która gardzisz prostą duszą co uciekła
+na Golgotę od słuszności żądań Prawa;
+ty się ciągle starasz strącić ją do piekła,
+bo jej przeszłość jest dla ciebie zbyt plugawa.
+
+Ty co różnisz brata z bratem, męża z żoną.
+Bez litości depczesz drugie ludzkie serce,
+zakrywając siebie pobożną zasłoną,
+w niebo wznosisz zakrwawione ręce.
+`},
+{ numer: "G263", tytul: "Pragnę gotowym być", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Gdy, drogi Panie, miłością Swą,           FBFB
+wkroczyłeś w nędzne życie me,            FBFB
+byłem jak ci, którzy coś śnią,                C
+kiedy na wolność wywiodłeś mnie.      BF
+       Jak zachwyciłeś Słowem Swym,
+       gdy otworzyłeś oczy mi.
+       Dałeś zobaczyć Siebie w nim,
+       i mój ratunek w Twojej Krwi.
+
+Teraz gotowym pragnę być                   g
+by wstyd nie wstąpił w serce me.          d
+W zasługach Twoich siebie skryć;         g
+wypełniać przykazanie Twe.                  BC
+
+I gdy nadejdzie już ten dzień,
+nastanie mej tęsknoty kres.
+Tym co czekali na przyjście Twe,
+obetrzesz twarze mokre od łez.
+       I gdy uchwycisz moją dłoń,
+       a ja poczuję zapach Twój,
+       miłości Twojej cudną woń
+       gdy powiesz: „czas już synu mój!”.
+
+Pragnę gotowym wtedy być
+by wstyd nie wstąpił w serce me.
+W zasługach Twoich słabość skryć;
+nareszcie wpaść w ramiona Twe.
+
+I gdy oświeci mnie Twój blask,
+aż widzieć nic nie będę mógł.
+Odziany w szatę z Twoich łask,
+gdyż Krwią Twą zmyty jest mój dług.
+      A gdy Twój Kościół wzniesie pieśń,
+      to ja chcę także krzyczeć tam,
+      do góry wznosząc ręce swe:
+      że „Jezus Chrystus to też mój Pan.!”
+
+Pragnę gotowym wtedy być
+by wstyd nie wstąpił w serce me.
+W zasługach Twoich słabość skryć;
+ostatnią z oczu upuścić łzę.
+
+Jako niewolnik Twój chcę żyć,
+co sam do siebie nie ma praw.
+Gotowym na Twe przyjście być,
+wolnym od trosk i swoich spraw.
+      Dodaj odwagi, zwątpienie złam,
+      bym czujny był w obecne dni.
+      Jak dobry sługa gdy, jego Pan
+      wraca to on wnet mu otwiera drzwi.
+
+Pragnę gotowym wtedy być
+by wstyd nie wstąpił w serce me.
+W zasługach Twoich siebie skryć;
+z radością wejść w przybytki Twe.
+`},
+{ numer: "G264", tytul: "Wiele pytań", zrodlo: 'goldy', album: "tym co czekają", tekst: `
+Wiele  pytań mam do ciebie drogi Panie,              D
+I gdy kiedyś już tam będę w Twoim kraju,            DA
+I pozwolisz tak po prostu, obok siebie,                  A
+W Twym Królestwie usiąść do jednego stołu.       GD
+
+Chór aniołów wkoło będzie w nas wpatrzony,
+A mą pierś tam rozsadzać będzie duma.
+Że w radości w miłość Twą będę wtulony,
+Zbawiciela, Króla, który za mnie umarł.
+
+I tam wspomnę… a może i zapomnę,
+jakim głupcem byłem będąc tu na ziemi.
+Bo choć znałem słowa co do Ciebie wiodły,
+to nie zawsze chciałem podążać za nimi.
+
+I gdy usłyszę tam pieśni uwielbienia,
+które wzniosą Tobie wojsk anielskich chóry.
+To choć teraz sobie tylko o tym myślę,
+To dostaję już na plecach gęsiej skóry.
+
+I gdy tam światłość Twoja całkiem mnie ogarnie,
+Miliony dusz zbawionych będą Ciebie witać,
+To już teraz wiem i jestem przekonany,
+Że na pewno zapomnę o co miałem spytać.
+
+I gdy rozpoznam, że jestem przeniesiony,
+I ochłonę już, że tego nic nie przerwie.
+To już teraz w duszy jestem uniesiony.
+A z radości, to tam chyba mnie rozerwie.
+
+I choć wiem… wyglądać będzie to inaczej,
+Że do pojęć ludzkich rozum mój zaniża
+Czego oko ludzkie nigdy nie widziało,
+Wesel się ma duszo bo dzień ten się zbliża.
+`},
+{ numer: "G265", tytul: "Raduj się ma duszo, raduj się ma duszo, duszo raduj się", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", akordy: false, tekst: `
+Raduj się ma duszo, duszo raduj się bo dzień ten zbliża się.
+(...)
+Raduj się ma duszo, raduj się ma duszo, duszo raduj się
+Raduj się ma duszo, w Zbawicielu swoim duszo raduj się.
+`},
+{ numer: "G266", tytul: "Wszystko zmieniłeś", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Wszystko zmieniłeś Panie na nowe,       a
+gdy wszedłeś do mego życia.                  Ga
+Zdobyłeś mieczem Twojego Słowa,
+warownie nie do zdobycia.
+
+Zmieniłeś Panie wszystko na inne
+dając mi swe obietnice.
+I wlałeś w serce po stokroć winne,
+nadzieję na nowe życie.
+
+O chwała Tobie, który jedynie             C
+potrafisz tworzyć z niczego                  d
+Bo tylko w Tobie zdrój życia płynie     F
+Zdrój wiary sprawiedliwego.               E
+Ze zwykłej gliny rzecz doskonałą
+uczynić Ty jesteś w stanie
+Dokonać całkiem rzecz niebywałą,
+martwemu dać zmartwychwstanie.
+
+Że jestem ślepcem mi pokazałeś
+i głuchy na Twoje Słowo.
+Drogę mi w Samym Sobie wskazałeś
+drogę do życia na nowo.
+
+Innym się stało wszystko dokoła
+choć takie samo ktoś powie,
+Inna jest prawda, inne są słowa
+inne są myśli w mej głowie.
+O chwała Tobie, który jedynie
+potrafisz tworzyć z niczego……
+
+Zmieniłeś Panie na inne wszystko,
+co moje dzisiaj jest Twoje.
+Wiem także Bożę, że jesteś blisko
+i w Tobie zbawienie moje.
+
+Inaczej widzę, inaczej słyszę,
+na życie patrzę inaczej.
+Żyć pragnę wiarą oraz nadzieją,
+że kiedyś Ciebie zobaczę.
+
+O chwała Tobie, który jedynie..
+
+Zamieniaj Panie wszystko na Twoje,
+czyń Swoją sprawiedliwością.
+Obdarzaj serce Twoim pokojem,
+bądź moją rzeczywistością.
+
+O chwała Tobie, który jedynie
+potrafisz tworzyć z niczego...
+`},
+{ numer: "G267", tytul: "Nie mów mi", zrodlo: 'goldy', album: "tym co czekają", rel: ["203"], autor: "Karol Golda", tekst: `
+Nie mów mi o strojnych szatach,         D
+książkach pełnych ludzkiej wiedzy.     A
+O doktrynach i dogmatach,                   h
+o wybraniu czy przedwiedzy.               G
+       Nie mów mi o wspaniałościach,
+       braciach zacnych, znamienitych,
+       w grobach pobielanych kościach,
+       o naczyniach z zewnątrz mytych.
+
+Powiedz mi dziś o Jezusie,
+o Panu mym ukochanym,
+jak cię ratował w kryzysie
+i zawrócił z dróg otchłani.
+       Jak wybawił cię z niedoli,
+       łzy ocierał gdy płakałeś.
+       W dom sprowadził cię z niewoli.
+       Jak się dzieckiem Jego stałeś.
+
+Nie mów o wspaniałych służbach,
+w których mocno czuć człowieka.
+O pięknych naczyniach próżnych,
+z których ciągle coś wycieka.
+       Nie mów mi o koloratkach,
+       o niedzieli, kaznodziei
+       ludzkiej pychy więźniów w klatkach
+       trzymanych przez wielbicieli.
+
+Powiedz mi o zwykłym życiu,
+ukrytym w twym Zbawicielu.
+Twego serca szybszym biciu,
+gdy cię nazwał: „ przyjacielu”.
+       O gorącym twym uczuciu,
+       o wtuleniu w Jego dłonie.
+       Co poczułeś gdy ujrzałeś
+       wbite ciernie w Jego skronie.
+
+Nie mów mi o cudzych błędach,
+wypaczeniach i przeżyciach.
+O tytułach, tronach, grzędach,
+finansowych nadużyciach.
+       Co się dzieje, hen za morzem,
+       a może zaraz za płotem.
+       Gdzie wszelkiego zła jest korzeń…
+       o tym pogadamy potem.
+
+Powiedz o Jezusie Panu,
+Zbawicielu ukochanym.
+Czy wchodzisz do Kanaanu,
+po otwarciu wód Jordanu?
+        Czy z radości serce płonie,
+        gdy pomyślisz: „Pan mój czeka”
+        Aż uchwycisz Jego dłonie…
+        Duszo leć i już nie zwlekaj!
+`},
+{ numer: "G268", tytul: "Niespokojne moje serce było", zrodlo: 'goldy', album: "tym co czekają", autor: "Tłumaczyło wszystko sobie.", tekst: `
+       Niespokojne moje serce było       eG
+       Dopóki nie spoczęło w Tobie.      DG
+       Na swoich drogach pobłądziło,
+       Nim znalazło Twoją drogę.
+W pytaniach zewsząd oszukane,
+Z niewinności odarte,
+W samotności zapłakane,
+Brukiem ulic wytarte.
+         W swoich żądzach zamroczone
+         W pożądliwościach zepsute
+         Grzechem całkiem zniewolone
+         W kajdany zakute.
+
+Dziękuję Panie Jezu Zbawicielu,      GD
+Że dziś mogę spocząć w Tobie.         ae
+I mimo moich błędów wielu,
+Ty mnie upodobałeś sobie.
+
+Niespokojne moje serce było
+Dopóki nie spoczęło w Tobie.
+Wypełnione pychą zgniłą.
+Skupione na sobie.
+       W swych utopiach ogłupiałe
+       W marzeniach urojone
+       W swojej racji zatwardziałe
+       Filozofią zwiedzione.
+W swojej prawdzie nieprawdziwe.
+W przyjaźni nie stałe.
+W swoich myślach niegodziwe,
+pokalane całe.
+
+Dziękuję Panie Jezu Zbawicielu...
+
+Niespokojne moje serce było
+Dopóki nie spoczęło w Tobie.
+Tworząc teorię zawiłą
+`},
+{ numer: "G269", tytul: "Całkowicie oślepione,", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", akordy: false, tekst: `
+           Miłowania głodne
+           Pragnieniami rozpalone
+           Pożałowania godne.
+W sobie samym rozkochane
+Okrutne dla innych
+O swej słuszności przekonane,
+szukające winnych.
+Dziękuję Panie Jezu Zbawicielu,
+Że dziś mogę spocząć w Tobie.
+I mimo moich grzechów wielu,
+Ty mnie upodobałeś sobie.
+`},
+{ numer: "G270", tytul: "Zatańczmy", zrodlo: 'goldy', album: "tym co czekają", autor: "Karol Golda", tekst: `
+Chodź moje droga zatańczmy wraz,      ad
+bo radość mą rozsadza pierś.                 Ga
+Jak mocno nas ukochał Pan
+i nowe życie pozwolił wieść.
+
+Choć na nas wielu stawiało krzyż,
+że z nich to już nie będzie nic.
+Lecz królów Król dał szansę nam
+i nowym życiem pozwolił żyć.
+
+Chodź dalej tańczmy ma droga dziś
+i wznieśmy dłonie ku niebu wraz.
+Dziękując Panu za Jego krzyż,
+że nowe życie w nim daje nam.
+
+Chodź moja miła i tańczmy wciąż.
+Niech z oczu płyną radości łzy.
+Bo Jezus Chrystus przyszedł na świat,
+zbawić grzeszników takich jak my.
+
+I tańczmy wciąż bo dobry Pan.
+Zbawienia wszystkich ludzi chce.
+Za których siebie na okup dał,
+by zbawić Ciebie, by zbawić mnie.
+
+Chodź jeszcze raz i zakręćmy się,
+niech rozradują się dusze w nas.
+Uściśnij dłoń i przytul mnie,
+bo Jezus nowe życie nam dał.
+`},
+{ numer: "G271", tytul: "Co siałeś na polu swym wiosną", zrodlo: 'goldy', album: "zwiastun", autor: "E. Dońska", tekst: `
+       e                 a                      e             a
+Co siałeś na polu swym wiosną
+        e              a                  G  H7
+Czy kwiaty co cieszą nasz wzrok
+          G                                   H7
+Patrz pszczoły już rojem brzęczącym
+   e                  a           e      a
+Obsiadły twe pole co krok
+Co siałeś na polu swym wiosną
+Czy ziarno pszeniczne na chleb
+Spójrz zboże tak ślicznie wyrosło
+Bóg rosił wzrost dawał i strzegł
+
+Ref.: Siej dobre nasiona tu wciąż
+	byś zboże złociste mógł żąć
+	dzień żniwa wielkiego nadchodzi coś siał
+           teraz będziesz tu żąć
+     A obok o straszne to pole
+Tam wróg posiał brudy i zło
+Patrz chwasty porosły twą rolę
+Kolczaste i ostre jak szkło
+Co siałeś na polu swym wiosną
+Nienawiść czy miłość czy złość
+Twój posiew już wschodzi dojrzewa
+W wieczności swój plon będziesz żąć
+
+Ref.: Siej dobre nasiona tu wciąż…
+`},
+{ numer: "G272", tytul: "Prócz liści nic", zrodlo: 'goldy', album: "zwiastun", rel: ["SP197"], autor: "T. Kübler", tekst: `
+         d                 C
+Prócz liści nic! Ach, marny plon! Patrz,
+a
+Zbawca roni łzy!
+             d
+Tak cię gorąco kochał On,
+                                C
+Dla ciebie zniósł męczeński zgon.
+         a                                       d
+Cóż Mu przynosisz ty? [:Prócz liści nic!:]
+
+     Prócz liści nic! A owoc gdzie,
+Coś w życiu przynieść miał?
+Cierpliwość Pańska kończy się,
+I wkrótce Bóg potępi cię,
+Gdy będziesz przed Nim stał,  Nie mając nic.
+Prócz liści nic
+
+      Prócz liści nic! I wstyd, i strach!
+Tak szybko życie mknie.
+Zburzyłeś szczęścia swego gmach
+I będziesz wieczność spędzać w łzach.
+Gdzież korzyść? pytam się. [:Prócz liści nic!:]
+
+     Prócz liści nic! W niewierze trwasz.
+Ach, uwierz, człeku zły!
+Gdy nie uwierzysz, dobrze zważ,
+Usłyszeć straszny wyrok masz.
+Idź precz ode Mnie ty! [:Prócz liści nic!.]
+F C a d  C E    a  d  G a a d G E
+`},
+{ numer: "G273", tytul: "Gdy wieczorem gwiazdy płoną", zrodlo: 'goldy', album: "zwiastun", rel: ["SP664"], autor: "E. Gebhardt", tekst: `
+               d                         g
+ Gdy wieczorem gwiazdy płoną
+            A                    d
+ Na wysokim niebios tle,
+  d                               g
+ Zda się, że aniołów grono
+            A
+ Duszę mą do nieba zwie.
+             F                     C
+Tęskne wtedy z serca płyną,
+             g                        d
+Tęskne myśli w niebios tło,
+d                                     g
+Gdzie w ojczyźnie bóle giną,
+         A                       d
+Łzy tęsknoty prędko schną.
+
+     Wprawdzie jeszcze moje ciało
+ Mieszka w ciemnym dole łez,
+ Lecz me oko już dojrzało
+ Kraj, gdzie smutku, żalu kres.
+ W tym promiennym wiary kraju
+ Nie ma cieni, nie ma nędz,
+ Tam pielgrzymi już mieszkają
+ W szacie z lśniąco białych przędz.
+
+      Gwiazdy złote, jasno lśnijcie
+ Wszystkim biednym w ziemski kraj,
+ Smutnych synów ludzkich zwijcie
+ Wznosić serca w jasny raj!
+ By w nadziei, żywej wierze
+ Mogli się w niebiosa wzbić,
+ Całym sercem swym i szczerze
+ Boga pieśnią chwały czcić
+`},
+{ numer: "G274", tytul: "Baranku nasz", zrodlo: 'goldy', album: "zwiastun", rel: ["122", "SP596"], autor: "R. Kusch", tekst: `
+a
+Baranku nasz !
+                                                             G                   a
+Twe rzesze wielbią ciebie wraz, czy w dzień czy w noc.
+W miłości twej
+                                                                    G      a
+Tyś grzech zwyciężył; w śmierci swej, szatana moc.
+     d   a
+Alleluja…
+
+      Tyś zbawił nas;
+W miłości twej możemy już odpocząć wraz.
+Gotowi tu
+Jak ród kapłański służyć Ci po wieczny czas.
+Alleluja…
+
+      Zwycięstwo już
+Jest nasze w dobry lub zły dzień przez twoją moc.
+Twym śladem wzwyż
+Za tobą chcemy iść przez krzyż aż w śmierci noc.
+Alleluja…
+
+     Tęsknimy tu
+Za przyjścia twego sławnym dniem, O Królu nasz,
+Gdy z nami wraz
+Zniweczysz możnych świata Ty po wszystek czas.
+Alleluja…
+
+C  G C G d a  C G d a    d a
+`},
+{ numer: "G275", tytul: "Miłości ton", zrodlo: 'goldy', album: "zwiastun", rel: ["183"], tekst: `
+      e              D
+ Miłości ton radośnie w sercu moim brzmi
+       e                   D
+ Bo moim On, a Jegom ja po wszystkie dni
+       G                  D
+Dla Niego też me światło w świecie lśni
+         C                          H7
+ A w sercu mym pieśń ciągle brzmi
+        G                      D
+ref. Ty dziwisz się jak mogę śmiać się poprzez łzy
+          e                       D
+Skąd moja pieśń gdy serce w piersi z bólu drży
+          G                      D
+ Więc powiem ci , to tylko Bożej łaski cud
+      e                              D
+Że w sercu mym  pieśń ciągle brzmi ,
+            e    				    …
+  pieśń ciągle brzmi …
+
+     Niektórym pieśń osładza długą ciemną noc
+ Niektórych pieśń, weseli, daje nową moc
+ Lecz moja pieśń na chwałę Stwórcy brzmi
+ W mym sercu brzmi po wszystkie dni
+
+ref. Ty dziwisz się…
+
+      Ty pytasz się jak Zbawcy Krew oczyszcza z win
+ Skąd wiem że mi przebaczył grzechy Boży Syn
+ Skąd wiem ze mnie, uczynił dzieckiem swym
+ To Jego głos brzmi w sercu mym
+
+ref. Ty dziwisz się…
+                                                                                             A Slater
+`},
+{ numer: "G276", tytul: "Tu miejsca dość", zrodlo: 'goldy', album: "zwiastun", rel: ["SP616"], tekst: `
+      e          G         a                         e
+Tu miejsca dość ! Niepełny jeszcze dom,
+              G                 a          H7
+Nieobsadzony stół, Otwarte drzwi!
+        e                      G             a                        e
+Spraszajcie nędzny tłum, Spraszajcie z miast i siół
+                   G                  a
+Zbierajcie chromych opuszczonych,
+       C                            D                        e                         H7
+Brzemieniem grzechu obciążonych [: Tu miejsca dość:] x 4
+
+    Jest jeszcze czas! Miłości pełna wieść pod twój przychodzi dach, Więc wstań ! więc wstań i spiesz swe życie nieść, w ten wybawienia gmach, Boć jeszcze nie zamknięte wrota. Nie minął jeszcze czas żywota. [Jest jeszcze czas!] x4
+
+     Najwyższy czas! Godziny prędko mkną, Już północ bije z wież ! A z tamtych stron, weselne blaski lśnią! Drużyno lampy bierz !Już Oblubieńca widać z dali, niech każda lampę swą zapali. [:Najwyższy czas!:] x4
+                                                                                                                              E. G. Woltersdorf
+`},
+{ numer: "G277", tytul: "W pamięci miej", zrodlo: 'goldy', album: "zwiastun", rel: ["080", "SP362"], autor: "Autor nieznany", tekst: `
+                         a             d                  a
+W pamięci miej, ma duszo chwile te,
+                d                           a     E                     a
+Gdyś wstała z grzechów snu,     gdy dobry Pan
+           E                          a              E              a
+Odświętnie przybrał cię, gdyś serce dała Mu!
+      C                                                  G
+Gdy na twe rozmodlone skronie      Zbawiciel kładł
+Miłośnie dłonie,
+   a                        E
+W pamięci miej,   w pamięci miej
+
+     W pamięci miej, jak wpośród rzewnych łez
+Tyś wiary dobry bój, przyrzekła wieść
+Po życia swego kres; na tej opoce stój!
+Coś ty wyznała w rozrzewnieniu, coś odczuwała w uniesieniu,
+/W pamięci miej! /x2
+
+     W pamięci miej, że nęcić będzie świat,
+A grzech zarzuci sieć, że w świecie tym
+Pod kwieciem pełno zdrad, pod blaskiem nikła śniedź!
+Pan żąda byś Mu dochowała wierności którąś ślubowała,
+/W pamięci miej!/ x2
+
+      W pamięci miej! Radością dzisiaj lśnisz,
+Radosny nucisz śpiew, lecz jutro już
+Przygniecie ciężki krzyż popłyną łzy lub krew.
+Gdy pokus cię ogarną cienie ty dane Panu przyrzeczenie,
+/W pamięci miej!/ x2
+
+     W pamięci miej ojczysty w niebie dom,
+Pielgrzymki twojej cel! W ojczyźnie już
+Pan kres położy łzom, oblecze w jasną biel.
+Ten wieniec, co u mety świta i palmę, co zwycięzcę wita,
+/W pamięci miej! /x2
+`},
+{ numer: "G278", tytul: "Tak długo Panie czeka Cię", zrodlo: 'goldy', album: "zwiastun", rel: ["SP553"], autor: "D. Rappard", tekst: `
+a                                   G
+Tak długo Panie czeka Cię już Twa Oblubienica;
+a                                             G
+O, kiedyż przyjdziesz, kiedy jej rozjaśnisz tęskne lica?
+a                                        G
+/  Swą obecnością pokrzep nas!
+ 	                                               a
+         Ach kiedyż przyjdzie błogi czas? /x2
+
+ ref.:/   Przyjdź rychło Panie Jezu!  /x4 a G
+
+    Obecnyś w prawdzie jest i dziś, codziennie między nami,
+    I pokrzepienie z Twoich słów i pokój odbieramy;
+/   My byśmy jednak, Panie nasz,
+    Oglądać Twą woleli twarz   / x2
+
+ref.:/   Przyjdź rychło Panie Jezu!  / x4
+
+    Daj czujność nam i przy nas bądź, abyśmy nie posneli
+Do naszych olej wlany lamp, niech płonie w jasnej bieli
+/   Przy głosie  archanielskich trąb,
+    Po Swą wybraną z nieba zstąp   /  x2
+
+ref.:/   Przyjdź rychło Panie Jezu!  /x4
+
+    Więc tęsknie i radośnie drżym, ubrani w szaty Twoje,
+Czekamy, aż wprowadzisz nas w weselne Swe pokoje.
+/   Radośnie patrzym w górę wprost,
+    Wciąż głośniej się wyrywa z ust   /x2
+
+ref.:/   Przyjdź rychło Panie Jezu!  /x4
+`},
+{ numer: "G279", tytul: "Znam kraj", zrodlo: 'goldy', album: "zwiastun", rel: ["SP808"], tekst: `
+(g)                                      D
+Znam kraj gdzie radość wiecznie trwa,
+                                 g
+Gdzie jest nieznany ból i łza,
+                                 D
+Gdzie wiecznie lśni Chrystusa moc,
+                                 g
+Jak jasny dzień tam mija noc
+                      c                   g
+Ref.: O kraju mój, O kraju mój,
+                        D                   g
+Wnet skończę ziemski życia bój,
+               c                         g
+O kraju szczęścia złotych zórz
+                D                     g
+Ja tęsknię już, ja tęsknię już
+
+     Tam mnie wprowadzi Zbawca Sam,
+Do kryształowych, złotych bram.
+Pokaże mi wszechświata krąg,
+To wielkie dzieło Swoich rąk.
+
+Ref.: O kraju mój…
+
+     Tam kwiaty sieją balsam swój,
+Wesoło dzwoni ptasząt rój;
+Tam płynie wieczny życia zdrój –
+Za Tobą tęsknie kraju mój!
+
+Ref.: O kraju mój…
+
+      Radosne hymny wokół brzmią,
+Oblicza wiernych szczęściem lśnią.
+A chór aniołów śpiewa pieśń,
+Na chwałę Zbawcy, Jego cześć !
+                                                                           Edgar Page
+`},
+{ numer: "G280", tytul: "O, wróć, o, wróć!", zrodlo: 'goldy', album: "zwiastun", rel: ["SP161"], autor: "E. Gebhard", tekst: `
+      e
+ O, wróć, o, wróć!
+               a                       e
+ Wróć do domu z swych dróg!
+                a                    e
+ Zbiegłeś precz, w obcy kraj,
+                  H7
+ Zwiędnął ci szczęścia maj.
+
+ O, wróć, o, wróć!
+ Jeszcze czeka cię Pan;
+     Niech w pokorze  już raz
+ Serca skruszy się głaz.
+
+ref.:  Do domu Ojca wróć, Zgubione dziecię, wróć!
+        Wróć już, do domu wróć!
+
+ O, wróć, o, wróć!
+ Porzuć straszny ten kraj,
+ Gdzie w ciemności wróg zły
+ W serce jad sączy ci!
+
+     O, wróć, o, wróć!
+ Ojciec przyjmie cię rad.
+ Mile woła On cię,
+ Przebaczenie dać chce.
+`},
+{ numer: "G281", tytul: "O Panie, pragnie dusza ma", zrodlo: 'goldy', album: "zwiastun", rel: ["190", "SP270"], tekst: `
+e                           H7
+O Panie, pragnie dusza ma
+G                D          e       H7
+Dla Ciebie święcie żyć,
+e                               H7
+Bo wiem, że jest to wole Twa,
+G                    D        e        H7
+Twój obraz we mnie wryć.
+G             D             e
+ Gdy szatan chce zatrwożyć mię,
+G                 D           e   H7
+Tyś zawsze bliskim mi;
+   e                                   H7
+W zasługach krwi Twej chronię się,
+G                  D           e
+Tam mi zwycięstwo lśni.
+
+ Twa pomoc jest rękojmią mą,
+Choć burze srożą się;
+Spoczywam wciąż pod strażą Twą,
+W dzień i w noc wielbiąc Cię.
+
+ W oblicze Twoje patrzę się;
+Twej chwały blask mi dan.
+Na obraz Twój przekształcaj mię
+W on doskonały stan.                                      M. Brasch
+`},
+{ numer: "G282", tytul: "W mą duszę promień słońca padł", zrodlo: 'goldy', album: "zwiastun", rel: ["SP252"], autor: "nieznany", tekst: `
+fis                                E   H   fis
+ W mą duszę promień słońca padł
+                           E H  fis
+I światłem zalał serce me.
+ O, któżby, Jezu, z ludzi zgadł,
+ Że taki pokój w śmierci Twej!
+
+    W mym sercu niegdyś władła noc,
+    Lecz jasny się pojawił dzień,
+    Gdy krwi Jezusa cudną moc
+    Poznawszy, uwierzyłem Weń.
+
+        a                               Cis   fis
+ref,: / W mym sercu ogień pali się,
+           E    H    fis
+Ja pragnę, Jezu, wielbić Cię!/ X2
+
+   Radości świata, pełne złud,
+    Odejdźcie precz wszak Zbawcę mam.
+    On szczęściem syci duszy głód,
+    On drogi me oświecił Sam.
+    Chwal teraz Pana, serce me,
+    Bo zmartwychwstania w Nim jest moc;
+    Więc śpiewaj Jemu pieśni swe
+    Po wszystkie dni aż w śmierci noc.
+
+ref,: / W mym sercu ogień pali się,
+Ja pragnę, Jezu, wielbić Cię!/ X2
+`},
+{ numer: "G283", tytul: "O widzę co na krzyżu tam", zrodlo: 'goldy', album: "zwiastun", rel: ["147"], autor: "nieznany", tekst: `
+                e                                                      G
+O, widzę co na Krzyżu tam, dla grzesznych stało się,
+                  D                                                    e
+Najmilszy Boży Syn, mój Pan, Swą za mnie przelał krew.
+ Z tysięcznych źródeł płynie wciąż od Boga życie nam, Lecz tylko Jezus własną krwią, nam leczy dusze z ran.
+                                    G                                    D
+ref .: Boże! W Twym Krzyżu tam jest nasz zbawienia Zdrój,
+              e                                            H7
+Z niego płynie święta Krew - za mnie też, za mnie też.
+           G                                        D
+ Jezus przez  Swą śmierć  zgładził już  mój grzech,
+                  e                  H7         e
+  O chwała bądz Bogu, chwała, cześć!
+
+ Tą świętą Pana mego Krwią, Tu wszystkie grzechy me,
+  Na wieki już zgładzone są, Odjęte serce złe.
+ Już w wierze widzę Panie mój: krew ta oczyszcza mię.
+   Za ten niebieski życia Zdrój, Mój Zbawco wielbię Cię.
+
+ref .: Boże! W Twym Krzyżu tam…
 `},
 ];

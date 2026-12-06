@@ -116,6 +116,7 @@ h1 { margin: 0; font-size: 28px; color: var(--akcent); letter-spacing: .5px; }
 .tresc .kol b.pusty { max-width: 0; padding: 0; }
 .tresc .kol b { color: var(--akord); font-size: .85em; padding-right: .3em; line-height: 1.2; }
 
+.werset small { font-style: normal; }
 .werset a { color: var(--akcent); font-weight: 600; }
 .werset { padding: 0 16px; color: var(--szary); font-size: 14px; font-style: italic; }
 .nawigacja { display: flex; justify-content: space-between; gap: 10px; padding: 12px 16px 40px; }

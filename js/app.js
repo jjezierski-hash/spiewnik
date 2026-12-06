@@ -74,16 +74,16 @@
       if (tylkoUlubione && !ust.ulubione.includes(p.numer)) return false;
       if (ust.zrodlo && p.zrodlo !== ust.zrodlo) return false;
       if (!slowa.length) return true;
-      if (/^(sp|p)? ?\d+$/.test(q)) {
+      if (/^(sp|p|g)? ?\d+$/.test(q)) {
         const cyfry = q.replace(/\D/g, '').replace(/^0+/, '') || '0';
         const nr = p.numer.replace(/\D/g, '').replace(/^0+/, '');
-        const zP = /^(sp|p)/.test(q);
-        if (zP) return p.zrodlo === 'pielgrzym' && nr === cyfry;
+        if (/^(sp|p)/.test(q)) return p.zrodlo === 'pielgrzym' && nr === cyfry;
+        if (/^g/.test(q)) return p.zrodlo === 'goldy' && nr === cyfry;
         return nr === cyfry || nr.startsWith(cyfry) || p._szukaj.includes(q);
       }
       return slowa.every((s) => p._szukaj.includes(s));
     });
-    if (slowa.length && !/^(sp|p)? ?\d+$/.test(q)) {
+    if (slowa.length && !/^(sp|p|g)? ?\d+$/.test(q)) {
       const ocena = (p) => {
         const t = normalizuj(p.numer + ' ' + p.tytul);
         if (t.includes(q)) return 0;
@@ -151,11 +151,19 @@
     $('piesn').dataset.tytul = p.numer + '. ' + p.tytul;
     document.title = p.tytul + ' · Śpiewnik';
     $('trescPiesni').innerHTML = Piesn.renderuj(p, { akordy: ust.akordy, transpozycja: n, notacja: ust.notacja });
-    const powiazana = p.rox ? piesni.find((x) => x.numer === p.rox) : piesni.find((x) => x.rox === p.numer);
-    $('werset').innerHTML = esc(p.werset || '') + (powiazana
-      ? (p.werset ? '<br>' : '') + (p.rox ? 'Ta sama pieśń w części z akordami: ' : 'W Śpiewniku Pielgrzyma: ') +
-        '<a href="#/p/' + encodeURIComponent(powiazana.numer) + '">' + esc(powiazana.numer) + '</a>'
-      : '');
+    const nazwyZrodel = { roxroth: 'Uwielbienie', pielgrzym: 'Śpiewnik Pielgrzyma', goldy: 'Goldy' };
+    const rel = (p.rel || []).filter((nr) => piesni.some((x) => x.numer === nr));
+    const info = [];
+    if (p.album) info.push('Album: ' + esc(p.album));
+    if (p.autor) info.push(esc(p.autor));
+    if (p.werset) info.push(esc(p.werset));
+    if (rel.length) {
+      info.push('Ta sama pieśń także jako: ' + rel.map((nr) => {
+        const x = piesni.find((y) => y.numer === nr);
+        return '<a href="#/p/' + encodeURIComponent(nr) + '">' + esc(nr) + '</a> <small>(' + esc(nazwyZrodel[x.zrodlo] || '') + ')</small>';
+      }).join(', '));
+    }
+    $('werset').innerHTML = info.join('<br>');
 
     const pierwszy = Piesn.pierwszyAkord(p);
     const ton = $('btnTonacja');
@@ -176,14 +184,14 @@
     $('btnAkordy').setAttribute('aria-pressed', ust.akordy);
     $('selNotacja').value = ust.notacja;
 
-    const lista = widoczne.length ? widoczne : posortowane();
+    const lista = widoczne.some((x) => x.numer === biezaca.numer) ? widoczne : posortowane();
     const i = lista.findIndex((x) => x.numer === p.numer);
     $('btnPoprzednia').disabled = i <= 0;
     $('btnNastepna').disabled = i < 0 || i >= lista.length - 1;
   }
 
   function sasiednia(krok) {
-    const lista = widoczne.length ? widoczne : posortowane();
+    const lista = widoczne.some((x) => x.numer === biezaca.numer) ? widoczne : posortowane();
     const i = lista.findIndex((x) => x.numer === biezaca.numer);
     const nast = lista[i + krok];
     if (nast) location.replace('#/p/' + encodeURIComponent(nast.numer));

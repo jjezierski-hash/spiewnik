@@ -45,10 +45,12 @@ Po zmianach na serwerze zwiększ numer `WERSJA` w `sw.js`, żeby telefony pobra�
   transpozycja akordów i format ChordPro. Plik: `vendor/chordsheetjs/`.
 
 ## Pieśni
-`piesni.js` zawiera 1063 pieśni:
+`piesni.js` zawiera 1346 pieśni:
 - **001–203**: pieśni uwielbienia z akordami (ze spiewnik.roxroth.pl),
 - **SP1–SP860**: cały Śpiewnik Pielgrzyma (z kajetansuchanski.pl/spiewnikpielgrzyma), z własną numeracją.
   70 z nich jest też w części z akordami – wtedy mają tekst i akordy z roxroth (i odnośnik do numeru).
-  Pozostałe są bez akordów. Na liście można filtrować oba źródła; „sp 36” w wyszukiwarce znajdzie SP 36.
+  105 kolejnych dostało akordy z Goldów. Pozostałe są bez akordów.
+- **G1–G283**: grupa „Goldy” (z plików Word w `import/`, z podziałem na albumy).
+Pod pieśnią są odnośniki do tej samej pieśni w innych częściach. Wyszukiwarka: „sp 36”, „g 12”.
 Podział zwrotek Śpiewnika Pielgrzyma na wersy był robiony automatycznie – w kilku miejscach może wymagać poprawki.
 Surowe pobrane dane leżą w folderze `import/`.

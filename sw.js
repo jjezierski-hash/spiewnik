@@ -1,6 +1,6 @@
 // Pozwala używać śpiewnika bez internetu (po pierwszym otwarciu).
 // Po zmianie plików zwiększ numer wersji, aby telefony pobrały nowości.
-const WERSJA = 'spiewnik-v3';
+const WERSJA = 'spiewnik-v4';
 const PLIKI = [
   './', 'index.html', 'css/styl.css', 'js/akordy.js', 'js/piesn.js', 'js/app.js',
   'piesni.js', 'vendor/chordsheetjs/chordsheet.min.js', 'manifest.webmanifest', 'ikona.svg',

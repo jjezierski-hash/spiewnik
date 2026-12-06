@@ -91,7 +91,11 @@
         if (p._szukaj.includes(q)) return 2;
         return 3;
       };
-      widoczne = widoczne.map((p, i) => [ocena(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
+      // najpierw główny śpiewnik, potem Goldy, na końcu Śpiewnik Pielgrzyma
+      const kolejnosc = { roxroth: 0, goldy: 1, pielgrzym: 2 };
+      const kol = (p) => (kolejnosc[p.zrodlo] != null ? kolejnosc[p.zrodlo] : 3);
+      widoczne = widoczne.map((p, i) => [kol(p), ocena(p), i, p])
+        .sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]).map((x) => x[3]);
     }
     $('licznik').textContent = widoczne.length + ' z ' + piesni.length;
     const ul = $('listaPiesni');

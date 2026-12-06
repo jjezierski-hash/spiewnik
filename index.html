@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f3a5f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Śpiewnik">
+  <title>Śpiewnik</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="ikona.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="ikona.svg">
+  <link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+
+<!-- LISTA PIEŚNI -->
+<section id="lista" class="widok">
+  <header class="naglowek">
+    <div class="tytul-rzad">
+      <h1>Śpiewnik</h1>
+      <button id="btnMotyw" class="ikonka" aria-label="Tryb jasny / ciemny" title="Tryb jasny / ciemny">🌓</button>
+    </div>
+    <p class="podtytul">Szukaj po numerze, tytule lub słowach</p>
+    <div class="szukaj">
+      <span aria-hidden="true">🔍</span>
+      <input id="szukaj" type="search" placeholder="np. 12, SP 36, „łaska”" autocomplete="off" enterkeyhint="search">
+      <button id="btnWyczysc" class="ikonka" aria-label="Wyczyść" hidden>✕</button>
+    </div>
+    <div class="filtry">
+      <button class="chip aktywny" data-sort="numer">🔢 Wg numeru</button>
+      <button class="chip" data-sort="tytul">🔤 Wg tytułu</button>
+      <button class="chip" id="btnUlubione" aria-pressed="false">★ Ulubione</button>
+    </div>
+    <div class="filtry">
+      <button class="chip aktywny" data-zrodlo="">Wszystkie</button>
+      <button class="chip" data-zrodlo="roxroth">🎸 Uwielbienie (z akordami)</button>
+      <button class="chip" data-zrodlo="pielgrzym">📖 Śpiewnik Pielgrzyma</button>
+    </div>
+    <p id="licznik" class="licznik"></p>
+  </header>
+  <ul id="listaPiesni" class="lista"></ul>
+</section>
+
+<!-- PIEŚŃ -->
+<section id="piesn" class="widok" hidden>
+  <header class="pasek">
+    <div class="pasek-gora">
+      <button id="btnWstecz" class="ikonka" aria-label="Wróć do listy">←</button>
+      <h2 id="tytulPiesni"></h2>
+      <button id="btnUlub" class="ikonka" aria-label="Dodaj do ulubionych">☆</button>
+      <button id="btnWiecejOpcji" class="ikonka" aria-label="Więcej opcji" aria-expanded="false">⋯</button>
+    </div>
+    <div class="pasek-narzedzia">
+      <div class="grupa transpozycja" role="group" aria-label="Transpozycja">
+        <button id="btnDol" aria-label="Transponuj o pół tonu w dół">−½</button>
+        <button id="btnTonacja" class="tonacja" aria-label="Przywróć oryginalną tonację" title="Kliknij, aby wrócić do oryginału"></button>
+        <button id="btnGora" aria-label="Transponuj o pół tonu w górę">+½</button>
+      </div>
+      <div class="grupa" role="group" aria-label="Wielkość tekstu">
+        <button id="btnMniej" aria-label="Mniejszy tekst">A−</button>
+        <button id="btnWiecej" aria-label="Większy tekst">A+</button>
+      </div>
+      <button id="btnAkordy" class="przelacznik" aria-pressed="true" title="Pokaż / ukryj akordy">🎸</button>
+    </div>
+    <div id="opcje" class="opcje" hidden>
+      <label>Zapis akordów:
+        <select id="selNotacja">
+          <option value="pl">polski (a, H, B)</option>
+          <option value="int">międzynarodowy (Am, B, Bb)</option>
+        </select>
+      </label>
+      <button id="btnLink">🔗 Kopiuj link</button>
+      <button id="btnDrukuj">🖨️ Drukuj</button>
+      <button id="btnMotyw2">🌓 Jasny / ciemny</button>
+    </div>
+  </header>
+
+  <article id="trescPiesni" class="tresc"></article>
+  <p id="werset" class="werset"></p>
+
+  <nav class="nawigacja">
+    <button id="btnPoprzednia">← Poprzednia</button>
+    <button id="btnNastepna">Następna →</button>
+  </nav>
+</section>
+
+<div id="komunikat" class="komunikat" role="status" hidden></div>
+
+<!-- Biblioteka ChordSheetJS (GPL-2.0): https://github.com/martijnversluis/ChordSheetJS -->
+<script src="vendor/chordsheetjs/chordsheet.min.js"></script>
+<script src="js/akordy.js"></script>
+<script src="js/piesn.js"></script>
+<script src="piesni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

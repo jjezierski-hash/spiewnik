@@ -81,16 +81,16 @@ h1 { margin: 0; font-size: 28px; color: var(--akcent); letter-spacing: .5px; }
 }
 .pasek-gora { display: flex; align-items: center; gap: 6px; }
 .pasek-gora h2 { flex: 1; margin: 0; font-size: 17px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-.pasek-narzedzia { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; align-items: center; }
+.pasek-narzedzia { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
 .grupa { display: inline-flex; border-radius: 10px; overflow: hidden; background: var(--chip); }
 .grupa button, .przelacznik, .opcje button {
-  border: 0; background: var(--chip); min-width: 44px; height: 40px; padding: 0 10px; font-size: 15px;
+  border: 0; background: var(--chip); min-width: 42px; height: 42px; padding: 0 8px; font-size: 15px;
 }
 .przelacznik { border-radius: 10px; }
 .przelacznik[aria-pressed="false"] { opacity: .45; }
 .grupa button + button { border-left: 1px solid var(--linia); }
-.transpozycja button:first-child, .transpozycja button:last-child { font-weight: 700; color: var(--akord); min-width: 48px; }
-.tonacja { min-width: 104px !important; font-size: 14px !important; }
+.transpozycja button:first-child, .transpozycja button:last-child { font-weight: 700; color: var(--akord); min-width: 46px; }
+.tonacja { min-width: 86px !important; font-size: 14px !important; padding: 0 4px !important; }
 .tonacja.zmieniona { color: var(--akord); font-weight: 700; }
 .ikonka { border: 0; background: none; font-size: 22px; width: 44px; height: 44px; border-radius: 10px; flex: none; }
 .ikonka:active { background: var(--chip); }
@@ -101,7 +101,8 @@ h1 { margin: 0; font-size: 28px; color: var(--akcent); letter-spacing: .5px; }
 .tresc { padding: 14px 16px 8px; font-size: var(--rozmiar); line-height: 1.5; }
 .tresc .w { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
 .tresc .t { flex: 1 1 auto; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
-.tresc .ch { flex: none; white-space: nowrap; color: var(--akord); font-size: .9em; }
+.tresc .ch { flex: 0 1 auto; max-width: 45%; text-align: right; color: var(--akord); font-size: .9em; }
+.tresc .ch b { white-space: nowrap; }
 .tresc .ch b { font-weight: 700; }
 .tresc .ch i { font-style: normal; color: var(--szary); padding: 0 1px; }
 .tresc .nr { font-weight: 700; color: var(--akcent); }
@@ -130,6 +131,10 @@ h1 { margin: 0; font-size: 28px; color: var(--akcent); letter-spacing: .5px; }
   background: var(--tekst); color: var(--tlo); padding: 10px 16px; border-radius: 10px; font-size: 14px; z-index: 20;
 }
 
+@media (max-width: 340px) {
+  .tonacja { min-width: 70px !important; font-size: 13px !important; }
+  .tresc { padding-left: 12px; padding-right: 12px; }
+}
 @media (min-width: 700px) {
   .naglowek { padding-top: 28px; }
   .tresc { padding: 20px 28px; }

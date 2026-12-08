@@ -24,19 +24,20 @@
     <p class="podtytul">Szukaj po numerze, tytule lub słowach</p>
     <div class="szukaj">
       <span aria-hidden="true">🔍</span>
-      <input id="szukaj" type="search" placeholder="np. 12, SP 36, G 5, „łaska”" autocomplete="off" enterkeyhint="search">
+      <input id="szukaj" type="search" placeholder="tytuł, słowa albo numer: SC 12, SU 5, G 3, SP 36" autocomplete="off" enterkeyhint="search">
       <button id="btnWyczysc" class="ikonka" aria-label="Wyczyść" hidden>✕</button>
     </div>
     <div class="filtry">
-      <button class="chip aktywny" data-sort="numer">🔢 Wg numeru</button>
-      <button class="chip" data-sort="tytul">🔤 Wg tytułu</button>
+      <button class="chip aktywny" data-sort="tytul">🔤 Alfabetycznie</button>
+      <button class="chip" data-sort="numer">🔢 Wg numeru</button>
       <button class="chip" id="btnUlubione" aria-pressed="false">★ Ulubione</button>
     </div>
     <div class="filtry">
-      <button class="chip aktywny" data-zrodlo="">Wszystkie</button>
-      <button class="chip" data-zrodlo="roxroth">🎸 Uwielbienie (z akordami)</button>
-      <button class="chip" data-zrodlo="pielgrzym">📖 Śpiewnik Pielgrzyma</button>
-      <button class="chip" data-zrodlo="goldy">⭐ Goldy</button>
+      <button class="chip aktywny" data-zrodlo="">📚 Wszystkie</button>
+      <button class="chip" data-zrodlo="sc">SC Ciechanowski</button>
+      <button class="chip" data-zrodlo="su">SU Ustroń</button>
+      <button class="chip" data-zrodlo="goldy">G Goldy</button>
+      <button class="chip" data-zrodlo="sp">SP Pielgrzyma</button>
     </div>
     <p id="licznik" class="licznik"></p>
   </header>

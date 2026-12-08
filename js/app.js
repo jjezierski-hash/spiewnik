@@ -5,13 +5,13 @@
   const esc = Piesn.esc;
 
   // ---------- Ustawienia zapisywane w telefonie/przeglądarce ----------
-  const MAGAZYN = 'spiewnik.v1';
+  const MAGAZYN = 'spiewnik.v2';
   const domyslne = {
-    sort: 'numer', zrodlo: '', ulubione: [], transpozycje: {}, rozmiar: 18,
+    sort: 'tytul', zrodlo: '', ulubione: [], transpozycje: {}, rozmiar: 18,
     akordy: true, notacja: 'pl', motyw: null,
   };
   let ust;
-  try { ust = Object.assign({}, domyslne, JSON.parse(localStorage.getItem(MAGAZYN) || '{}')); }
+  try { ust = Object.assign({}, domyslne, JSON.parse(localStorage.getItem(MAGAZYN) || 'null') || {}); }
   catch (e) { ust = Object.assign({}, domyslne); }
   const zapisz = () => { try { localStorage.setItem(MAGAZYN, JSON.stringify(ust)); } catch (e) { /* tryb prywatny */ } };
 
@@ -20,7 +20,27 @@
     ...p,
     numer: String(p.numer != null ? p.numer : i + 1),
     _szukaj: normalizuj(p.numer + ' ' + p.tytul + ' ' + usunAkordy(p.tekst)),
+    _tytul: normalizuj(p.tytul),
   }));
+  const KOLEJNOSC = { sc: 0, su: 1, goldy: 2, sp: 3 };
+  const NAZWY = { sc: 'Śpiewnik Ciechanowski', su: 'Śpiewnik Ustroń', goldy: 'Goldy', sp: 'Śpiewnik Pielgrzyma' };
+  const SKROTY = { sc: 'SC', su: 'SU', goldy: 'G', sp: 'SP' };
+  const kol = (p) => (KOLEJNOSC[p.zrodlo] != null ? KOLEJNOSC[p.zrodlo] : 9);
+  const liczba = (p) => parseInt(p.numer.replace(/\D/g, ''), 10) || 0;
+
+  // przeniesienie ulubionych i transpozycji ze starej wersji (numery 001–203 → SU1–SU203)
+  try {
+    const stare = JSON.parse(localStorage.getItem('spiewnik.v1') || 'null');
+    if (stare && !localStorage.getItem(MAGAZYN)) {
+      const mapa = {};
+      piesni.forEach((p) => { if (p.stary) mapa[p.stary] = p.numer; });
+      const nowy = (nr) => mapa[nr] || nr;
+      ust.ulubione = (stare.ulubione || []).map(nowy);
+      Object.entries(stare.transpozycje || {}).forEach(([nr, n]) => { ust.transpozycje[nowy(nr)] = n; });
+      ['rozmiar', 'akordy', 'notacja', 'motyw'].forEach((k) => { if (stare[k] != null) ust[k] = stare[k]; });
+      zapisz();
+    }
+  } catch (e) { /* bez migracji */ }
 
   function normalizuj(s) {
     return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -48,9 +68,10 @@
   let widoczne = [];
 
   function posortowane() {
-    const arr = piesni.slice();
-    if (ust.sort === 'tytul') arr.sort((a, b) => a.tytul.localeCompare(b.tytul, 'pl'));
-    else arr.sort((a, b) => a.numer.localeCompare(b.numer, 'pl', { numeric: true }));
+    // widok ogólny: każda pieśń raz (bez duplikatów z innych śpiewników)
+    const arr = piesni.filter((p) => (ust.zrodlo ? p.zrodlo === ust.zrodlo : p.glowna));
+    if (ust.sort === 'tytul') arr.sort((a, b) => a._tytul.localeCompare(b._tytul, 'pl') || kol(a) - kol(b));
+    else arr.sort((a, b) => kol(a) - kol(b) || liczba(a) - liczba(b));
     return arr;
   }
 
@@ -70,34 +91,37 @@
     const q = normalizuj($('szukaj').value);
     const slowa = q ? q.split(' ') : [];
     $('btnWyczysc').hidden = !q;
-    widoczne = posortowane().filter((p) => {
+    const RE_NR = /^(sc|su|sp|p|g)? ?\d+$/;
+    const szukNr = RE_NR.test(q);
+    // szukanie po numerze obejmuje wszystkie śpiewniki (także duplikaty)
+    const baza = szukNr && !ust.zrodlo ? piesni.slice().sort((a, b) => kol(a) - kol(b) || liczba(a) - liczba(b)) : posortowane();
+    widoczne = baza.filter((p) => {
       if (tylkoUlubione && !ust.ulubione.includes(p.numer)) return false;
-      if (ust.zrodlo && p.zrodlo !== ust.zrodlo) return false;
       if (!slowa.length) return true;
-      if (/^(sp|p|g)? ?\d+$/.test(q)) {
+      if (szukNr) {
         const cyfry = q.replace(/\D/g, '').replace(/^0+/, '') || '0';
-        const nr = p.numer.replace(/\D/g, '').replace(/^0+/, '');
-        if (/^(sp|p)/.test(q)) return p.zrodlo === 'pielgrzym' && nr === cyfry;
-        if (/^g/.test(q)) return p.zrodlo === 'goldy' && nr === cyfry;
-        return nr === cyfry || nr.startsWith(cyfry) || p._szukaj.includes(q);
+        const nr = String(liczba(p));
+        const pref = (q.match(/^[a-z]+/) || [''])[0];
+        const zPref = { sc: 'sc', su: 'su', sp: 'sp', p: 'sp', g: 'goldy' }[pref];
+        if (zPref) return p.zrodlo === zPref && nr === cyfry;
+        return nr === cyfry;
       }
       return slowa.every((s) => p._szukaj.includes(s));
     });
-    if (slowa.length && !/^(sp|p|g)? ?\d+$/.test(q)) {
+    if (slowa.length && !szukNr) {
       const ocena = (p) => {
         const t = normalizuj(p.numer + ' ' + p.tytul);
-        if (t.includes(q)) return 0;
-        if (slowa.every((x) => t.includes(x))) return 1;
-        if (p._szukaj.includes(q)) return 2;
-        return 3;
+        if (p._tytul.startsWith(q)) return 0;
+        if (t.includes(q)) return 1;
+        if (slowa.every((x) => t.includes(x))) return 2;
+        if (p._szukaj.includes(q)) return 3;
+        return 4;
       };
-      // najpierw główny śpiewnik, potem Goldy, na końcu Śpiewnik Pielgrzyma
-      const kolejnosc = { roxroth: 0, goldy: 1, pielgrzym: 2 };
-      const kol = (p) => (kolejnosc[p.zrodlo] != null ? kolejnosc[p.zrodlo] : 3);
+      // najpierw SC, potem SU, Goldy, na końcu SP
       widoczne = widoczne.map((p, i) => [kol(p), ocena(p), i, p])
         .sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]).map((x) => x[3]);
     }
-    $('licznik').textContent = widoczne.length + ' z ' + piesni.length;
+    $('licznik').textContent = widoczne.length + (ust.zrodlo ? ' pieśni · ' + NAZWY[ust.zrodlo] : ' pieśni · wszystkie śpiewniki, bez powtórzeń');
     const ul = $('listaPiesni');
     if (!widoczne.length) {
       ul.innerHTML = '<li class="pusto">' + (tylkoUlubione && !slowa.length
@@ -107,7 +131,7 @@
     ul.innerHTML = widoczne.map((p) => {
       const tytulTrafiony = !slowa.length || slowa.every((s) => normalizuj(p.numer + ' ' + p.tytul).includes(s));
       const fr = tytulTrafiony ? '' : fragment(p, slowa);
-      return '<li data-nr="' + esc(p.numer) + '"><span class="nr">' + esc(p.numer) + '</span>' +
+      return '<li data-nr="' + esc(p.numer) + '"><span class="nr">' + esc((SKROTY[p.zrodlo] || '') + ' ' + liczba(p)) + '</span>' +
         '<span class="tyt">' + esc(p.tytul) + (fr ? '<span class="fragment">' + fr + '</span>' : '') + '</span>' +
         (ust.ulubione.includes(p.numer) ? '<span class="gw">★</span>' : '') + '</li>';
     }).join('');
@@ -151,20 +175,21 @@
     const p = biezaca;
     const n = ust.transpozycje[p.numer] || 0;
     document.documentElement.style.setProperty('--rozmiar', ust.rozmiar + 'px');
-    $('tytulPiesni').textContent = p.numer + '. ' + p.tytul;
+    $('tytulPiesni').textContent = (SKROTY[p.zrodlo] || '') + ' ' + liczba(p) + '. ' + p.tytul;
     $('piesn').dataset.tytul = p.numer + '. ' + p.tytul;
     document.title = p.tytul + ' · Śpiewnik';
     $('trescPiesni').innerHTML = Piesn.renderuj(p, { akordy: ust.akordy, transpozycja: n, notacja: ust.notacja });
-    const nazwyZrodel = { roxroth: 'Uwielbienie', pielgrzym: 'Śpiewnik Pielgrzyma', goldy: 'Goldy' };
+    const nazwyZrodel = NAZWY;
     const rel = (p.rel || []).filter((nr) => piesni.some((x) => x.numer === nr));
     const info = [];
+    info.push(esc(NAZWY[p.zrodlo] || ''));
     if (p.album) info.push('Album: ' + esc(p.album));
     if (p.autor) info.push(esc(p.autor));
     if (p.werset) info.push(esc(p.werset));
     if (rel.length) {
       info.push('Ta sama pieśń także jako: ' + rel.map((nr) => {
         const x = piesni.find((y) => y.numer === nr);
-        return '<a href="#/p/' + encodeURIComponent(nr) + '">' + esc(nr) + '</a> <small>(' + esc(nazwyZrodel[x.zrodlo] || '') + ')</small>';
+        return '<a href="#/p/' + encodeURIComponent(nr) + '">' + esc((SKROTY[x.zrodlo] || '') + ' ' + liczba(x)) + '</a> <small>(' + esc(nazwyZrodel[x.zrodlo] || '') + ')</small>';
       }).join(', '));
     }
     $('werset').innerHTML = info.join('<br>');

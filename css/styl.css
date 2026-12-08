@@ -67,7 +67,7 @@ h1 { margin: 0; font-size: 28px; color: var(--akcent); letter-spacing: .5px; }
   cursor: pointer; min-height: 52px;
 }
 .lista li:active { background: var(--chip); }
-.lista .nr { font-variant-numeric: tabular-nums; color: var(--szary); font-weight: 600; width: 3.3em; flex: none; }
+.lista .nr { font-variant-numeric: tabular-nums; color: var(--szary); font-weight: 600; width: 4.2em; flex: none; font-size: 13px; white-space: nowrap; }
 .lista .tyt { flex: 1; }
 .lista .fragment { display: block; font-size: 13px; color: var(--szary); margin-top: 2px; }
 .lista .fragment mark { background: none; color: var(--akord); font-weight: 600; }

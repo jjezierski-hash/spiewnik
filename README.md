@@ -45,12 +45,15 @@ Po zmianach na serwerze zwiększ numer `WERSJA` w `sw.js`, żeby telefony pobra�
   transpozycja akordów i format ChordPro. Plik: `vendor/chordsheetjs/`.
 
 ## Pieśni
-`piesni.js` zawiera 1346 pieśni:
-- **001–203**: pieśni uwielbienia z akordami (ze spiewnik.roxroth.pl),
-- **SP1–SP860**: cały Śpiewnik Pielgrzyma (z kajetansuchanski.pl/spiewnikpielgrzyma), z własną numeracją.
-  70 z nich jest też w części z akordami – wtedy mają tekst i akordy z roxroth (i odnośnik do numeru).
-  105 kolejnych dostało akordy z Goldów. Pozostałe są bez akordów.
-- **G1–G283**: grupa „Goldy” (z plików Word w `import/`, z podziałem na albumy).
-Pod pieśnią są odnośniki do tej samej pieśni w innych częściach. Wyszukiwarka: „sp 36”, „g 12”.
-Podział zwrotek Śpiewnika Pielgrzyma na wersy był robiony automatycznie – w kilku miejscach może wymagać poprawki.
-Surowe pobrane dane leżą w folderze `import/`.
+Cztery śpiewniki, każdy z własną numeracją:
+- **SC** – Śpiewnik Ciechanowski (z pliku Word i spisu treści w Excelu),
+- **SU** – Śpiewnik Ustroń (dawniej „Uwielbienie”, numery 001–203 → SU 1–203),
+- **G** – Goldy (albumy z plików Word w `import/`),
+- **SP** – Śpiewnik Pielgrzyma.
+
+Domyślnie lista pokazuje wszystkie śpiewniki alfabetycznie i **bez powtórzeń**: jeśli pieśń jest w kilku
+śpiewnikach, na liście jest raz – w kolejności SC, SU, Goldy, SP. Wersje z innych śpiewników są podlinkowane
+pod pieśnią. Jeśli którakolwiek wersja ma akordy, mają je wszystkie wersje tej pieśni.
+Wyszukiwarka: tytuł, słowa albo numer z przedrostkiem („sc 12”, „su 5”, „g 3”, „sp 36”).
+Podział plików Word na pieśni był automatyczny – w kilku miejscach może wymagać poprawki.
+
